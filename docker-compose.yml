@@ -319,10 +319,71 @@ services:
     command: scheduler
 
 # ===================================================
-# PERSISTENT VOLUMES
+  # 11. TRINO QUERY ENGINE
+  # ===================================================
+  trino:
+    image: trinodb/trino:latest
+    container_name: youtube-trino
+    platform: linux/amd64
+    hostname: trino
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8081:8080"
+    volumes:
+      - ./config/trino/etc:/etc/trino
+    depends_on:
+      - hive-metastore
+
+  # ===================================================
+  # 12. METABASE VISUALIZATION
+  # ===================================================
+  metabase:
+    image: metabase/metabase:latest
+    container_name: youtube-metabase
+    hostname: metabase
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:3000:3000"
+    environment:
+      - MB_DB_TYPE=h2
+    depends_on:
+      - trino
+    networks:
+      - lakehouse-net
+  
+
+  # ===================================================
+  # 13. MLFLOW - MODEL REGISTRY & TRACKING
+  # ===================================================
+  mlflow:
+    image: ghcr.io/mlflow/mlflow:latest
+    container_name: youtube-mlflow
+    hostname: mlflow
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:5000:5000"
+    environment:
+      AWS_ACCESS_KEY_ID: ${MINIO_ROOT_USER}
+      AWS_SECRET_ACCESS_KEY: ${MINIO_ROOT_PASSWORD}
+      MLFLOW_S3_ENDPOINT_URL: http://minio:9000
+      MLFLOW_S3_IGNORE_TLS: "true"
+    command: >
+      bash -c "pip install psycopg2-binary boto3 &&
+      mlflow server
+      --backend-store-uri postgresql+psycopg2://${POSTGRES_USER}:${POSTGRES_PASSWORD}@postgres:5432/mlflow_db
+      --default-artifact-root s3://${MINIO_BUCKET}/mlflow_artifacts
+      --host 0.0.0.0
+      --port 5000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      minio:
+        condition: service_started
+
+# ===================================================
+# PERSISTENT VOLUMES (CHỈ CHỨA CÁC VOLUME DƯỚI NÀY)
 # ===================================================
 volumes:
-
   postgres_data:
     name: youtube_lakehouse_postgres_data
 
@@ -331,3 +392,11 @@ volumes:
 
   kafka_data:
     name: youtube_lakehouse_kafka_data
+
+# ===================================================
+# NETWORKS
+# ===================================================
+networks:
+  lakehouse-net:
+    name: youtube_lakehouse_network
+    driver: bridge        

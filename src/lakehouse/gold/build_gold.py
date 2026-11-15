@@ -31,7 +31,11 @@ GOLD_FACT_VIDEO = GOLD_PATH + "fact_video_daily"
 spark = (
     SparkSession.builder
     .appName("YouTubeLakehouse-Build-Gold")
-    .master("local[2]")
+    .master("local[*]")
+    .config("spark.driver.memory", "2g")
+    .config("spark.executor.memory", "2g")
+    .config("spark.sql.shuffle.partitions", "4")
+    
 
     # S3A
     .config("spark.hadoop.fs.s3a.endpoint", "http://minio:9000")

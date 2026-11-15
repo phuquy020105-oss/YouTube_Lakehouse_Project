@@ -43,7 +43,10 @@ SILVER_CATEGORY_PATH = (
 spark = (
     SparkSession.builder
     .appName("YouTubeLakehouse-Build-Silver-CSV")
-    .master("local[2]")
+    .master("local[*]")
+    .config("spark.driver.memory", "2g")
+    .config("spark.executor.memory", "2g")
+    .config("spark.sql.shuffle.partitions", "4")
 
     # S3A configuration
     .config("spark.hadoop.fs.s3a.endpoint", MINIO_ENDPOINT)

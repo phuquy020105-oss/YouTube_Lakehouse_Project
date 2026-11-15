@@ -52,3 +52,10 @@ Desktop.ini
 *.bak
 *.swp
 *.old
+venv/
+__pycache__/
+.DS_Store
+airflow/logs/
+data/raw/
+data/checkpoints/
+.env

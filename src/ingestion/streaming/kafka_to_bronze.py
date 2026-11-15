@@ -1,4 +1,3 @@
-
 import os
 
 from pyspark.sql import SparkSession
@@ -11,7 +10,8 @@ from pyspark.sql.functions import col, current_timestamp
 
 KAFKA_BOOTSTRAP_SERVERS = "kafka:9092"
 
-KAFKA_TOPIC = "youtube.public.youtube_cdc_test"
+# SỬA LẠI TÊN TOPIC CHO KHỚP VỚI DEBEZIUM CONNECTOR
+KAFKA_TOPIC = "youtube_cdc.public.youtube_videos"
 
 MINIO_ENDPOINT = "http://minio:9000"
 
@@ -26,7 +26,6 @@ BRONZE_PATH = (
 CHECKPOINT_PATH = (
     "/opt/project/data/checkpoints/youtube_cdc_bronze"
 )
-
 
 # =====================================================
 # 2. CREATE SPARK SESSION
@@ -82,6 +81,7 @@ try:
         .option("subscribe", KAFKA_TOPIC)
         .option("startingOffsets", "earliest")
         .option("failOnDataLoss", "true")
+        .option("maxOffsetsPerTrigger", "10000")
         .load()
     )
 

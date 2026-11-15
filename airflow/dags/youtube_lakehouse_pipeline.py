@@ -178,8 +178,23 @@ with DAG(
 
 ) as dag:
 
+# =================================================
+    # 7. LOAD DATA TO POSTGRESQL (CDC SOURCE)
     # =================================================
-    # 7. BRONZE CSV
+
+    load_postgres = create_spark_task(
+
+        task_id="load_postgres_data",
+
+        script="ingestion/batch/load_data_to_postgres.py",
+
+        data_read_only=True,
+
+        timeout=1800
+
+    )
+    # =================================================
+    # 8. BRONZE CSV
     # =================================================
 
     bronze_csv = create_spark_task(
@@ -195,7 +210,7 @@ with DAG(
     )
 
     # =================================================
-    # 8. SILVER CSV
+    # 9. SILVER CSV
     # =================================================
 
     silver_csv = create_spark_task(
@@ -211,7 +226,7 @@ with DAG(
     )
 
     # =================================================
-    # 9. GOLD STAR SCHEMA
+    # 10. GOLD STAR SCHEMA
     # =================================================
 
     gold = create_spark_task(
@@ -227,7 +242,7 @@ with DAG(
     )
 
     # =================================================
-    # 10. BRONZE CDC
+    # 11. BRONZE CDC
     # =================================================
 
     bronze_cdc = create_spark_task(
@@ -243,7 +258,7 @@ with DAG(
     )
 
     # =================================================
-    # 11. SILVER CDC
+    # 12. SILVER CDC
     # =================================================
 
     silver_cdc = create_spark_task(
@@ -257,11 +272,43 @@ with DAG(
         timeout=3600
 
     )
+    
+    # =================================================
+    # 13. MACHINE LEARNING (TRAIN MÔ HÌNH RANDOM FOREST)
+    # =================================================
+
+    train_ml = DockerOperator(
+        task_id="train_random_forest_model",
+        image="python:3.11-slim",
+        command=[
+            "bash",
+            "-c",
+            "pip install mlflow scikit-learn pandas trino boto3 && python /opt/project/src/ml/train_model.py"
+        ],
+        docker_url=DOCKER_URL,
+        # Dùng host network để script ML vẫn kết nối được tới 'localhost' của Trino và MLflow
+        network_mode="host", 
+        mounts=[
+            Mount(
+                source=SRC_PATH,
+                target="/opt/project/src",
+                type="bind",
+                read_only=True
+            )
+        ],
+        environment=MINIO_ENV,
+        mount_tmp_dir=False,
+        auto_remove="success"
+    )
 
     # =================================================
-    # 12. TASK DEPENDENCIES
+    # 14. TASK DEPENDENCIES (CHỈ ĐỊNH THỨ TỰ CHẠY)
     # =================================================
 
-    bronze_csv >> silver_csv >> gold
+    # Luồng 1: Dữ liệu Batch (Xử lý xong lớp Gold thì tự động kích hoạt Train ML)
+    bronze_csv >> silver_csv >> gold >> train_ml
 
-    bronze_cdc >> silver_cdc
+    # Luồng 2: Dữ liệu Streaming CDC
+    load_postgres >> bronze_cdc >> silver_cdc
+
+    

@@ -1,6 +1,6 @@
 
 import os
-
+from pyspark.sql.functions import col, get_json_object, coalesce, to_timestamp, from_unixtime, row_number, count, expr
 from pyspark.sql import SparkSession
 from pyspark.sql.functions import (
     col,
@@ -119,109 +119,57 @@ try:
     # =================================================
 
     print("\n===== PARSING DEBEZIUM EVENTS =====")
+    
+    from pyspark.sql.functions import col, coalesce, get_json_object, expr, to_timestamp, from_unixtime
 
     parsed_df = (
         event_source
-
-        # Video ID
+        
+        # 1. Bóc tách Video ID (TUYỆT ĐỐI KHÔNG DÙNG .cast("long") VÌ ĐÂY LÀ CHUỖI VĂN BẢN)
         .withColumn(
             "video_id",
             coalesce(
-                get_json_object(
-                    col("raw_value"),
-                    "$.payload.after.video_id"
-                ),
-                get_json_object(
-                    col("raw_value"),
-                    "$.payload.before.video_id"
-                ),
-                get_json_object(
-                    col("kafka_key"),
-                    "$.payload.video_id"
-                )
-            ).cast("long")
+                get_json_object(col("raw_value"), "$.payload.after.video_id"),
+                get_json_object(col("raw_value"), "$.payload.before.video_id"),
+                get_json_object(col("raw_value"), "$.after.video_id"),
+                get_json_object(col("raw_value"), "$.before.video_id"),
+                get_json_object(col("kafka_key"), "$.payload.video_id"),
+                get_json_object(col("kafka_key"), "$.video_id")
+            )
         )
 
-        # Operation
+        # 2. Bóc tách Operation
         .withColumn(
             "operation",
-            get_json_object(
-                col("raw_value"),
-                "$.payload.op"
+            coalesce(
+                get_json_object(col("raw_value"), "$.payload.op"),
+                get_json_object(col("raw_value"), "$.op")
             )
+        )
+        .withColumn(
+            "operation",
+            expr("CASE WHEN operation = 'r' THEN 'c' ELSE operation END")
         )
 
-        # Before and after
-        .withColumn(
-            "before_data",
-            get_json_object(
-                col("raw_value"),
-                "$.payload.before"
-            )
-        )
-        .withColumn(
-            "after_data",
-            get_json_object(
-                col("raw_value"),
-                "$.payload.after"
-            )
-        )
-
-        # Source metadata
-        .withColumn(
-            "source_database",
-            get_json_object(
-                col("raw_value"),
-                "$.payload.source.db"
-            )
-        )
-        .withColumn(
-            "source_schema",
-            get_json_object(
-                col("raw_value"),
-                "$.payload.source.schema"
-            )
-        )
-        .withColumn(
-            "source_table",
-            get_json_object(
-                col("raw_value"),
-                "$.payload.source.table"
-            )
-        )
-        .withColumn(
-            "connector_version",
-            get_json_object(
-                col("raw_value"),
-                "$.payload.source.version"
-            )
-        )
-        .withColumn(
-            "source_lsn",
-            get_json_object(
-                col("raw_value"),
-                "$.payload.source.lsn"
-            ).cast("long")
-        )
-
-        # Event timestamp
+        # 3. Dữ liệu Before / After
+        .withColumn("before_data", coalesce(get_json_object(col("raw_value"), "$.payload.before"), get_json_object(col("raw_value"), "$.before")))
+        .withColumn("after_data", coalesce(get_json_object(col("raw_value"), "$.payload.after"), get_json_object(col("raw_value"), "$.after")))
+        
+        # 4. Source metadata
+        .withColumn("source_database", coalesce(get_json_object(col("raw_value"), "$.payload.source.db"), get_json_object(col("raw_value"), "$.source.db")))
+        .withColumn("source_schema", coalesce(get_json_object(col("raw_value"), "$.payload.source.schema"), get_json_object(col("raw_value"), "$.source.schema")))
+        .withColumn("source_table", coalesce(get_json_object(col("raw_value"), "$.payload.source.table"), get_json_object(col("raw_value"), "$.source.table")))
+        .withColumn("connector_version", coalesce(get_json_object(col("raw_value"), "$.payload.source.version"), get_json_object(col("raw_value"), "$.source.version")))
+        .withColumn("source_lsn", coalesce(get_json_object(col("raw_value"), "$.payload.source.lsn"), get_json_object(col("raw_value"), "$.source.lsn")).cast("long"))
+        
+        # 5. Event timestamp
         .withColumn(
             "event_timestamp",
-            to_timestamp(
-                from_unixtime(
-                    get_json_object(
-                        col("raw_value"),
-                        "$.payload.ts_ms"
-                    ).cast("double") / 1000
-                )
-            )
+            to_timestamp(from_unixtime(coalesce(get_json_object(col("raw_value"), "$.payload.ts_ms"), get_json_object(col("raw_value"), "$.ts_ms")).cast("double") / 1000))
         )
-
+        
         # Preserve ingestion metadata
-        .withColumn(
-            "kafka_offset",
-            col("offset")
-        )
+        .withColumn("kafka_offset", col("offset"))
     )
 
     # =================================================

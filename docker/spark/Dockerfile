@@ -105,4 +105,6 @@ RUN SPARK_JARS="$(python -c 'import os,pyspark; print(os.path.join(os.path.dirna
 # FINAL
 # =====================================================
 
+RUN mkdir -p /usr/lib/jvm/java-17-openjdk-amd64/bin && ln -sf /usr/bin/java /usr/lib/jvm/java-17-openjdk-amd64/bin/java
+
 CMD ["python", "--version"]
