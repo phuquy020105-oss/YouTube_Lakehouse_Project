@@ -1,0 +1,52 @@
+
+services:
+  prediction-api:
+    image: youtube-prediction-api:1.0
+
+    build:
+      context: .
+      dockerfile: src/api/Dockerfile
+
+    container_name: youtube-prediction-api
+    hostname: prediction-api
+
+    restart: unless-stopped
+
+    ports:
+      - "127.0.0.1:8001:8001"
+
+    environment:
+      MLFLOW_TRACKING_URI: http://mlflow:5000
+
+      MODEL_URI: models:/m-27598cb8697e4539851c53bcfef52e46
+
+      MLFLOW_S3_ENDPOINT_URL: http://minio:9000
+      MLFLOW_S3_IGNORE_TLS: "true"
+
+      AWS_ACCESS_KEY_ID: ${MINIO_ROOT_USER}
+      AWS_SECRET_ACCESS_KEY: ${MINIO_ROOT_PASSWORD}
+      AWS_DEFAULT_REGION: us-east-1
+
+      MINIO_BUCKET: ${MINIO_BUCKET}
+
+      MODEL_LOAD_ATTEMPTS: "18"
+      MODEL_LOAD_RETRY_SECONDS: "10"
+
+    depends_on:
+      mlflow:
+        condition: service_started
+
+      minio:
+        condition: service_started
+
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8001/health', timeout=5)"
+
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 240s

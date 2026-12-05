@@ -1,8 +1,7 @@
-
 import os
 
 from pyspark.sql import SparkSession
-from pyspark.sql.functions import col, count
+from pyspark.sql.functions import col
 
 
 # =====================================================
@@ -31,13 +30,12 @@ GOLD_FACT_VIDEO = GOLD_PATH + "fact_video_daily"
 spark = (
     SparkSession.builder
     .appName("YouTubeLakehouse-Build-Gold")
-    .master("local[*]")
+    .master("local[2]")
     .config("spark.driver.memory", "2g")
     .config("spark.executor.memory", "2g")
     .config("spark.sql.shuffle.partitions", "4")
-    
 
-    # S3A
+    # S3A configuration
     .config("spark.hadoop.fs.s3a.endpoint", "http://minio:9000")
     .config(
         "spark.hadoop.fs.s3a.access.key",
@@ -54,7 +52,7 @@ spark = (
         "org.apache.hadoop.fs.s3a.SimpleAWSCredentialsProvider"
     )
 
-    # Delta Lake
+    # Delta Lake configuration
     .config(
         "spark.sql.extensions",
         "io.delta.sql.DeltaSparkSessionExtension"
@@ -77,17 +75,9 @@ try:
 
     print("\n===== READING SILVER =====")
 
-    silver_video = (
-        spark.read.format("delta").load(VIDEO_PATH)
-    )
-
-    silver_channel = (
-        spark.read.format("delta").load(CHANNEL_PATH)
-    )
-
-    silver_category = (
-        spark.read.format("delta").load(CATEGORY_PATH)
-    )
+    silver_video = spark.read.format("delta").load(VIDEO_PATH)
+    silver_channel = spark.read.format("delta").load(CHANNEL_PATH)
+    silver_category = spark.read.format("delta").load(CATEGORY_PATH)
 
     video_count = silver_video.count()
     channel_count = silver_channel.count()
@@ -96,6 +86,15 @@ try:
     print("Silver Videos:", video_count)
     print("Silver Channels:", channel_count)
     print("Silver Categories:", category_count)
+
+    if video_count == 0:
+        raise ValueError("Silver video table is empty!")
+
+    if channel_count == 0:
+        raise ValueError("Silver channel table is empty!")
+
+    if category_count == 0:
+        raise ValueError("Silver category table is empty!")
 
     # =================================================
     # 4. VALIDATE DIMENSION KEYS
@@ -111,28 +110,28 @@ try:
             .count()
         )
 
-    duplicate_video = duplicate_count(
-        silver_video, "video_id"
-    )
-
-    duplicate_channel = duplicate_count(
-        silver_channel, "channel_id"
-    )
-
-    duplicate_category = duplicate_count(
-        silver_category, "category_id"
-    )
+    duplicate_video = duplicate_count(silver_video, "video_id")
+    duplicate_channel = duplicate_count(silver_channel, "channel_id")
+    duplicate_category = duplicate_count(silver_category, "category_id")
 
     print("Duplicate video_id:", duplicate_video)
     print("Duplicate channel_id:", duplicate_channel)
     print("Duplicate category_id:", duplicate_category)
 
-    if any([
-        duplicate_video,
-        duplicate_channel,
-        duplicate_category
-    ]):
-        raise ValueError("Duplicate dimension keys found!")
+    if any([duplicate_video, duplicate_channel, duplicate_category]):
+        raise ValueError("Duplicate dimension keys found in Silver!")
+
+    # Reject null dimension keys explicitly.
+    null_video_keys = silver_video.filter(col("video_id").isNull()).count()
+    null_channel_keys = silver_channel.filter(col("channel_id").isNull()).count()
+    null_category_keys = silver_category.filter(col("category_id").isNull()).count()
+
+    print("NULL video_id keys:", null_video_keys)
+    print("NULL channel_id keys:", null_channel_keys)
+    print("NULL category_id keys:", null_category_keys)
+
+    if any([null_video_keys, null_channel_keys, null_category_keys]):
+        raise ValueError("NULL dimension keys found in Silver!")
 
     # =================================================
     # 5. BUILD DIM_VIDEO
@@ -197,12 +196,9 @@ try:
 
     print("\n===== VALIDATING FACT GRAIN =====")
 
-    # Logical grain:
-    # One video at one collection timestamp.
-    #
-    # NULL collected_at is retained.
-    # Duplicate checking includes NULL timestamps.
-
+    # Current source has one collected snapshot per video.
+    # Keep the intended grain as (video_id, collected_at).
+    # NULL collected_at values are retained and counted separately.
     duplicate_fact = (
         fact_video
         .groupBy("video_id", "collected_at")
@@ -211,10 +207,7 @@ try:
         .count()
     )
 
-    print(
-        "Duplicate video_id + collected_at:",
-        duplicate_fact
-    )
+    print("Duplicate video_id + collected_at:", duplicate_fact)
 
     if duplicate_fact > 0:
         raise ValueError("Duplicate Fact grain found!")
@@ -226,38 +219,20 @@ try:
     print("\n===== VALIDATING FOREIGN KEYS =====")
 
     missing_video = (
-        fact_video
-        .select("video_id")
-        .distinct()
-        .join(
-            dim_video.select("video_id"),
-            on="video_id",
-            how="left_anti"
-        )
+        fact_video.select("video_id").distinct()
+        .join(dim_video.select("video_id"), on="video_id", how="left_anti")
         .count()
     )
 
     missing_channel = (
-        fact_video
-        .select("channel_id")
-        .distinct()
-        .join(
-            dim_channel.select("channel_id"),
-            on="channel_id",
-            how="left_anti"
-        )
+        fact_video.select("channel_id").distinct()
+        .join(dim_channel.select("channel_id"), on="channel_id", how="left_anti")
         .count()
     )
 
     missing_category = (
-        fact_video
-        .select("category_id")
-        .distinct()
-        .join(
-            dim_category.select("category_id"),
-            on="category_id",
-            how="left_anti"
-        )
+        fact_video.select("category_id").distinct()
+        .join(dim_category.select("category_id"), on="category_id", how="left_anti")
         .count()
     )
 
@@ -265,11 +240,7 @@ try:
     print("Missing channel references:", missing_channel)
     print("Missing category references:", missing_category)
 
-    if any([
-        missing_video,
-        missing_channel,
-        missing_category
-    ]):
+    if any([missing_video, missing_channel, missing_category]):
         raise ValueError("Foreign key validation failed!")
 
     # =================================================
@@ -285,7 +256,6 @@ try:
         .option("overwriteSchema", "true")
         .save(GOLD_DIM_VIDEO)
     )
-
     print("dim_video: SUCCESS")
 
     (
@@ -295,7 +265,6 @@ try:
         .option("overwriteSchema", "true")
         .save(GOLD_DIM_CHANNEL)
     )
-
     print("dim_channel: SUCCESS")
 
     (
@@ -305,7 +274,6 @@ try:
         .option("overwriteSchema", "true")
         .save(GOLD_DIM_CATEGORY)
     )
-
     print("dim_category: SUCCESS")
 
     # =================================================
@@ -321,7 +289,6 @@ try:
         .option("overwriteSchema", "true")
         .save(GOLD_FACT_VIDEO)
     )
-
     print("fact_video_daily: SUCCESS")
 
     # =================================================
@@ -330,21 +297,10 @@ try:
 
     print("\n===== FINAL GOLD VALIDATION =====")
 
-    result_dim_video = (
-        spark.read.format("delta").load(GOLD_DIM_VIDEO)
-    )
-
-    result_dim_channel = (
-        spark.read.format("delta").load(GOLD_DIM_CHANNEL)
-    )
-
-    result_dim_category = (
-        spark.read.format("delta").load(GOLD_DIM_CATEGORY)
-    )
-
-    result_fact = (
-        spark.read.format("delta").load(GOLD_FACT_VIDEO)
-    )
+    result_dim_video = spark.read.format("delta").load(GOLD_DIM_VIDEO)
+    result_dim_channel = spark.read.format("delta").load(GOLD_DIM_CHANNEL)
+    result_dim_category = spark.read.format("delta").load(GOLD_DIM_CATEGORY)
+    result_fact = spark.read.format("delta").load(GOLD_FACT_VIDEO)
 
     final_video_count = result_dim_video.count()
     final_channel_count = result_dim_channel.count()
@@ -352,22 +308,21 @@ try:
     final_fact_count = result_fact.count()
 
     null_collection_time = (
-        result_fact
-        .filter(col("collected_at").isNull())
-        .count()
+        result_fact.filter(col("collected_at").isNull()).count()
+    )
+
+    null_collection_rate = (
+        null_collection_time / final_fact_count * 100
+        if final_fact_count > 0 else 0.0
     )
 
     print("\nGold record counts:")
-
     print("dim_video:", final_video_count)
     print("dim_channel:", final_channel_count)
     print("dim_category:", final_category_count)
     print("fact_video_daily:", final_fact_count)
-
-    print(
-        "Fact NULL collected_at:",
-        null_collection_time
-    )
+    print("Fact NULL collected_at:", null_collection_time)
+    print("Fact NULL collected_at (%):", round(null_collection_rate, 2))
 
     print("\nFACT SCHEMA:")
     result_fact.printSchema()
@@ -391,8 +346,9 @@ try:
     if final_fact_count != video_count:
         raise ValueError("fact_video_daily count mismatch!")
 
-    if null_collection_time != 407:
-        raise ValueError("Unexpected NULL collected_at count!")
+    # Do not hard-code the NULL collected_at count.
+    # Missing collection timestamps are retained and reported,
+    # because the source currently contains some missing values.
 
     print("\n" + "=" * 60)
     print("GOLD STAR SCHEMA PIPELINE: SUCCESS")

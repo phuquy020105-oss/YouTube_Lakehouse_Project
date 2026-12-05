@@ -1,22 +1,50 @@
+# ===================================================
+# 5. AIRFLOW COMMON CONFIGURATION
+# ===================================================
+x-airflow-common: &airflow-common
+  image: youtube-lakehouse-airflow:2.10.5
+  restart: unless-stopped
+
+  environment: &airflow-common-env
+    AIRFLOW__CORE__EXECUTOR: ${AIRFLOW_EXECUTOR}
+    AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://${POSTGRES_USER}:${POSTGRES_PASSWORD}@postgres:5432/airflow_db
+    AIRFLOW__CORE__FERNET_KEY: ${AIRFLOW_FERNET_KEY}
+    AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+    AIRFLOW__WEBSERVER__EXPOSE_CONFIG: "false"
+    AIRFLOW__WEBSERVER__SECRET_KEY: ${AIRFLOW_FERNET_KEY}
+
+    MINIO_ROOT_USER: ${MINIO_ROOT_USER}
+    MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD}
+    MINIO_BUCKET: ${MINIO_BUCKET}
+
+    PROJECT_ROOT: ${PROJECT_ROOT}
+
+    AIRFLOW_ADMIN_USER: ${AIRFLOW_ADMIN_USER}
+    AIRFLOW_ADMIN_PASSWORD: ${AIRFLOW_ADMIN_PASSWORD}
+    AIRFLOW_UID: ${AIRFLOW_UID}
+
+  volumes:
+    - ./airflow/dags:/opt/airflow/dags
+    - ./airflow/logs:/opt/airflow/logs
+    - ./airflow/plugins:/opt/airflow/plugins
+    - /var/run/docker.sock:/var/run/docker.sock
+
+  depends_on:
+    postgres:
+      condition: service_healthy
+
 
 services:
 
   # ===================================================
-  # 1. POSTGRESQL - CDC ENABLED
+  # 1. POSTGRESQL - METADATA DATABASES
+  # PostgreSQL vẫn được dùng cho Airflow, Hive Metastore và MLflow.
+  # Không còn bật logical replication vì pipeline không dùng CDC.
   # ===================================================
   postgres:
     image: postgres:15-alpine
     container_name: youtube-postgres
     restart: unless-stopped
-
-    command:
-      - postgres
-      - -c
-      - wal_level=logical
-      - -c
-      - max_replication_slots=10
-      - -c
-      - max_wal_senders=10
 
     environment:
       POSTGRES_USER: ${POSTGRES_USER}
@@ -40,7 +68,7 @@ services:
       start_period: 10s
 
   # ===================================================
-  # 2. SILO OBJECT STORAGE
+  # 2. OBJECT STORAGE
   # ===================================================
   minio:
     image: pgsty/silo:RELEASE.2026-10-26T00-00-00Z
@@ -128,134 +156,7 @@ services:
       start_period: 60s
 
   # ===================================================
-  # 5. APACHE KAFKA - KRAFT MODE
-  # ===================================================
-  kafka:
-    image: apache/kafka:4.1.2
-    container_name: youtube-kafka
-    hostname: kafka
-    restart: unless-stopped
-
-    environment:
-      KAFKA_NODE_ID: ${KAFKA_BROKER_ID}
-      KAFKA_PROCESS_ROLES: broker,controller
-
-      KAFKA_LISTENERS: PLAINTEXT://:9092,CONTROLLER://:9093
-      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://kafka:9092
-      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: CONTROLLER:PLAINTEXT,PLAINTEXT:PLAINTEXT
-
-      KAFKA_CONTROLLER_LISTENER_NAMES: CONTROLLER
-      KAFKA_INTER_BROKER_LISTENER_NAME: PLAINTEXT
-      KAFKA_CONTROLLER_QUORUM_VOTERS: 1@kafka:9093
-
-      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
-      KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR: 1
-      KAFKA_TRANSACTION_STATE_LOG_MIN_ISR: 1
-
-      KAFKA_GROUP_INITIAL_REBALANCE_DELAY_MS: 0
-      KAFKA_NUM_PARTITIONS: 3
-
-      KAFKA_LOG_DIRS: /var/lib/kafka/data
-      CLUSTER_ID: ${KAFKA_CLUSTER_ID}
-
-    ports:
-      - "127.0.0.1:${KAFKA_PORT}:9092"
-
-    volumes:
-      - kafka_data:/var/lib/kafka/data
-
-    healthcheck:
-      test:
-        - CMD-SHELL
-        - /opt/kafka/bin/kafka-broker-api-versions.sh --bootstrap-server localhost:9092
-      interval: 15s
-      timeout: 10s
-      retries: 10
-      start_period: 40s
-
-  # ===================================================
-  # 6. KAFKA CONNECT + DEBEZIUM
-  # ===================================================
-  connect:
-    image: quay.io/debezium/connect:3.7
-    container_name: youtube-debezium-connect
-    hostname: connect
-    restart: unless-stopped
-
-    depends_on:
-      kafka:
-        condition: service_healthy
-      postgres:
-        condition: service_healthy
-
-    environment:
-      BOOTSTRAP_SERVERS: kafka:9092
-      GROUP_ID: ${CONNECT_GROUP_ID}
-
-      CONFIG_STORAGE_TOPIC: ${CONNECT_CONFIG_TOPIC}
-      OFFSET_STORAGE_TOPIC: ${CONNECT_OFFSET_TOPIC}
-      STATUS_STORAGE_TOPIC: ${CONNECT_STATUS_TOPIC}
-
-      CONFIG_STORAGE_REPLICATION_FACTOR: 1
-      OFFSET_STORAGE_REPLICATION_FACTOR: 1
-      STATUS_STORAGE_REPLICATION_FACTOR: 1
-
-      KEY_CONVERTER: org.apache.kafka.connect.json.JsonConverter
-      VALUE_CONVERTER: org.apache.kafka.connect.json.JsonConverter
-
-      ENABLE_DEBEZIUM_SCRIPTING: "false"
-      HEAP_OPTS: "-Xms256M -Xmx768M"
-
-      CONNECT_CONFIG_PROVIDERS: file
-      CONNECT_CONFIG_PROVIDERS_FILE_CLASS: org.apache.kafka.common.config.provider.FileConfigProvider
-      CONNECT_CONFIG_PROVIDERS_FILE_PARAM_ALLOWED_PATHS: /run/secrets/debezium.properties
-
-    ports:
-      - "127.0.0.1:${CONNECT_PORT}:8083"
-
-    volumes:
-      - ./config/debezium/debezium.properties:/run/secrets/debezium.properties:ro
-
-  # ===================================================
-  # 7. AIRFLOW COMMON CONFIGURATION
-  # ===================================================
-  x-airflow-common: &airflow-common
-    image: youtube-lakehouse-airflow:2.10.5
-    restart: unless-stopped
-
-    environment: &airflow-common-env
-      AIRFLOW__CORE__EXECUTOR: ${AIRFLOW_EXECUTOR}
-
-      AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://${POSTGRES_USER}:${POSTGRES_PASSWORD}@postgres:5432/airflow_db
-
-      AIRFLOW__CORE__FERNET_KEY: ${AIRFLOW_FERNET_KEY}
-      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
-
-      AIRFLOW__WEBSERVER__EXPOSE_CONFIG: "false"
-      AIRFLOW__WEBSERVER__SECRET_KEY: ${AIRFLOW_FERNET_KEY}
-
-      MINIO_ROOT_USER: ${MINIO_ROOT_USER}
-      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD}
-      MINIO_BUCKET: ${MINIO_BUCKET}
-
-      PROJECT_ROOT: ${PROJECT_ROOT}
-
-      AIRFLOW_ADMIN_USER: ${AIRFLOW_ADMIN_USER}
-      AIRFLOW_ADMIN_PASSWORD: ${AIRFLOW_ADMIN_PASSWORD}
-      AIRFLOW_UID: ${AIRFLOW_UID}
-
-    volumes:
-      - ./airflow/dags:/opt/airflow/dags
-      - ./airflow/logs:/opt/airflow/logs
-      - ./airflow/plugins:/opt/airflow/plugins
-      - /var/run/docker.sock:/var/run/docker.sock
-
-    depends_on:
-      postgres:
-        condition: service_healthy
-
-  # ===================================================
-  # 8. AIRFLOW INITIALIZATION
+  # 6. AIRFLOW INITIALIZATION
   # ===================================================
   airflow-init:
     <<: *airflow-common
@@ -281,7 +182,7 @@ services:
         fi
 
   # ===================================================
-  # 9. AIRFLOW WEBSERVER
+  # 7. AIRFLOW WEBSERVER
   # ===================================================
   airflow-webserver:
     <<: *airflow-common
@@ -306,7 +207,7 @@ services:
       start_period: 60s
 
   # ===================================================
-  # 10. AIRFLOW SCHEDULER
+  # 8. AIRFLOW SCHEDULER
   # ===================================================
   airflow-scheduler:
     <<: *airflow-common
@@ -318,8 +219,8 @@ services:
 
     command: scheduler
 
-# ===================================================
-  # 11. TRINO QUERY ENGINE
+  # ===================================================
+  # 9. TRINO QUERY ENGINE
   # ===================================================
   trino:
     image: trinodb/trino:latest
@@ -335,7 +236,7 @@ services:
       - hive-metastore
 
   # ===================================================
-  # 12. METABASE VISUALIZATION
+  # 10. METABASE VISUALIZATION
   # ===================================================
   metabase:
     image: metabase/metabase:latest
@@ -350,10 +251,9 @@ services:
       - trino
     networks:
       - lakehouse-net
-  
 
   # ===================================================
-  # 13. MLFLOW - MODEL REGISTRY & TRACKING
+  # 11. MLFLOW - MODEL REGISTRY & TRACKING
   # ===================================================
   mlflow:
     image: ghcr.io/mlflow/mlflow:latest
@@ -367,6 +267,9 @@ services:
       AWS_SECRET_ACCESS_KEY: ${MINIO_ROOT_PASSWORD}
       MLFLOW_S3_ENDPOINT_URL: http://minio:9000
       MLFLOW_S3_IGNORE_TLS: "true"
+      MLFLOW_SERVER_ALLOWED_HOSTS: "mlflow:5000,localhost:5000,127.0.0.1:5000"
+      MLFLOW_WORKERS: "1"
+      MLFLOW_SERVER_ENABLE_JOB_EXECUTION: "false"
     command: >
       bash -c "pip install psycopg2-binary boto3 &&
       mlflow server
@@ -381,7 +284,7 @@ services:
         condition: service_started
 
 # ===================================================
-# PERSISTENT VOLUMES (CHỈ CHỨA CÁC VOLUME DƯỚI NÀY)
+# PERSISTENT VOLUMES
 # ===================================================
 volumes:
   postgres_data:
@@ -390,13 +293,10 @@ volumes:
   minio_data:
     name: youtube_lakehouse_minio_data
 
-  kafka_data:
-    name: youtube_lakehouse_kafka_data
-
 # ===================================================
 # NETWORKS
 # ===================================================
 networks:
   lakehouse-net:
     name: youtube_lakehouse_network
-    driver: bridge        
+    driver: bridge
