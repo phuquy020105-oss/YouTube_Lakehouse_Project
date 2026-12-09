@@ -15,7 +15,7 @@ import pandas as pd
 from botocore.config import Config
 from fastapi import FastAPI, HTTPException
 from fastapi.responses import HTMLResponse
-from pydantic import BaseModel, Field, field_validator
+from pydantic import BaseModel, Field, ValidationError, field_validator
 
 
 # ============================================================
@@ -229,7 +229,7 @@ app = FastAPI(
         "using Random Forest and MLflow. "
         "Prediction history is stored in MinIO."
     ),
-    version="1.1.0",
+    version="1.2.0",
     lifespan=lifespan
 )
 
@@ -287,6 +287,16 @@ class PredictionRequest(BaseModel):
             )
 
         return value.astimezone(timezone.utc)
+
+
+class BatchPredictionRequest(BaseModel):
+
+    videos: list[dict] = Field(
+        ...,
+        min_length=1,
+        max_length=100,
+        description="A batch containing between 1 and 100 video records."
+    )
 
 
 # ============================================================
@@ -710,6 +720,178 @@ button:disabled {
     display: block;
 }
 
+.batch-card {
+    margin-top: 23px;
+}
+
+.batch-card h2 {
+    margin-bottom: 9px;
+}
+
+.batch-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+    margin-top: 16px;
+}
+
+.batch-actions input {
+    flex: 1 1 260px;
+    min-width: 0;
+}
+
+.batch-actions button {
+    width: auto;
+    flex: 1 1 170px;
+}
+
+button.secondary {
+    background: #e2e8f0;
+    color: #172033;
+}
+
+button.secondary:hover {
+    background: #cbd5e1;
+}
+
+.batch-hint {
+    color: #64748b;
+    font-size: 12px;
+    line-height: 1.6;
+    margin-top: 10px;
+}
+
+.batch-progress {
+    margin-top: 18px;
+}
+
+.progress-track {
+    width: 100%;
+    height: 10px;
+    overflow: hidden;
+    border-radius: 20px;
+    background: #e2e8f0;
+}
+
+.progress-fill {
+    width: 0;
+    height: 100%;
+    background: #2563eb;
+    transition: width .2s ease;
+}
+
+.progress-text {
+    margin-top: 8px;
+    color: #475569;
+    font-size: 12px;
+}
+
+.batch-results {
+    margin-top: 22px;
+}
+
+.batch-summary {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.summary-item {
+    background: #f1f5f9;
+    padding: 10px 13px;
+    border-radius: 9px;
+    color: #334155;
+    font-size: 12px;
+}
+
+.batch-table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+}
+
+.batch-table {
+    width: 100%;
+    min-width: 900px;
+    border-collapse: collapse;
+    font-size: 12px;
+}
+
+.batch-table th,
+.batch-table td {
+    padding: 11px 12px;
+    border-bottom: 1px solid #e2e8f0;
+    text-align: left;
+    vertical-align: top;
+}
+
+.batch-table th {
+    background: #f8fafc;
+    color: #475569;
+    white-space: nowrap;
+}
+
+.batch-table td.video-title {
+    min-width: 220px;
+    max-width: 300px;
+    overflow-wrap: anywhere;
+}
+
+.batch-table tr:last-child td {
+    border-bottom: none;
+}
+
+.batch-tier {
+    display: inline-block;
+    border-radius: 6px;
+    padding: 5px 8px;
+    font-weight: bold;
+}
+
+.batch-tier.low {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+.batch-tier.medium {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.batch-tier.high {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.batch-success {
+    color: #15803d;
+    font-weight: 600;
+}
+
+.batch-failed {
+    color: #b91c1c;
+    font-weight: 600;
+}
+
+.batch-download {
+    margin-top: 15px;
+    max-width: 260px;
+}
+
+@media(max-width: 760px) {
+    .batch-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .batch-actions button {
+        width: 100%;
+    }
+}
+
 footer {
     text-align: center;
     color: #94a3b8;
@@ -863,6 +1045,82 @@ footer a {
 
         </div>
 
+    </section>
+
+    <section class="card batch-card">
+        <h2>Dự đoán hàng loạt video</h2>
+        <p class="description">
+            Tải lên file CSV để dự đoán nhiều video trong một lần.
+            Mỗi kết quả thành công sẽ được lưu riêng vào MinIO.
+        </p>
+
+        <div class="form-group">
+            <label for="batch-file">Chọn file CSV</label>
+            <input id="batch-file"
+                   type="file"
+                   accept=".csv,text/csv">
+        </div>
+
+        <div class="batch-actions">
+            <button type="button"
+                    class="secondary"
+                    id="download-template-button">
+                Tải CSV mẫu
+            </button>
+            <button type="button"
+                    id="batch-predict-button"
+                    disabled>
+                Dự đoán hàng loạt
+            </button>
+        </div>
+
+        <p class="batch-hint" id="batch-file-info">
+            CSV cần có 4 cột: title, channel_title, category_name, published_at.
+            published_at phải có múi giờ, ví dụ 2026-11-20T10:30:00+07:00.
+            Tối đa 100 video mỗi lượt.
+        </p>
+
+        <div class="batch-progress" id="batch-progress" hidden>
+            <div class="progress-track">
+                <div class="progress-fill" id="batch-progress-fill"></div>
+            </div>
+            <p class="progress-text" id="batch-progress-text"></p>
+        </div>
+
+        <div class="error" id="batch-error"></div>
+
+        <div class="batch-results" id="batch-results" hidden>
+            <h3 style="font-size:15px;margin-bottom:12px;">
+                Kết quả dự đoán hàng loạt
+            </h3>
+            <div class="batch-summary" id="batch-summary"></div>
+
+            <div class="batch-table-wrap">
+                <table class="batch-table">
+                    <thead>
+                        <tr>
+                            <th>Dòng</th>
+                            <th>Video</th>
+                            <th>Kênh</th>
+                            <th>Thể loại</th>
+                            <th>Dự đoán</th>
+                            <th>Confidence</th>
+                            <th>Low</th>
+                            <th>Medium</th>
+                            <th>High</th>
+                            <th>MinIO</th>
+                        </tr>
+                    </thead>
+                    <tbody id="batch-results-body"></tbody>
+                </table>
+            </div>
+
+            <button type="button"
+                    class="secondary batch-download"
+                    id="download-results-button">
+                Tải kết quả CSV
+            </button>
+        </div>
     </section>
 
 
@@ -1206,6 +1464,542 @@ form.addEventListener("submit", async function(event) {
 });
 
 
+const batchFileInput = document.getElementById("batch-file");
+const batchButton = document.getElementById("batch-predict-button");
+const batchFileInfo = document.getElementById("batch-file-info");
+const batchError = document.getElementById("batch-error");
+const batchProgress = document.getElementById("batch-progress");
+const batchProgressFill = document.getElementById("batch-progress-fill");
+const batchProgressText = document.getElementById("batch-progress-text");
+const batchResultsSection = document.getElementById("batch-results");
+const batchResultsBody = document.getElementById("batch-results-body");
+const batchSummary = document.getElementById("batch-summary");
+const downloadResultsButton = document.getElementById("download-results-button");
+
+let latestBatchResults = [];
+
+
+function parseCsv(text) {
+
+    const rows = [];
+    let row = [];
+    let field = "";
+    let insideQuotes = false;
+
+    for (let index = 0; index < text.length; index++) {
+
+        const character = text[index];
+        const nextCharacter = text[index + 1];
+
+        if (insideQuotes) {
+
+            if (character === '"' && nextCharacter === '"') {
+                field += '"';
+                index++;
+            } else if (character === '"') {
+                insideQuotes = false;
+            } else {
+                field += character;
+            }
+
+        } else if (character === '"') {
+
+            insideQuotes = true;
+
+        } else if (character === ",") {
+
+            row.push(field);
+            field = "";
+
+        } else if (character === "\n" || character === "\r") {
+
+            if (character === "\r" && nextCharacter === "\n") {
+                index++;
+            }
+
+            row.push(field);
+            rows.push(row);
+            row = [];
+            field = "";
+
+        } else {
+
+            field += character;
+
+        }
+
+    }
+
+    if (field.length > 0 || row.length > 0) {
+        row.push(field);
+        rows.push(row);
+    }
+
+    return rows;
+}
+
+
+function normalizeCsvDate(value, rowNumber) {
+
+    const rawValue = String(value || "").trim();
+
+    if (!rawValue) {
+        throw new Error("Dòng " + rowNumber + ": thiếu published_at.");
+    }
+
+    const hasTimezone = /(Z|[+-]\d{2}:?\d{2})$/i.test(rawValue);
+
+    if (!hasTimezone) {
+        throw new Error(
+            "Dòng " + rowNumber +
+            ": published_at phải có múi giờ, ví dụ +07:00 hoặc Z."
+        );
+    }
+
+    const normalized = rawValue.includes("T")
+        ? rawValue
+        : rawValue.replace(" ", "T");
+
+    const date = new Date(normalized);
+
+    if (Number.isNaN(date.getTime())) {
+        throw new Error(
+            "Dòng " + rowNumber + ": published_at không đúng định dạng ngày giờ."
+        );
+    }
+
+    return date.toISOString();
+}
+
+
+function csvRowsToVideos(csvText) {
+
+    const rows = parseCsv(csvText.replace(/^\uFEFF/, ""));
+
+    if (rows.length < 2) {
+        throw new Error("File CSV không có dữ liệu video.");
+    }
+
+    const headers = rows[0].map(
+        value => String(value || "").trim().toLowerCase().replace(/\s+/g, "_")
+    );
+
+    const aliases = {
+        title: ["title", "video_title"],
+        channel_title: ["channel_title", "channel_name", "channel"],
+        category_name: ["category_name", "category"],
+        published_at: ["published_at", "publishedat", "published_date", "publish_time"]
+    };
+
+    const columnIndexes = {};
+
+    for (const [fieldName, fieldAliases] of Object.entries(aliases)) {
+
+        columnIndexes[fieldName] = headers.findIndex(
+            header => fieldAliases.includes(header)
+        );
+
+        if (columnIndexes[fieldName] < 0) {
+            throw new Error(
+                "Thiếu cột " + fieldName +
+                ". Các cột bắt buộc: title, channel_title, category_name, published_at."
+            );
+        }
+
+    }
+
+    const videos = [];
+
+    for (let index = 1; index < rows.length; index++) {
+
+        const values = rows[index];
+
+        if (values.every(value => !String(value || "").trim())) {
+            continue;
+        }
+
+        const rowNumber = index + 1;
+
+        const getValue = fieldName => {
+            const columnIndex = columnIndexes[fieldName];
+            return String(values[columnIndex] || "").trim();
+        };
+
+        const title = getValue("title");
+        const channelTitle = getValue("channel_title");
+        const categoryName = getValue("category_name");
+        const publishedAt = getValue("published_at");
+
+        videos.push({
+            _row_number: rowNumber,
+            title: title,
+            channel_title: channelTitle,
+            category_name: categoryName,
+            published_at: normalizeCsvDate(publishedAt, rowNumber)
+        });
+
+    }
+
+    if (videos.length === 0) {
+        throw new Error("Không tìm thấy dòng video hợp lệ trong CSV.");
+    }
+
+    if (videos.length > 100) {
+        throw new Error(
+            "File có " + videos.length +
+            " video. Hiện tại giới hạn tối đa là 100 video mỗi lần."
+        );
+    }
+
+    return videos;
+}
+
+
+function appendCsvCell(value) {
+
+    const textValue = String(value ?? "");
+    return '"' + textValue.replace(/"/g, '""') + '"';
+
+}
+
+
+function downloadCsvFile(filename, rows) {
+
+    const csvContent = "\uFEFF" + rows.map(
+        row => row.map(appendCsvCell).join(",")
+    ).join("\r\n");
+
+    const blob = new Blob(
+        [csvContent],
+        { type: "text/csv;charset=utf-8;" }
+    );
+
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement("a");
+
+    link.href = url;
+    link.download = filename;
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+
+    URL.revokeObjectURL(url);
+
+}
+
+
+function updateBatchProgress(processed, total) {
+
+    const percentage = total > 0
+        ? Math.round((processed / total) * 100)
+        : 0;
+
+    batchProgressFill.style.width = percentage + "%";
+
+    batchProgressText.textContent =
+        "Đã xử lý " + processed + "/" + total + " video (" +
+        percentage + "%).";
+
+}
+
+
+function renderBatchResults(results) {
+
+    latestBatchResults = results.slice().sort(
+        (first, second) => first.row_number - second.row_number
+    );
+
+    batchResultsBody.replaceChildren();
+
+    let succeeded = 0;
+    let failed = 0;
+    let saved = 0;
+
+    for (const item of latestBatchResults) {
+
+        const row = document.createElement("tr");
+
+        const addCell = (value, className = "") => {
+            const cell = document.createElement("td");
+            cell.textContent = value;
+            if (className) {
+                cell.className = className;
+            }
+            row.appendChild(cell);
+            return cell;
+        };
+
+        addCell(String(item.row_number ?? ""));
+
+        addCell(item.title || "(Không có tiêu đề)", "video-title");
+        addCell(item.channel_title || "");
+        addCell(item.category_name || "");
+
+        if (item.success) {
+
+            succeeded++;
+
+            const prediction = item.prediction || "";
+            const tier = document.createElement("span");
+
+            tier.className = "batch-tier " + prediction.toLowerCase();
+            tier.textContent = prediction;
+
+            const predictionCell = document.createElement("td");
+            predictionCell.appendChild(tier);
+            row.appendChild(predictionCell);
+
+            addCell((Number(item.confidence) * 100).toFixed(2) + "%");
+
+            const probabilities = item.class_probabilities || {};
+            addCell((Number(probabilities.Low || 0) * 100).toFixed(2) + "%");
+            addCell((Number(probabilities.Medium || 0) * 100).toFixed(2) + "%");
+            addCell((Number(probabilities.High || 0) * 100).toFixed(2) + "%");
+
+            const isSaved = Boolean(item.history && item.history.saved);
+
+            if (isSaved) {
+                saved++;
+            }
+
+            addCell(isSaved ? "Đã lưu" : "Chưa lưu");
+
+        } else {
+
+            failed++;
+
+            addCell("Lỗi", "batch-failed");
+            addCell("-");
+            addCell("-");
+            addCell("-");
+            addCell("-");
+            addCell("Lỗi: " + (item.error || "Không thể dự đoán."), "batch-failed");
+
+        }
+
+        batchResultsBody.appendChild(row);
+
+    }
+
+    const summaryItems = [
+        ["Tổng số video", latestBatchResults.length],
+        ["Dự đoán thành công", succeeded],
+        ["Thất bại", failed],
+        ["Đã lưu MinIO", saved]
+    ];
+
+    batchSummary.replaceChildren();
+
+    for (const [label, value] of summaryItems) {
+
+        const item = document.createElement("div");
+        item.className = "summary-item";
+        item.textContent = label + ": " + value;
+        batchSummary.appendChild(item);
+
+    }
+
+    batchResultsSection.hidden = false;
+
+}
+
+
+function downloadBatchResults() {
+
+    const rows = [
+        [
+            "row_number",
+            "title",
+            "channel_title",
+            "category_name",
+            "prediction",
+            "confidence",
+            "prob_low",
+            "prob_medium",
+            "prob_high",
+            "history_saved",
+            "history_object_key",
+            "error"
+        ]
+    ];
+
+    for (const item of latestBatchResults) {
+
+        const probabilities = item.class_probabilities || {};
+        const history = item.history || {};
+
+        rows.push([
+            item.row_number ?? "",
+            item.title || "",
+            item.channel_title || "",
+            item.category_name || "",
+            item.prediction || "",
+            item.confidence ?? "",
+            probabilities.Low ?? "",
+            probabilities.Medium ?? "",
+            probabilities.High ?? "",
+            history.saved ? "true" : "false",
+            history.object_key || "",
+            item.error || ""
+        ]);
+
+    }
+
+    downloadCsvFile("youtube_batch_predictions.csv", rows);
+
+}
+
+
+batchFileInput.addEventListener("change", function() {
+
+    const file = batchFileInput.files[0];
+
+    batchButton.disabled = !file;
+    batchError.classList.remove("visible");
+    batchResultsSection.hidden = true;
+
+    if (file) {
+        batchFileInfo.textContent =
+            "Đã chọn: " + file.name +
+            " (" + (file.size / 1024).toFixed(1) + " KB). Tối đa 100 video mỗi lượt.";
+    } else {
+        batchFileInfo.textContent =
+            "CSV cần có 4 cột: title, channel_title, category_name, published_at. " +
+            "published_at phải có múi giờ, ví dụ 2026-11-20T10:30:00+07:00. " +
+            "Tối đa 100 video mỗi lượt.";
+    }
+
+});
+
+
+document.getElementById("download-template-button").addEventListener(
+    "click",
+    function() {
+
+        downloadCsvFile("youtube_prediction_template.csv", [
+            ["title", "channel_title", "category_name", "published_at"],
+            [
+                "Thử thách 24h sinh tồn",
+                "Kênh A",
+                "Entertainment",
+                "2026-11-20T10:30:00+07:00"
+            ],
+            [
+                "MV ca nhạc mới",
+                "Kênh B",
+                "Music",
+                "2026-11-21T19:00:00+07:00"
+            ]
+        ]);
+
+    }
+);
+
+
+downloadResultsButton.addEventListener(
+    "click",
+    downloadBatchResults
+);
+
+
+batchButton.addEventListener("click", async function() {
+
+    const file = batchFileInput.files[0];
+
+    if (!file) {
+        return;
+    }
+
+    batchButton.disabled = true;
+    batchFileInput.disabled = true;
+    batchError.classList.remove("visible");
+    batchResultsSection.hidden = true;
+    batchProgress.hidden = false;
+    batchProgressFill.style.width = "0%";
+    batchProgressText.textContent = "Đang đọc file CSV...";
+
+    try {
+
+        const csvText = await file.text();
+        const videos = csvRowsToVideos(csvText);
+        const allResults = [];
+        const chunkSize = 20;
+
+        batchProgressText.textContent =
+            "Đã đọc " + videos.length +
+            " video. Bắt đầu dự đoán...";
+
+        for (let start = 0; start < videos.length; start += chunkSize) {
+
+            const chunk = videos.slice(start, start + chunkSize);
+            const response = await fetch("/predict/batch", {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json"
+                },
+                body: JSON.stringify({ videos: chunk })
+            });
+
+            let data;
+
+            try {
+                data = await response.json();
+            } catch (error) {
+                throw new Error("API trả về phản hồi không hợp lệ.");
+            }
+
+            if (!response.ok) {
+                throw new Error(
+                    data.detail || "Batch prediction request failed."
+                );
+            }
+
+            if (!Array.isArray(data.results)) {
+                throw new Error("API không trả về danh sách kết quả.");
+            }
+
+            allResults.push(...data.results);
+
+            const processed = Math.min(
+                start + chunk.length,
+                videos.length
+            );
+
+            updateBatchProgress(processed, videos.length);
+
+            batchProgressText.textContent =
+                "Đã xử lý " + processed + "/" + videos.length +
+                " video. Đang tiếp tục...";
+        }
+
+        renderBatchResults(allResults);
+
+        const failedCount = allResults.filter(
+            item => !item.success
+        ).length;
+
+        batchProgressText.textContent =
+            "Hoàn tất: " + (allResults.length - failedCount) +
+            " thành công, " + failedCount + " thất bại.";
+
+    } catch (error) {
+
+        batchError.textContent =
+            "Không thể xử lý file CSV: " + error.message;
+
+        batchError.classList.add("visible");
+
+    } finally {
+
+        batchButton.disabled = false;
+        batchFileInput.disabled = false;
+        batchButton.textContent = "Dự đoán hàng loạt";
+
+    }
+
+});
+
+
 setDefaultDateTime();
 
 checkHealth();
@@ -1514,7 +2308,238 @@ def predict(request: PredictionRequest):
 
 
 # ============================================================
-# 14. API INFORMATION
+# 14. BATCH PREDICTION ENDPOINT
+# ============================================================
+
+@app.post(
+    "/predict/batch",
+    tags=["Prediction"]
+)
+def predict_batch(request: BatchPredictionRequest):
+
+    model = app.state.model
+    total = len(request.videos)
+
+    # Validate each row separately so one invalid video does not
+    # prevent the remaining valid videos from being processed.
+    valid_items = []
+    results = [None] * total
+
+    for index, raw_video in enumerate(request.videos):
+
+        row_number = raw_video.get("_row_number", index + 2)
+
+        try:
+            video_request = PredictionRequest.model_validate({
+                key: value
+                for key, value in raw_video.items()
+                if not key.startswith("_")
+            })
+
+            valid_items.append((
+                index,
+                row_number,
+                video_request
+            ))
+
+        except ValidationError as error:
+
+            error_message = "; ".join(
+                f"{'.'.join(str(part) for part in item['loc'])}: {item['msg']}"
+                for item in error.errors()
+            )
+
+            results[index] = {
+                "success": False,
+                "row_number": row_number,
+                "title": str(raw_video.get("title", "")),
+                "channel_title": str(raw_video.get("channel_title", "")),
+                "category_name": str(raw_video.get("category_name", "")),
+                "error": error_message
+            }
+
+    # Run model inference for all valid records in one batch.
+    if valid_items:
+
+        try:
+
+            feature_frames = [
+                build_features(item[2])
+                for item in valid_items
+            ]
+
+            input_data = pd.concat(
+                feature_frames,
+                ignore_index=True
+            )
+
+            predictions = model.predict(input_data)
+            probabilities_matrix = model.predict_proba(input_data)
+
+            classes = [
+                str(item)
+                for item in model.classes_
+            ]
+
+        except Exception as error:
+
+            logger.exception("Batch model prediction failed.")
+
+            for index, row_number, video_request in valid_items:
+                results[index] = {
+                    "success": False,
+                    "row_number": row_number,
+                    "title": video_request.title,
+                    "channel_title": video_request.channel_title,
+                    "category_name": video_request.category_name,
+                    "error": "Model prediction failed."
+                }
+
+        else:
+
+            for item_position, (
+                original_index,
+                row_number,
+                video_request
+            ) in enumerate(valid_items):
+
+                prediction = str(predictions[item_position])
+
+                probabilities = {
+                    class_name: float(probability)
+                    for class_name, probability in zip(
+                        classes,
+                        probabilities_matrix[item_position]
+                    )
+                }
+
+                confidence = probabilities.get(
+                    prediction,
+                    0.0
+                )
+
+                prediction_id = str(uuid.uuid4())
+
+                predicted_at = datetime.now(
+                    timezone.utc
+                ).isoformat()
+
+                history_record = {
+                    "prediction_id": prediction_id,
+                    "schema_version": 1,
+                    "predicted_at": predicted_at,
+                    "title": video_request.title,
+                    "channel_title": video_request.channel_title,
+                    "category_name": video_request.category_name,
+                    "published_at": video_request.published_at.isoformat(),
+                    "predicted_tier": prediction,
+                    "confidence": confidence,
+                    "prob_low": probabilities.get("Low", 0.0),
+                    "prob_medium": probabilities.get("Medium", 0.0),
+                    "prob_high": probabilities.get("High", 0.0),
+                    "model_id": MODEL_URI.split("/")[-1],
+                    "source_run_id": getattr(
+                        app.state.model_info,
+                        "run_id",
+                        None
+                    )
+                }
+
+                history_status = {
+                    "saved": False,
+                    "bucket": MINIO_BUCKET,
+                    "object_key": None,
+                    "message": None
+                }
+
+                if app.state.history_storage_ready:
+
+                    try:
+                        object_key = save_prediction_history(
+                            history_record
+                        )
+
+                        history_status["saved"] = True
+                        history_status["object_key"] = object_key
+                        history_status["message"] = (
+                            "Prediction history saved successfully."
+                        )
+
+                    except Exception:
+
+                        logger.exception(
+                            "Batch prediction succeeded but history saving failed."
+                        )
+
+                        history_status["message"] = (
+                            "Prediction succeeded, but history could not be saved."
+                        )
+
+                else:
+
+                    history_status["message"] = (
+                        "MinIO history storage is unavailable."
+                    )
+
+                results[original_index] = {
+                    "success": True,
+                    "row_number": row_number,
+                    "prediction_id": prediction_id,
+                    "predicted_at": predicted_at,
+                    "title": video_request.title,
+                    "channel_title": video_request.channel_title,
+                    "category_name": video_request.category_name,
+                    "published_at_utc": video_request.published_at.isoformat(),
+                    "prediction": prediction,
+                    "confidence": confidence,
+                    "class_probabilities": probabilities,
+                    "history": history_status
+                }
+
+    final_results = [
+        item for item in results
+        if item is not None
+    ]
+
+    succeeded = sum(
+        1 for item in final_results
+        if item["success"]
+    )
+
+    failed = total - succeeded
+
+    saved = sum(
+        1 for item in final_results
+        if item["success"]
+        and item.get("history", {}).get("saved", False)
+    )
+
+    return {
+        "success": True,
+        "total": total,
+        "succeeded": succeeded,
+        "failed": failed,
+        "saved": saved,
+        "results": final_results,
+        "model": {
+            "model_id": MODEL_URI.split("/")[-1],
+            "source_run_id": getattr(
+                app.state.model_info,
+                "run_id",
+                None
+            ),
+            "type": "RandomForestClassifier"
+        },
+        "note": (
+            "Low, Medium and High are relative engagement classes "
+            "learned from the training dataset. Predicted probabilities "
+            "are not guarantees of future video performance."
+        )
+    }
+
+
+# ============================================================
+# 15. API INFORMATION
 # ============================================================
 
 @app.get(
@@ -1527,7 +2552,7 @@ def api_information():
 
         "application": "YouTube Engagement Prediction API",
 
-        "version": "1.1.0",
+        "version": "1.2.0",
 
         "web_interface": "/",
 
@@ -1538,6 +2563,7 @@ def api_information():
         "model_information": "/model-info",
 
         "prediction": "/predict",
+        "batch_prediction": "/predict/batch",
 
         "history_storage": (
             f"s3://{MINIO_BUCKET}/bronze/prediction_requests/"

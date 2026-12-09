@@ -235,22 +235,29 @@ services:
     depends_on:
       - hive-metastore
 
-  # ===================================================
+    # ===================================================
   # 10. METABASE VISUALIZATION
   # ===================================================
   metabase:
-    image: metabase/metabase:latest
+    image: metabase/metabase:lakehouse-migrated-v0.65.3.6
     container_name: youtube-metabase
     hostname: metabase
     restart: unless-stopped
     ports:
       - "127.0.0.1:3000:3000"
     environment:
-      - MB_DB_TYPE=h2
+      - MB_DB_TYPE=postgres
+      - MB_DB_DBNAME=metabase_app
+      - MB_DB_PORT=5432
+      - MB_DB_USER=lakehouse
+      - MB_DB_PASS=${POSTGRES_PASSWORD}
+      - MB_DB_HOST=postgres
     depends_on:
+      - postgres
       - trino
     networks:
       - lakehouse-net
+      - default
 
   # ===================================================
   # 11. MLFLOW - MODEL REGISTRY & TRACKING

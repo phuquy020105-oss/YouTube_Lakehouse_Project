@@ -59,3 +59,19 @@ airflow/logs/
 data/raw/
 data/checkpoints/
 .env
+
+# Local-only backups and recovery
+/.git.broken_*/
+/archive/
+/backups/
+*.backup
+
+# Local test files
+/youtube_batch_test.csv
+
+# Trino runtime logs and PID
+/config/trino/etc/data/var/log/
+/config/trino/etc/data/var/run/
+
+# Trino runtime data - local only
+/config/trino/etc/data/
