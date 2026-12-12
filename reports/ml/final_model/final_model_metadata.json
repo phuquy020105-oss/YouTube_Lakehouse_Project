@@ -1,0 +1,68 @@
+{
+  "model_name": "YouTube Engagement Tier Random Forest Full V2",
+  "algorithm": "RandomForestClassifier",
+  "feature_profile": "full_v2",
+  "feature_count": 22,
+  "feature_columns": [
+    "title",
+    "channel_title",
+    "category_name",
+    "published_year",
+    "published_hour_sin",
+    "published_hour_cos",
+    "published_dayofweek_sin",
+    "published_dayofweek_cos",
+    "published_month_sin",
+    "published_month_cos",
+    "title_char_count",
+    "title_word_count",
+    "channel_title_char_count",
+    "title_unique_word_ratio",
+    "title_avg_word_length",
+    "title_uppercase_ratio",
+    "title_digit_ratio",
+    "title_exclamation_count",
+    "title_question_count",
+    "title_hashtag_count",
+    "title_punctuation_count",
+    "title_symbol_count"
+  ],
+  "classes": [
+    "Low",
+    "Medium",
+    "High"
+  ],
+  "target": "engagement_rate",
+  "target_definition": "global_train_terciles",
+  "thresholds": {
+    "Low": "<= 0.53%",
+    "Medium": "> 0.53% and <= 1.33%",
+    "High": "> 1.33%"
+  },
+  "training_rows": 36342,
+  "unique_channels": 6248,
+  "data_source": "Trino Delta Lake Gold",
+  "leakage_policy": "views, likes, comments and engagement_rate excluded from input features",
+  "training_parameters": {
+    "class_weight": "balanced_subsample",
+    "max_depth": 16,
+    "max_features": "sqrt",
+    "min_samples_leaf": 3,
+    "n_estimators": 120,
+    "random_state": 42
+  },
+  "mlflow": {
+    "experiment_id": "9",
+    "experiment_name": "YouTube_Engagement_Tier_Final",
+    "run_id": "36a42a441d7a472d802a621414522ae5",
+    "model_uri": "models:/m-c62f1199f11d49ef86543acc8d05c751",
+    "artifact_uri": "s3://youtube-lakehouse/mlflow_artifacts/9/36a42a441d7a472d802a621414522ae5/artifacts",
+    "status": "FINISHED"
+  },
+  "artifact_inventory": [
+    "code/preprocessing.py",
+    "model_metadata.json",
+    "training_data/class_distribution.json"
+  ],
+  "note": "Final fit on all eligible Gold rows after model selection; no holdout metrics are reported for this all-data fit. Quality is documented by separate group validation experiments."
+}

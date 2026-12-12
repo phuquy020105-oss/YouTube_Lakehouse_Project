@@ -75,3 +75,6 @@ data/checkpoints/
 
 # Trino runtime data - local only
 /config/trino/etc/data/
+
+# Local ML virtual environment
+.venv-ml/

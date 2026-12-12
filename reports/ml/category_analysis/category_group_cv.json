@@ -1,0 +1,28 @@
+{
+  "experiment_id": "8",
+  "experiment_name": "YouTube_Engagement_Category_Stratified_Group_CV",
+  "run_name": "RF_Category_Group_CV",
+  "run_id": "4993c3d58dbc4ca8b77ef0375f4cd28d",
+  "status": "FINISHED",
+  "parameters": {
+    "cv_splits": 5,
+    "feature_profile": "full_v2",
+    "high_threshold": 1.33,
+    "low_threshold": 0.53,
+    "outer_holdout_rows": 7269,
+    "random_state": 42,
+    "stratification_label": "category_name + global_engagement_tier",
+    "train_channels": 4973,
+    "train_rows": 29073
+  },
+  "metrics": {
+    "comedy_f1_macro_oof": 0.553608150756197,
+    "comedy_medium_recall_oof": 0.26890243902439026,
+    "entertainment_f1_macro_oof": 0.5088281116446133,
+    "entertainment_medium_recall_oof": 0.3951367781155015,
+    "gaming_f1_macro_oof": 0.40826032641129606,
+    "gaming_medium_recall_oof": 0.36774193548387096,
+    "music_f1_macro_oof": 0.5092132922887606,
+    "music_medium_recall_oof": 0.37026476578411405
+  }
+}

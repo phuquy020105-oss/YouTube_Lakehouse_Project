@@ -1,0 +1,2415 @@
+{
+  "success": true,
+  "total": 100,
+  "succeeded": 100,
+  "failed": 0,
+  "saved": 100,
+  "results": [
+    {
+      "success": true,
+      "row_number": 2,
+      "prediction_id": "d2cff0a9-e3fe-4507-ac6f-cfeab423c8c4",
+      "predicted_at": "2026-12-12T15:32:02.183012+00:00",
+      "video_id": "AlUEknvFRNY",
+      "title": "[NHẠC CHẾ] SAO ĐỎ ĐẠI CHIẾN | VÊ VÊ | OFFICIAL MV",
+      "channel_title": "Vê Vê Channel",
+      "category_name": "Music",
+      "published_at_utc": "2026-06-12T03:00:07+00:00",
+      "prediction": "Low",
+      "confidence": 0.46113804617903453,
+      "class_probabilities": {
+        "High": 0.20307816185229147,
+        "Low": 0.46113804617903453,
+        "Medium": 0.3357837919686719
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/d2cff0a9-e3fe-4507-ac6f-cfeab423c8c4.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 3,
+      "prediction_id": "ca68229c-18d0-4586-a665-dcd6706a36c3",
+      "predicted_at": "2026-12-12T15:32:02.187177+00:00",
+      "video_id": "tjZUU98YIOI",
+      "title": "Dientes Sanos 😁🪥 ¡Me Los Lavo Con Alegría! 💙 #CancionesInfantiles #PlimPlim #Shorts",
+      "channel_title": "El Payaso Plim Plim",
+      "category_name": "Music",
+      "published_at_utc": "2026-03-12T20:00:49+00:00",
+      "prediction": "Low",
+      "confidence": 0.5795027937244625,
+      "class_probabilities": {
+        "High": 0.19376660391248934,
+        "Low": 0.5795027937244625,
+        "Medium": 0.22673060236304857
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/ca68229c-18d0-4586-a665-dcd6706a36c3.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 4,
+      "prediction_id": "21617f24-88ba-48bf-b8df-b915f4e19c4d",
+      "predicted_at": "2026-12-12T15:32:02.191027+00:00",
+      "video_id": "zgU87U-K14U",
+      "title": "Nachan Nu Jee Karda | Angrezi Medium | Irrfan, Radhika, Deepak, Kareena | Romy, Nikhita | Tanishk B",
+      "channel_title": "T-Series",
+      "category_name": "Music",
+      "published_at_utc": "2020-02-28T06:35:07+00:00",
+      "prediction": "Medium",
+      "confidence": 0.40709792019860774,
+      "class_probabilities": {
+        "High": 0.3028291554509295,
+        "Low": 0.2900729243504626,
+        "Medium": 0.40709792019860774
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/21617f24-88ba-48bf-b8df-b915f4e19c4d.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 5,
+      "prediction_id": "e9c91de5-bcc0-4f9a-966e-edbb4b42efd9",
+      "predicted_at": "2026-12-12T15:32:02.194263+00:00",
+      "video_id": "FXKzeWytpp0",
+      "title": "Hướng dẫn Recorder Happy birth day - Sáo trúc Thanh Tùng",
+      "channel_title": "Trần Thanh Tùng",
+      "category_name": "Music",
+      "published_at_utc": "2024-08-30T10:28:46+00:00",
+      "prediction": "Low",
+      "confidence": 0.3820356419983003,
+      "class_probabilities": {
+        "High": 0.23847595476322012,
+        "Low": 0.3820356419983003,
+        "Medium": 0.37948840323847854
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/e9c91de5-bcc0-4f9a-966e-edbb4b42efd9.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 6,
+      "prediction_id": "757efd92-d259-4a6e-9218-71dd9aefd593",
+      "predicted_at": "2026-12-12T15:32:02.197248+00:00",
+      "video_id": "cnHzo18EFzw",
+      "title": "VSTRA - PHONG",
+      "channel_title": "VSTRA",
+      "category_name": "Music",
+      "published_at_utc": "2023-11-11T13:14:00+00:00",
+      "prediction": "Medium",
+      "confidence": 0.36177428841809517,
+      "class_probabilities": {
+        "High": 0.3148890875214576,
+        "Low": 0.323336624060444,
+        "Medium": 0.36177428841809517
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/757efd92-d259-4a6e-9218-71dd9aefd593.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 7,
+      "prediction_id": "bce9a089-a80c-4b40-a075-883391391c13",
+      "predicted_at": "2026-12-12T15:32:02.200311+00:00",
+      "video_id": "XZzNmDpEyGk",
+      "title": "Ai đi không hẹn về Sao đậm tình Hai Quê #shorts Dân Ca Từ Như Tài",
+      "channel_title": "Từ Như Tài Official",
+      "category_name": "Music",
+      "published_at_utc": "2022-09-05T13:00:14+00:00",
+      "prediction": "High",
+      "confidence": 0.5041422377395811,
+      "class_probabilities": {
+        "High": 0.5041422377395811,
+        "Low": 0.08739961828677499,
+        "Medium": 0.40845814397364405
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/bce9a089-a80c-4b40-a075-883391391c13.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 8,
+      "prediction_id": "13f6c01f-c81e-4775-8e7a-15a1295cf71d",
+      "predicted_at": "2026-12-12T15:32:02.205916+00:00",
+      "video_id": "FIowbXSAT4U",
+      "title": "NGỌC PHỤNG x QUỲNH TRANG | Từ Ngày Gặp Em - Một sáng tác mới của Ngọc Phụng",
+      "channel_title": "Ngọc Phụng Official",
+      "category_name": "Music",
+      "published_at_utc": "2024-09-30T13:20:29+00:00",
+      "prediction": "Low",
+      "confidence": 0.5141032815628945,
+      "class_probabilities": {
+        "High": 0.1891816050591187,
+        "Low": 0.5141032815628945,
+        "Medium": 0.2967151133779869
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/13f6c01f-c81e-4775-8e7a-15a1295cf71d.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 9,
+      "prediction_id": "1cd3acc5-a855-4c04-8782-3fc634918e86",
+      "predicted_at": "2026-12-12T15:32:02.209905+00:00",
+      "video_id": "LD-M1c0_Jio",
+      "title": "x2 sự yêu em – ANH TÚ ATUS | Official Music Video",
+      "channel_title": "Anh Tú Atus",
+      "category_name": "Music",
+      "published_at_utc": "2023-11-12T13:00:19+00:00",
+      "prediction": "Medium",
+      "confidence": 0.44336213311405853,
+      "class_probabilities": {
+        "High": 0.27030061880913003,
+        "Low": 0.28633724807681105,
+        "Medium": 0.44336213311405853
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/1cd3acc5-a855-4c04-8782-3fc634918e86.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 10,
+      "prediction_id": "0e38dcfc-2913-4e24-b78e-af8a229d7e5e",
+      "predicted_at": "2026-12-12T15:32:02.215310+00:00",
+      "video_id": "9EwRg77DyM4",
+      "title": "Em Tập Lái Ô Tô, Bo Bí Bo Bo Bo Em Lái Xe Ô Tô - Nhạc Thiếu Nhi Vui Nhộn Hay Nhất",
+      "channel_title": "VnKids - Nursery Rhymes",
+      "category_name": "Music",
+      "published_at_utc": "2019-01-10T22:30:02+00:00",
+      "prediction": "Low",
+      "confidence": 0.8785759942039751,
+      "class_probabilities": {
+        "High": 0.03360459737958051,
+        "Low": 0.8785759942039751,
+        "Medium": 0.08781940841644485
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/0e38dcfc-2913-4e24-b78e-af8a229d7e5e.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 11,
+      "prediction_id": "d93e0f96-339e-46c4-8fd9-62a9e9e11919",
+      "predicted_at": "2026-12-12T15:32:02.218342+00:00",
+      "video_id": "vVhKA9Av6vA",
+      "title": "'bao tiền một mớ bình yên?' - 14 Casper & Bon Nghiêm (Official) (Track 09 - Album 'SỐ KHÔNG')",
+      "channel_title": "14 Casper",
+      "category_name": "Music",
+      "published_at_utc": "2020-12-23T13:00:13+00:00",
+      "prediction": "Low",
+      "confidence": 0.4167723769942835,
+      "class_probabilities": {
+        "High": 0.22473939949315871,
+        "Low": 0.4167723769942835,
+        "Medium": 0.35848822351255716
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/d93e0f96-339e-46c4-8fd9-62a9e9e11919.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 12,
+      "prediction_id": "1b7fe87e-9f08-419c-8ed0-293397cda37f",
+      "predicted_at": "2026-12-12T15:32:02.220886+00:00",
+      "video_id": "F8a3NvCFlwk",
+      "title": "Phạm Thu Hà | Mashup 'AI YÊU BÁC HỒ CHÍ MINH HƠN THIẾU NIÊN NHI ĐỒNG & BÁC HỒ NGƯỜI CHO EM TẤT CẢ'",
+      "channel_title": "Hoa Vàng Một Đoá",
+      "category_name": "Music",
+      "published_at_utc": "2025-08-10T15:19:27+00:00",
+      "prediction": "Low",
+      "confidence": 0.55896587911205,
+      "class_probabilities": {
+        "High": 0.17196365772358474,
+        "Low": 0.55896587911205,
+        "Medium": 0.26907046316436534
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/1b7fe87e-9f08-419c-8ed0-293397cda37f.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 13,
+      "prediction_id": "43f84cc4-1afe-46a1-88d2-d0350fec960b",
+      "predicted_at": "2026-12-12T15:32:02.223717+00:00",
+      "video_id": "xuSVtS0_Tkg",
+      "title": "LK Lại Nhớ Người Yêu | Đan Nguyên | Phi Nhung | Mạnh Quỳnh",
+      "channel_title": "Thuy Nga",
+      "category_name": "Music",
+      "published_at_utc": "2020-06-01T13:00:36+00:00",
+      "prediction": "Low",
+      "confidence": 0.3948310791069755,
+      "class_probabilities": {
+        "High": 0.24733180220234566,
+        "Low": 0.3948310791069755,
+        "Medium": 0.35783711869067786
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/43f84cc4-1afe-46a1-88d2-d0350fec960b.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 14,
+      "prediction_id": "d34cd2e6-94af-4053-8a61-db36fbb8e1a4",
+      "predicted_at": "2026-12-12T15:32:02.227758+00:00",
+      "video_id": "-Xwe6AmrKO4",
+      "title": "Liên Khúc Cháu Yêu Bà ♫ Ai Cũng Yêu Chú Mèo ♫  Nhạc Thiếu Nhi Vui Nhộn Hay Nhất",
+      "channel_title": "Kênh Thiếu Nhi - BHMEDIA",
+      "category_name": "Music",
+      "published_at_utc": "2019-04-20T00:08:45+00:00",
+      "prediction": "Low",
+      "confidence": 0.8936143250914251,
+      "class_probabilities": {
+        "High": 0.033747052869016025,
+        "Low": 0.8936143250914251,
+        "Medium": 0.07263862203955856
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/d34cd2e6-94af-4053-8a61-db36fbb8e1a4.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 15,
+      "prediction_id": "65ebee8d-49b9-4c3a-862a-9f88b04c3383",
+      "predicted_at": "2026-12-12T15:32:02.231941+00:00",
+      "video_id": "iAtoZar5W58",
+      "title": "Aaya Sher - Lyrical | The Paradise | Nani | Anirudh Ravichander | Srikanth Odela",
+      "channel_title": "Saregama Telugu",
+      "category_name": "Music",
+      "published_at_utc": "2026-02-24T14:44:06+00:00",
+      "prediction": "Medium",
+      "confidence": 0.3703679023063876,
+      "class_probabilities": {
+        "High": 0.301532780205925,
+        "Low": 0.3280993174876857,
+        "Medium": 0.3703679023063876
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/65ebee8d-49b9-4c3a-862a-9f88b04c3383.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 16,
+      "prediction_id": "a3b687f7-36cc-4b2b-a366-63bb21dddc65",
+      "predicted_at": "2026-12-12T15:32:02.235149+00:00",
+      "video_id": "XtBXxnmPYwU",
+      "title": "DY - Sonríele (Video Oficial)",
+      "channel_title": "Daddy Yankee",
+      "category_name": "Music",
+      "published_at_utc": "2025-07-10T04:00:07+00:00",
+      "prediction": "Low",
+      "confidence": 0.4458045324992904,
+      "class_probabilities": {
+        "High": 0.20040180084774492,
+        "Low": 0.4458045324992904,
+        "Medium": 0.3537936666529648
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/a3b687f7-36cc-4b2b-a366-63bb21dddc65.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 17,
+      "prediction_id": "76ba8a50-130f-4ceb-837f-e88667cd0eea",
+      "predicted_at": "2026-12-12T15:32:02.237947+00:00",
+      "video_id": "KqbD0_OiCgQ",
+      "title": "LỆ CỐ NHÂN || CẦN VINH x LEE KEN x BẢO JEN || OFFICIAL MUSIC VIDEO || Chúng ta có duyên không phận",
+      "channel_title": "ECM SQUAD Official",
+      "category_name": "Music",
+      "published_at_utc": "2023-10-04T12:00:16+00:00",
+      "prediction": "Low",
+      "confidence": 0.456972092698741,
+      "class_probabilities": {
+        "High": 0.1985167194748361,
+        "Low": 0.456972092698741,
+        "Medium": 0.3445111878264212
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/76ba8a50-130f-4ceb-837f-e88667cd0eea.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 18,
+      "prediction_id": "aba71368-c908-474d-b891-5ce55e735b78",
+      "predicted_at": "2026-12-12T15:32:02.240699+00:00",
+      "video_id": "BOepJVT2NMw",
+      "title": "Şehinşah - Pirana",
+      "channel_title": "netd müzik",
+      "category_name": "Music",
+      "published_at_utc": "2019-02-08T21:00:51+00:00",
+      "prediction": "High",
+      "confidence": 0.38435176567657275,
+      "class_probabilities": {
+        "High": 0.38435176567657275,
+        "Low": 0.29589261084149315,
+        "Medium": 0.319755623481931
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/aba71368-c908-474d-b891-5ce55e735b78.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 19,
+      "prediction_id": "f287b82a-284d-4493-9025-ea31be342066",
+      "predicted_at": "2026-12-12T15:32:02.244176+00:00",
+      "video_id": "rCoPr8UwRMc",
+      "title": "Waalian : Harnoor (Full Song) Gifty | The Kidd | Rubbal GTR | Punjabi Song | JattLife Studios",
+      "channel_title": "Jatt Life Studios",
+      "category_name": "Music",
+      "published_at_utc": "2020-08-10T11:38:27+00:00",
+      "prediction": "Medium",
+      "confidence": 0.4092624513647804,
+      "class_probabilities": {
+        "High": 0.26469742185329814,
+        "Low": 0.3260401267819218,
+        "Medium": 0.4092624513647804
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/f287b82a-284d-4493-9025-ea31be342066.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 20,
+      "prediction_id": "2ad432eb-be5e-4423-9991-e226497fc876",
+      "predicted_at": "2026-12-12T15:32:02.247878+00:00",
+      "video_id": "72qtZ2ezb44",
+      "title": "Gói Con Tim Làm Quà (Bò Sữa Bay Original Soundtrack)",
+      "channel_title": "Nguyễn Hùng - Topic",
+      "category_name": "Music",
+      "published_at_utc": "2026-08-18T11:08:19+00:00",
+      "prediction": "High",
+      "confidence": 0.3485226306604527,
+      "class_probabilities": {
+        "High": 0.3485226306604527,
+        "Low": 0.33238151179390846,
+        "Medium": 0.319095857545637
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/2ad432eb-be5e-4423-9991-e226497fc876.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 21,
+      "prediction_id": "7fe30389-c574-45da-baf3-7e1c8a19ef80",
+      "predicted_at": "2026-12-12T15:32:02.250336+00:00",
+      "video_id": "TYrcdhots80",
+      "title": "Morat - A Dónde Vamos (Video Oficial)",
+      "channel_title": "MoratVEVO",
+      "category_name": "Music",
+      "published_at_utc": "2019-10-31T23:00:11+00:00",
+      "prediction": "Low",
+      "confidence": 0.4387412818336241,
+      "class_probabilities": {
+        "High": 0.21159925955661552,
+        "Low": 0.4387412818336241,
+        "Medium": 0.34965945860975917
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/7fe30389-c574-45da-baf3-7e1c8a19ef80.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 22,
+      "prediction_id": "e27fcdf8-9924-4277-88b7-05cdff2e006b",
+      "predicted_at": "2026-12-12T15:32:02.252881+00:00",
+      "video_id": "7fIBe19pzK0",
+      "title": "[HiddenGem Mixtape] 8. The Last Finale. - B Ray",
+      "channel_title": "EvB Records",
+      "category_name": "Music",
+      "published_at_utc": "2021-06-16T10:39:36+00:00",
+      "prediction": "High",
+      "confidence": 0.362668981892465,
+      "class_probabilities": {
+        "High": 0.362668981892465,
+        "Low": 0.30013384924672176,
+        "Medium": 0.3371971688608117
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/e27fcdf8-9924-4277-88b7-05cdff2e006b.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 23,
+      "prediction_id": "6cfb5ee3-58d2-4a56-937c-36384840ea83",
+      "predicted_at": "2026-12-12T15:32:02.255036+00:00",
+      "video_id": "Up_EhNLIOnk",
+      "title": "MẸ ƠI CON ĐÓI - BỐ CON SÂU [Video giúp cả thế giới ăn ngon!!!]",
+      "channel_title": "Bố Con Sâu",
+      "category_name": "Music",
+      "published_at_utc": "2019-10-07T13:12:47+00:00",
+      "prediction": "Low",
+      "confidence": 0.3801747558313843,
+      "class_probabilities": {
+        "High": 0.26622328714064314,
+        "Low": 0.3801747558313843,
+        "Medium": 0.35360195702796976
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/6cfb5ee3-58d2-4a56-937c-36384840ea83.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 24,
+      "prediction_id": "4f3f61c6-19b2-417f-b4a9-1dae3202492e",
+      "predicted_at": "2026-12-12T15:32:02.258820+00:00",
+      "video_id": "2dwDsqiC808",
+      "title": "Không Trọn Vẹn Nữa - Châu Khải Phong | Thương Võ Cover",
+      "channel_title": "THƯƠNG VÕ OFFICIAL",
+      "category_name": "Music",
+      "published_at_utc": "2022-01-04T12:57:42+00:00",
+      "prediction": "Low",
+      "confidence": 0.47372792666256797,
+      "class_probabilities": {
+        "High": 0.18753627146138482,
+        "Low": 0.47372792666256797,
+        "Medium": 0.3387358018760454
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/4f3f61c6-19b2-417f-b4a9-1dae3202492e.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 25,
+      "prediction_id": "a4b6f62b-4b56-4695-91f6-53497c7ec598",
+      "predicted_at": "2026-12-12T15:32:02.262239+00:00",
+      "video_id": "XTVWGjWJAdI",
+      "title": "KHÔNG YÊU ĐỪNG GÂY THƯƠNG NHỚ - LYLY & KARIK | Official MV",
+      "channel_title": "Superbrothers",
+      "category_name": "Music",
+      "published_at_utc": "2019-07-31T12:57:48+00:00",
+      "prediction": "Low",
+      "confidence": 0.4055421382139179,
+      "class_probabilities": {
+        "High": 0.19843189094315464,
+        "Low": 0.4055421382139179,
+        "Medium": 0.39602597084292573
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/a4b6f62b-4b56-4695-91f6-53497c7ec598.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 26,
+      "prediction_id": "b89679a7-47c3-4d61-a22c-29a1c5c87679",
+      "predicted_at": "2026-12-12T15:32:02.266252+00:00",
+      "video_id": "rzMIlSKyn1Y",
+      "title": "MIỀN TRUNG ƠI XIN ĐỪNG MƯA NỮA | GIA HUY | OFFICIAL VIDEO",
+      "channel_title": "Gia Huy Official",
+      "category_name": "Music",
+      "published_at_utc": "2020-10-17T07:00:11+00:00",
+      "prediction": "Medium",
+      "confidence": 0.41820471798456066,
+      "class_probabilities": {
+        "High": 0.23125503018258808,
+        "Low": 0.35054025183285126,
+        "Medium": 0.41820471798456066
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/b89679a7-47c3-4d61-a22c-29a1c5c87679.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 27,
+      "prediction_id": "abd196c6-09fd-4ae7-8b3c-10ddebba1ffb",
+      "predicted_at": "2026-12-12T15:32:02.269017+00:00",
+      "video_id": "tFb8rBVlzJc",
+      "title": "Rap anh Vietnam nhưng mà chơi như tụi Mỹ",
+      "channel_title": "Andree Right Hand",
+      "category_name": "Music",
+      "published_at_utc": "2023-01-18T03:59:34+00:00",
+      "prediction": "Medium",
+      "confidence": 0.3500609623765304,
+      "class_probabilities": {
+        "High": 0.30243675060148034,
+        "Low": 0.34750228702198754,
+        "Medium": 0.3500609623765304
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/abd196c6-09fd-4ae7-8b3c-10ddebba1ffb.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 28,
+      "prediction_id": "e89014bb-212c-4b94-bd50-46b3cd400fe8",
+      "predicted_at": "2026-12-12T15:32:02.273411+00:00",
+      "video_id": "KdjIEXAObV8",
+      "title": "Chú Thỏ Con - Nhạc Thiếu Nhi Cho Bé Ăn Ngon #Shorts",
+      "channel_title": "Bé Candy Ngọc Hà",
+      "category_name": "Music",
+      "published_at_utc": "2021-09-12T04:11:17+00:00",
+      "prediction": "Medium",
+      "confidence": 0.4569876269003044,
+      "class_probabilities": {
+        "High": 0.40360726004289443,
+        "Low": 0.13940511305680053,
+        "Medium": 0.4569876269003044
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/e89014bb-212c-4b94-bd50-46b3cd400fe8.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 29,
+      "prediction_id": "8441847f-03ed-4020-873f-3151cbcb2fa7",
+      "predicted_at": "2026-12-12T15:32:02.275553+00:00",
+      "video_id": "6RbyhexqeHk",
+      "title": "Bằng lăng hoa tím buồn Trên con đường giờ đây anh cô đơn lối này -  Quỳnh Trang, Thiên Quang",
+      "channel_title": "Siêu Thị Nhạc Vàng",
+      "category_name": "Music",
+      "published_at_utc": "2023-05-10T14:21:43+00:00",
+      "prediction": "Low",
+      "confidence": 0.4435531721002871,
+      "class_probabilities": {
+        "High": 0.19599425793040176,
+        "Low": 0.4435531721002871,
+        "Medium": 0.360452569969311
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/8441847f-03ed-4020-873f-3151cbcb2fa7.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 30,
+      "prediction_id": "650f9851-e4f1-45da-9e04-a040406907e3",
+      "predicted_at": "2026-12-12T15:32:02.278440+00:00",
+      "video_id": "3eNlkVnPTCM",
+      "title": "ĐI NGANG NGÀY BUỒN / Phạm Nguyên Ngọc ft. VAnh (Original)",
+      "channel_title": "Phạm Nguyên Ngọc",
+      "category_name": "Music",
+      "published_at_utc": "2021-02-27T12:30:16+00:00",
+      "prediction": "Medium",
+      "confidence": 0.3632394429772692,
+      "class_probabilities": {
+        "High": 0.2816894619286668,
+        "Low": 0.3550710950940625,
+        "Medium": 0.3632394429772692
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/650f9851-e4f1-45da-9e04-a040406907e3.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 31,
+      "prediction_id": "588f9a00-4953-4ed5-80d8-76d20c90fc75",
+      "predicted_at": "2026-12-12T15:32:02.280800+00:00",
+      "video_id": "cBJWmHOnBUo",
+      "title": "Musafir Cafe: Darmiyaan (Lyrical) | Vikrant Massey,Vedika,Mahima | Rekha Bhardwaj,Raghav K,Amrita S",
+      "channel_title": "T-Series",
+      "category_name": "Music",
+      "published_at_utc": "2026-07-28T12:31:59+00:00",
+      "prediction": "Medium",
+      "confidence": 0.3819971433922641,
+      "class_probabilities": {
+        "High": 0.2988429811666969,
+        "Low": 0.3191598754410369,
+        "Medium": 0.3819971433922641
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/588f9a00-4953-4ed5-80d8-76d20c90fc75.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 32,
+      "prediction_id": "3cd4d249-d85b-4bd8-a482-f801130e03c1",
+      "predicted_at": "2026-12-12T15:32:02.283176+00:00",
+      "video_id": "fmKohlAYXKY",
+      "title": "Chấn Động Sân Khấu: NGỌC SƠN đối đấu với CHẾ LINH | So Tài Hát Live Khán Giả Vỗ Tay Không Ngớt",
+      "channel_title": "Liveshow Tuyển Chọn",
+      "category_name": "Music",
+      "published_at_utc": "2025-04-25T12:01:17+00:00",
+      "prediction": "Low",
+      "confidence": 0.4441805585766126,
+      "class_probabilities": {
+        "High": 0.2102868715408293,
+        "Low": 0.4441805585766126,
+        "Medium": 0.34553256988255826
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/3cd4d249-d85b-4bd8-a482-f801130e03c1.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 33,
+      "prediction_id": "9a376a64-ffbb-4aff-8c40-3d613eba995c",
+      "predicted_at": "2026-12-12T15:32:02.285507+00:00",
+      "video_id": "4pTjTLbw82M",
+      "title": "'Cảm ơn vì chúng ta đã gặp được nhau...🍀' | PHÁO HOA - DREAMeR (PHÍ PHƯƠNG ANH x RIN9 x MiiNa) LYRIC",
+      "channel_title": "DREAMeR Entertainment",
+      "category_name": "Music",
+      "published_at_utc": "2022-05-24T12:06:51+00:00",
+      "prediction": "Low",
+      "confidence": 0.5019895201214032,
+      "class_probabilities": {
+        "High": 0.17487744905469307,
+        "Low": 0.5019895201214032,
+        "Medium": 0.3231330308239029
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/9a376a64-ffbb-4aff-8c40-3d613eba995c.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 34,
+      "prediction_id": "b98d86c3-05d0-44e1-b985-5d5db19daf37",
+      "predicted_at": "2026-12-12T15:32:02.287585+00:00",
+      "video_id": "HebxYEjMUic",
+      "title": "Rhymastic - Ngổn Ngang | Official Visualizer",
+      "channel_title": "Rhymastic Official",
+      "category_name": "Music",
+      "published_at_utc": "2022-10-07T13:00:11+00:00",
+      "prediction": "Medium",
+      "confidence": 0.40253544752832776,
+      "class_probabilities": {
+        "High": 0.23663524711442724,
+        "Low": 0.36082930535724417,
+        "Medium": 0.40253544752832776
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/b98d86c3-05d0-44e1-b985-5d5db19daf37.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 35,
+      "prediction_id": "64741ecd-0d79-45c5-ba61-787269e1ab2a",
+      "predicted_at": "2026-12-12T15:32:02.290434+00:00",
+      "video_id": "dQUteg2uyPA",
+      "title": "Qismat 2 Title Track (Full Video) | Ammy Virk | Sargun Mehta | B Praak | Jaani | Tips Punjabi",
+      "channel_title": "Tips Punjabi",
+      "category_name": "Music",
+      "published_at_utc": "2021-08-24T06:30:10+00:00",
+      "prediction": "Medium",
+      "confidence": 0.41295616519596856,
+      "class_probabilities": {
+        "High": 0.27645104755102784,
+        "Low": 0.3105927872530041,
+        "Medium": 0.41295616519596856
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/64741ecd-0d79-45c5-ba61-787269e1ab2a.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 36,
+      "prediction_id": "371e78e5-c919-44cb-8a19-18d08b5d2485",
+      "predicted_at": "2026-12-12T15:32:02.292788+00:00",
+      "video_id": "ogm2SwX4I48",
+      "title": "PAR SG - NHIN ANH DI ft. Galaxyy (Prod. by tl.g.huy) (Official Music Video)",
+      "channel_title": "PAR SG",
+      "category_name": "Music",
+      "published_at_utc": "2020-10-01T13:00:12+00:00",
+      "prediction": "Medium",
+      "confidence": 0.4102723366643581,
+      "class_probabilities": {
+        "High": 0.20634020104983936,
+        "Low": 0.38338746228580234,
+        "Medium": 0.4102723366643581
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/371e78e5-c919-44cb-8a19-18d08b5d2485.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 37,
+      "prediction_id": "b94e37f5-2790-4120-9109-7656339524c1",
+      "predicted_at": "2026-12-12T15:32:02.295226+00:00",
+      "video_id": "evuMjOhcSlU",
+      "title": "Joan Sebastian - Te Irá Mejor Sin Mi (Letra Oficial)",
+      "channel_title": "Discos Musart",
+      "category_name": "Music",
+      "published_at_utc": "2020-12-17T08:00:09+00:00",
+      "prediction": "Low",
+      "confidence": 0.39512159553591314,
+      "class_probabilities": {
+        "High": 0.2582383918014337,
+        "Low": 0.39512159553591314,
+        "Medium": 0.34664001266265276
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/b94e37f5-2790-4120-9109-7656339524c1.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 38,
+      "prediction_id": "6f936f21-9dc8-457f-940f-96fb3422f592",
+      "predicted_at": "2026-12-12T15:32:02.297176+00:00",
+      "video_id": "qzrv-g06yhU",
+      "title": "Cô Đơn Sẽ Tốt Hơn - Lương Gia Hùng [LYRIC VIDEO] #CDSTH",
+      "channel_title": "Hạ Vũ",
+      "category_name": "Music",
+      "published_at_utc": "2019-11-07T00:56:10+00:00",
+      "prediction": "Low",
+      "confidence": 0.45419644671825543,
+      "class_probabilities": {
+        "High": 0.21681979959269493,
+        "Low": 0.45419644671825543,
+        "Medium": 0.3289837536890472
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/6f936f21-9dc8-457f-940f-96fb3422f592.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 39,
+      "prediction_id": "f363d78f-e270-421e-944c-44e7c4c38186",
+      "predicted_at": "2026-12-12T15:32:02.299761+00:00",
+      "video_id": "0NmbyR_i364",
+      "title": "Tạm biệt búp bê thân yêu - Oliu Cover",
+      "channel_title": "Oliu Liu",
+      "category_name": "Music",
+      "published_at_utc": "2023-05-28T05:25:30+00:00",
+      "prediction": "Low",
+      "confidence": 0.3438122179210478,
+      "class_probabilities": {
+        "High": 0.3280302219672696,
+        "Low": 0.3438122179210478,
+        "Medium": 0.3281575601116803
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/f363d78f-e270-421e-944c-44e7c4c38186.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 40,
+      "prediction_id": "7631afe3-d832-4c82-be1f-a0b4c47151b9",
+      "predicted_at": "2026-12-12T15:32:02.302471+00:00",
+      "video_id": "3DHhUyhWMco",
+      "title": "Em Vẫn Như Ngày Xưa - Nguyên Hà | Tuyển Tập Những Bản Nhạc Live Acoustic Nhẹ Nhàng, Cảm Xúc",
+      "channel_title": "Nguyên Hà Official",
+      "category_name": "Music",
+      "published_at_utc": "2019-04-12T09:00:19+00:00",
+      "prediction": "Low",
+      "confidence": 0.596754225777061,
+      "class_probabilities": {
+        "High": 0.13758465484272184,
+        "Low": 0.596754225777061,
+        "Medium": 0.26566111938021525
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/7631afe3-d832-4c82-be1f-a0b4c47151b9.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 41,
+      "prediction_id": "dd89e954-4dc2-47fb-93c4-467dcd8868fc",
+      "predicted_at": "2026-12-12T15:32:02.305425+00:00",
+      "video_id": "ReSHW-KEuuU",
+      "title": "Lãng - lời tâm sự số 3 (lyrics video)",
+      "channel_title": "Lãng",
+      "category_name": "Music",
+      "published_at_utc": "2022-07-02T19:43:03+00:00",
+      "prediction": "Medium",
+      "confidence": 0.38143615012593884,
+      "class_probabilities": {
+        "High": 0.24153638473138744,
+        "Low": 0.3770274651426725,
+        "Medium": 0.38143615012593884
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/dd89e954-4dc2-47fb-93c4-467dcd8868fc.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 42,
+      "prediction_id": "54d9ff2a-def4-460e-bb0a-094aa6331552",
+      "predicted_at": "2026-12-12T15:32:02.312200+00:00",
+      "video_id": "rzpt_2AZhX8",
+      "title": "TẠI SAO EM BUỒN ? | SÓC NÂU x DƯA HẤU x PHẠM NHẬT QUYÊN",
+      "channel_title": "Sóc Nâu Official",
+      "category_name": "Music",
+      "published_at_utc": "2021-02-07T13:00:13+00:00",
+      "prediction": "Low",
+      "confidence": 0.4380146423405426,
+      "class_probabilities": {
+        "High": 0.22067778960348286,
+        "Low": 0.4380146423405426,
+        "Medium": 0.3413075680559737
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/54d9ff2a-def4-460e-bb0a-094aa6331552.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 43,
+      "prediction_id": "d21cc4cb-deaa-45df-9abe-c261ed29f00d",
+      "predicted_at": "2026-12-12T15:32:02.317073+00:00",
+      "video_id": "b7rh-f36jrE",
+      "title": "GIÁ MÀ ANH - CAPTAIN BOY || MV Official",
+      "channel_title": "CAPTAIN BOY Official",
+      "category_name": "Music",
+      "published_at_utc": "2025-10-23T13:00:07+00:00",
+      "prediction": "Low",
+      "confidence": 0.36731619451963193,
+      "class_probabilities": {
+        "High": 0.2676362677436544,
+        "Low": 0.36731619451963193,
+        "Medium": 0.36504753773671206
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/d21cc4cb-deaa-45df-9abe-c261ed29f00d.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 44,
+      "prediction_id": "3e6e8a9b-36f1-4efa-a286-cdf618a78c0f",
+      "predicted_at": "2026-12-12T15:32:02.321223+00:00",
+      "video_id": "MWAVgDjbZTc",
+      "title": "Y CHANG XUÂN SANG - NAL | OFFICIAL MUSIC VIDEO 4K",
+      "channel_title": "Nal Official",
+      "category_name": "Music",
+      "published_at_utc": "2022-01-22T12:00:10+00:00",
+      "prediction": "Medium",
+      "confidence": 0.42778101844120264,
+      "class_probabilities": {
+        "High": 0.21680926893365252,
+        "Low": 0.35540971262514526,
+        "Medium": 0.42778101844120264
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/3e6e8a9b-36f1-4efa-a286-cdf618a78c0f.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 45,
+      "prediction_id": "991f4ec4-4c68-4070-b6ed-21a5b3f2dca1",
+      "predicted_at": "2026-12-12T15:32:02.323952+00:00",
+      "video_id": "Vxm7pGMPics",
+      "title": "GIÁ NHƯ - SOOBIN | Highnote Siêu Mượt BÙNG NỔ SÂN KHẤU Anh Trai Vượt Ngàn Chông Gai 2024",
+      "channel_title": "YEAH1 MUSIC",
+      "category_name": "Music",
+      "published_at_utc": "2024-06-30T08:15:00+00:00",
+      "prediction": "Low",
+      "confidence": 0.4166666496062995,
+      "class_probabilities": {
+        "High": 0.2353483952132683,
+        "Low": 0.4166666496062995,
+        "Medium": 0.3479849551804312
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/991f4ec4-4c68-4070-b6ed-21a5b3f2dca1.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 46,
+      "prediction_id": "9896fdd6-31d7-4858-883f-fb7b3c4e62a3",
+      "predicted_at": "2026-12-12T15:32:02.327162+00:00",
+      "video_id": "i2Nqf3FQsRw",
+      "title": "Nhạc Thiếu Nhi Xiếc Cá Heo Chơi Bóng Vui Nhộn Cho Bé - Con Heo Đất, Ai Nhanh Hơn, Xin Mời Xin Mời",
+      "channel_title": "Kênh Thiếu Nhi - BHMEDIA",
+      "category_name": "Music",
+      "published_at_utc": "2022-09-30T09:19:24+00:00",
+      "prediction": "Low",
+      "confidence": 0.8299212449166667,
+      "class_probabilities": {
+        "High": 0.06273539515574086,
+        "Low": 0.8299212449166667,
+        "Medium": 0.10734335992759235
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/9896fdd6-31d7-4858-883f-fb7b3c4e62a3.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 47,
+      "prediction_id": "696bcb74-04ff-476c-84b6-d8b9e30530d0",
+      "predicted_at": "2026-12-12T15:32:02.330084+00:00",
+      "video_id": "tJVK9EOV_y8",
+      "title": "LỆ CAY 3 - Du Thiên x Phạm Bảo Nam | Nam Ca Sĩ Giấu Mặt Cover | Ừ Thì Anh Chọn Yêu Thương Em Đấy...",
+      "channel_title": "ACVocals",
+      "category_name": "Music",
+      "published_at_utc": "2025-12-22T07:05:44+00:00",
+      "prediction": "Low",
+      "confidence": 0.4873804506960853,
+      "class_probabilities": {
+        "High": 0.18488207694280487,
+        "Low": 0.4873804506960853,
+        "Medium": 0.3277374723611089
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/696bcb74-04ff-476c-84b6-d8b9e30530d0.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 48,
+      "prediction_id": "6d00d70e-c04a-45f1-9c2e-64b20c820bc6",
+      "predicted_at": "2026-12-12T15:32:02.332953+00:00",
+      "video_id": "uGNKSoL0tQk",
+      "title": "Anh Say Rồi - Mai Tiến Dũng live at #souloftheforest",
+      "channel_title": "Soul of The Forest",
+      "category_name": "Music",
+      "published_at_utc": "2023-03-21T12:30:34+00:00",
+      "prediction": "Low",
+      "confidence": 0.4513669460719393,
+      "class_probabilities": {
+        "High": 0.2687772281552971,
+        "Low": 0.4513669460719393,
+        "Medium": 0.27985582577276347
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/6d00d70e-c04a-45f1-9c2e-64b20c820bc6.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 49,
+      "prediction_id": "a8d60248-b7ff-4e12-9a3a-cc2e596657f3",
+      "predicted_at": "2026-12-12T15:32:02.335126+00:00",
+      "video_id": "uTWY1zec-c8",
+      "title": "Báo nữa rồi #shost #shortvideo",
+      "channel_title": "Bắp TV_GIA PHÚC",
+      "category_name": "Music",
+      "published_at_utc": "2024-04-26T10:21:23+00:00",
+      "prediction": "Medium",
+      "confidence": 0.7942539963791686,
+      "class_probabilities": {
+        "High": 0.12277772306285868,
+        "Low": 0.08296828055797281,
+        "Medium": 0.7942539963791686
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/a8d60248-b7ff-4e12-9a3a-cc2e596657f3.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 50,
+      "prediction_id": "9777ff32-5f6b-4545-a855-f70c10078092",
+      "predicted_at": "2026-12-12T15:32:02.338164+00:00",
+      "video_id": "HBAo8--Kzqc",
+      "title": "Hoài Linh, Trường Giang Hát Cổ Vũ Chí Tài \"bớt đau đẻ \"và cái kết Cười Bể Bụng",
+      "channel_title": "Quang Lê Production",
+      "category_name": "Music",
+      "published_at_utc": "2024-03-27T13:27:31+00:00",
+      "prediction": "Low",
+      "confidence": 0.47767749722749314,
+      "class_probabilities": {
+        "High": 0.15794894444189783,
+        "Low": 0.47767749722749314,
+        "Medium": 0.36437355833061075
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/9777ff32-5f6b-4545-a855-f70c10078092.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 51,
+      "prediction_id": "cebedc97-59a3-4d77-88d0-d5d6ece34792",
+      "predicted_at": "2026-12-12T15:32:02.340639+00:00",
+      "video_id": "UsyfG5tLAC0",
+      "title": "#KartikAaryan Garba Dancing Moves 🕺 #KiaraAdvani 💃 #SunSajni #SPKK 💖 #ytshorts ▶ #garba",
+      "channel_title": "T-Series",
+      "category_name": "Music",
+      "published_at_utc": "2023-07-11T07:52:16+00:00",
+      "prediction": "High",
+      "confidence": 0.5814428135542411,
+      "class_probabilities": {
+        "High": 0.5814428135542411,
+        "Low": 0.14411814477260412,
+        "Medium": 0.2744390416731536
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/cebedc97-59a3-4d77-88d0-d5d6ece34792.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 52,
+      "prediction_id": "1df9c21b-ef9c-4a19-b12e-4c9050eeb551",
+      "predicted_at": "2026-12-12T15:32:02.343170+00:00",
+      "video_id": "YR79V3ZNncg",
+      "title": "El peluquero de Aida ❤️#TukuToon❤️🥁  #cancionesinfantiles  🥁",
+      "channel_title": "TukuToon",
+      "category_name": "Music",
+      "published_at_utc": "2024-02-10T00:29:20+00:00",
+      "prediction": "High",
+      "confidence": 0.39031724466583734,
+      "class_probabilities": {
+        "High": 0.39031724466583734,
+        "Low": 0.3253814216462281,
+        "Medium": 0.2843013336879325
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/1df9c21b-ef9c-4a19-b12e-4c9050eeb551.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 53,
+      "prediction_id": "3aec5da1-8f8e-4f5e-a59b-c3e3eb9c874b",
+      "predicted_at": "2026-12-12T15:32:02.345344+00:00",
+      "video_id": "V_YhGVnEGf8",
+      "title": "MỸ TÂM - CHUYỆN ĐỂ DÀNH (FULL OFFICIAL LIVE VIDEO) | LIVESHOW SEE THE LIGHT",
+      "channel_title": "My Tam",
+      "category_name": "Music",
+      "published_at_utc": "2025-12-19T04:00:07+00:00",
+      "prediction": "Low",
+      "confidence": 0.43955572412542143,
+      "class_probabilities": {
+        "High": 0.22159786204688256,
+        "Low": 0.43955572412542143,
+        "Medium": 0.33884641382769626
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/3aec5da1-8f8e-4f5e-a59b-c3e3eb9c874b.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 54,
+      "prediction_id": "dca0f39e-f124-4b81-84e4-ee895d3b774b",
+      "predicted_at": "2026-12-12T15:32:02.347283+00:00",
+      "video_id": "tBRBb9fBLWs",
+      "title": "Tưởng mở bài mất kết nối chớ... #tqmusic #cover #music #nhachaymoingay #shorts #xuhuong #thinhhanh",
+      "channel_title": "TQ MUSIC",
+      "category_name": "Music",
+      "published_at_utc": "2025-01-12T11:10:00+00:00",
+      "prediction": "Low",
+      "confidence": 0.6694457198235807,
+      "class_probabilities": {
+        "High": 0.1836845981307052,
+        "Low": 0.6694457198235807,
+        "Medium": 0.14686968204571396
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/dca0f39e-f124-4b81-84e4-ee895d3b774b.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 55,
+      "prediction_id": "de2c1dec-0e77-405b-bef9-412585c008e9",
+      "predicted_at": "2026-12-12T15:32:02.349477+00:00",
+      "video_id": "zxNt9BjPBiA",
+      "title": "Mượn Gió Bẻ Măng | Phát Hồ x JokeS Bii ft. DinhLong | Official Music Video",
+      "channel_title": "X2X Official",
+      "category_name": "Music",
+      "published_at_utc": "2021-05-06T11:30:22+00:00",
+      "prediction": "Medium",
+      "confidence": 0.40153545965534254,
+      "class_probabilities": {
+        "High": 0.22916006092452224,
+        "Low": 0.3693044794201356,
+        "Medium": 0.40153545965534254
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/de2c1dec-0e77-405b-bef9-412585c008e9.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 56,
+      "prediction_id": "a39d2133-57b1-49c6-aadb-e7a7a28b02dc",
+      "predicted_at": "2026-12-12T15:32:02.351370+00:00",
+      "video_id": "FO7dqjX-plw",
+      "title": "Trò Chơi Thua Cuộc - JGKiD (Da LAB) prod. by MPaKK (Official MV)",
+      "channel_title": "Da LAB Official",
+      "category_name": "Music",
+      "published_at_utc": "2022-02-14T13:00:35+00:00",
+      "prediction": "Medium",
+      "confidence": 0.39311850187134284,
+      "class_probabilities": {
+        "High": 0.2421153106478099,
+        "Low": 0.3647661874808466,
+        "Medium": 0.39311850187134284
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/a39d2133-57b1-49c6-aadb-e7a7a28b02dc.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 57,
+      "prediction_id": "4438d654-f2b0-47d3-bdb2-bd9a3ce8d84f",
+      "predicted_at": "2026-12-12T15:32:02.353279+00:00",
+      "video_id": "MAOwPl6wB68",
+      "title": "MÁ HỒNG - ANH THƯ (Trần Nghĩa x Nàng Mơ) | OFFICIAL MV",
+      "channel_title": "YEAH1 MUSIC",
+      "category_name": "Music",
+      "published_at_utc": "2025-01-01T04:11:00+00:00",
+      "prediction": "Low",
+      "confidence": 0.4028090252006512,
+      "class_probabilities": {
+        "High": 0.21588287420210678,
+        "Low": 0.4028090252006512,
+        "Medium": 0.38130810059724085
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/4438d654-f2b0-47d3-bdb2-bd9a3ce8d84f.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 58,
+      "prediction_id": "7c2ebf67-b1e5-4a16-8f37-4423b0d3cbde",
+      "predicted_at": "2026-12-12T15:32:02.355859+00:00",
+      "video_id": "mrV8kK5t0V8",
+      "title": "Bruno Mars - I Just Might [Official Music Video]",
+      "channel_title": "Bruno Mars",
+      "category_name": "Music",
+      "published_at_utc": "2026-01-09T05:01:04+00:00",
+      "prediction": "Medium",
+      "confidence": 0.4647570495705296,
+      "class_probabilities": {
+        "High": 0.25947506281581156,
+        "Low": 0.2757678876136593,
+        "Medium": 0.4647570495705296
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/7c2ebf67-b1e5-4a16-8f37-4423b0d3cbde.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 59,
+      "prediction_id": "b622ca96-7b64-41c2-88a1-e40bb2b7ec32",
+      "predicted_at": "2026-12-12T15:32:02.358422+00:00",
+      "video_id": "rNWaS1XEQl8",
+      "title": "Bạc Tình Lang",
+      "channel_title": "NSƯT Vũ Linh - Topic",
+      "category_name": "Music",
+      "published_at_utc": "2024-01-04T04:24:50+00:00",
+      "prediction": "Low",
+      "confidence": 0.37172557337444556,
+      "class_probabilities": {
+        "High": 0.29733079663549355,
+        "Low": 0.37172557337444556,
+        "Medium": 0.33094362999006016
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/b622ca96-7b64-41c2-88a1-e40bb2b7ec32.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 60,
+      "prediction_id": "ea683eb1-165b-4c02-a46a-6074877f2009",
+      "predicted_at": "2026-12-12T15:32:02.360877+00:00",
+      "video_id": "JvOleaKveak",
+      "title": "Karaoke Đất Phương Nam Tone Nữ | Nhan KTV",
+      "channel_title": "Thành Nhân KTV",
+      "category_name": "Music",
+      "published_at_utc": "2023-03-30T11:32:29+00:00",
+      "prediction": "Low",
+      "confidence": 0.6892257424444186,
+      "class_probabilities": {
+        "High": 0.10577016942308598,
+        "Low": 0.6892257424444186,
+        "Medium": 0.2050040881324939
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/ea683eb1-165b-4c02-a46a-6074877f2009.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 61,
+      "prediction_id": "acff0475-a9a7-4634-8ac8-4dd1368454b2",
+      "predicted_at": "2026-12-12T15:32:02.363263+00:00",
+      "video_id": "ccB4p4bwZ0M",
+      "title": "Có Như Không Có (CNKC) - Hiền Hồ | HƯƠNG LY COVER",
+      "channel_title": "Nguyễn Hương Ly Official",
+      "category_name": "Music",
+      "published_at_utc": "2019-12-06T12:47:49+00:00",
+      "prediction": "Low",
+      "confidence": 0.4350715822677786,
+      "class_probabilities": {
+        "High": 0.17867101511018982,
+        "Low": 0.4350715822677786,
+        "Medium": 0.3862574026220294
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/acff0475-a9a7-4634-8ac8-4dd1368454b2.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 62,
+      "prediction_id": "2a8e47f1-b51a-4196-a382-ec80c150915a",
+      "predicted_at": "2026-12-12T15:32:02.365704+00:00",
+      "video_id": "tL1xdRA-ec0",
+      "title": "Rước Tình Về Với Quê Hương - Quách Thành Danh ft Dương Hồng Loan",
+      "channel_title": "Nam Việt Trữ Tình",
+      "category_name": "Music",
+      "published_at_utc": "2019-04-04T06:13:10+00:00",
+      "prediction": "Low",
+      "confidence": 0.5275293469623655,
+      "class_probabilities": {
+        "High": 0.1699931304507406,
+        "Low": 0.5275293469623655,
+        "Medium": 0.302477522586891
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/2a8e47f1-b51a-4196-a382-ec80c150915a.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 63,
+      "prediction_id": "e9d31349-632c-4b13-87f7-0b518268bef9",
+      "predicted_at": "2026-12-12T15:32:02.368355+00:00",
+      "video_id": "4MFOBeUCPkw",
+      "title": "Hypermind Music — Limitless Productivity Playlist",
+      "channel_title": "Chill Music Lab",
+      "category_name": "Music",
+      "published_at_utc": "2022-04-14T14:00:14+00:00",
+      "prediction": "High",
+      "confidence": 0.40813030555420315,
+      "class_probabilities": {
+        "High": 0.40813030555420315,
+        "Low": 0.2690782672689012,
+        "Medium": 0.3227914271768931
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/e9d31349-632c-4b13-87f7-0b518268bef9.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 64,
+      "prediction_id": "5259d513-01d2-408c-9776-2b724d4dd5c8",
+      "predicted_at": "2026-12-12T15:32:02.370880+00:00",
+      "video_id": "R43UzjiI2Dw",
+      "title": "SAU CƠN SUY",
+      "channel_title": "RHYDER - Topic",
+      "category_name": "Music",
+      "published_at_utc": "2025-09-18T13:00:53+00:00",
+      "prediction": "High",
+      "confidence": 0.3791163222517501,
+      "class_probabilities": {
+        "High": 0.3791163222517501,
+        "Low": 0.2954542971240126,
+        "Medium": 0.3254293806242333
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/5259d513-01d2-408c-9776-2b724d4dd5c8.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 65,
+      "prediction_id": "6ffb73dd-6f1a-415c-828b-94500b2cfe55",
+      "predicted_at": "2026-12-12T15:32:02.372873+00:00",
+      "video_id": "W46gDI9npxI",
+      "title": "TỪ NAY EM LÀ VỢ ANH - KHẢ HIỆP | Official Music Video | Đưa bàn tay anh nắm anh dắt em trên đường…",
+      "channel_title": "KHẢ HIỆP Official",
+      "category_name": "Music",
+      "published_at_utc": "2025-01-08T13:05:11+00:00",
+      "prediction": "Low",
+      "confidence": 0.4798522484093697,
+      "class_probabilities": {
+        "High": 0.18306704175285438,
+        "Low": 0.4798522484093697,
+        "Medium": 0.3370807098377757
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/6ffb73dd-6f1a-415c-828b-94500b2cfe55.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 66,
+      "prediction_id": "980b2e9f-5749-4a26-8496-7d71d90d3921",
+      "predicted_at": "2026-12-12T15:32:02.376132+00:00",
+      "video_id": "6cS4bkH1Ia0",
+      "title": "VICKY NHUNG - GIÁ NHƯ TA CHẲNG BIẾT NHAU (LIVE) | LIVE AT LULULOLA ĐÀ LẠT (ĐÊM NHẠC TÌNH NHẠT PHAI)",
+      "channel_title": "Vicky Nhung",
+      "category_name": "Music",
+      "published_at_utc": "2021-07-23T13:00:11+00:00",
+      "prediction": "Low",
+      "confidence": 0.6160800332857288,
+      "class_probabilities": {
+        "High": 0.13747778928609172,
+        "Low": 0.6160800332857288,
+        "Medium": 0.2464421774281778
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/980b2e9f-5749-4a26-8496-7d71d90d3921.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 67,
+      "prediction_id": "a674f716-6877-4449-b84e-f95405d37162",
+      "predicted_at": "2026-12-12T15:32:02.378541+00:00",
+      "video_id": "hxbKk1R4I5c",
+      "title": "MÁ LA ANH GIỜ - NANA LIU | HANA CẨM TIÊN COVER | OFFICIAL MUSIC VIDEO | em đi trên cỏ non mượt mà ..",
+      "channel_title": "Hana Cẩm Tiên Official",
+      "category_name": "Music",
+      "published_at_utc": "2022-12-28T12:01:16+00:00",
+      "prediction": "Low",
+      "confidence": 0.45709559355876783,
+      "class_probabilities": {
+        "High": 0.20959923415371076,
+        "Low": 0.45709559355876783,
+        "Medium": 0.3333051722875214
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/a674f716-6877-4449-b84e-f95405d37162.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 68,
+      "prediction_id": "d67b8c8c-4ba6-4cd8-8a96-562f24937bbb",
+      "predicted_at": "2026-12-12T15:32:02.380676+00:00",
+      "video_id": "1nrZb-9le6Q",
+      "title": "Giữ Anh Em Cũng Làm Không Xong - LyLy | Official OST Thỏ Ơi!",
+      "channel_title": "TRẤN THÀNH TOWN",
+      "category_name": "Music",
+      "published_at_utc": "2026-02-19T13:00:06+00:00",
+      "prediction": "Medium",
+      "confidence": 0.40201421440846236,
+      "class_probabilities": {
+        "High": 0.21090295810677137,
+        "Low": 0.387082827484764,
+        "Medium": 0.40201421440846236
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/d67b8c8c-4ba6-4cd8-8a96-562f24937bbb.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 69,
+      "prediction_id": "c301916c-2f6d-49f8-9235-5363acf99038",
+      "predicted_at": "2026-12-12T15:32:02.383274+00:00",
+      "video_id": "S3O4S7tFrZQ",
+      "title": "Kandhe Ka Woh Til Official Video | Sachet Tandon, Manan Bhardwaj, Kumaar| Zaara Yesmin, Salman",
+      "channel_title": "T-Series",
+      "category_name": "Music",
+      "published_at_utc": "2020-09-10T05:31:04+00:00",
+      "prediction": "Medium",
+      "confidence": 0.4661695317124021,
+      "class_probabilities": {
+        "High": 0.23842820630280942,
+        "Low": 0.29540226198478814,
+        "Medium": 0.4661695317124021
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/c301916c-2f6d-49f8-9235-5363acf99038.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 70,
+      "prediction_id": "8a5c56ce-b075-4626-b886-ecf79e79e8a1",
+      "predicted_at": "2026-12-12T15:32:02.385861+00:00",
+      "video_id": "shx181dOikw",
+      "title": "Azhagiye 8K/4K Video Song | Kaatru Veliyidai | A. R. Rahman | Karthi | Aditi Rao Hydari",
+      "channel_title": "Sony Music South",
+      "category_name": "Music",
+      "published_at_utc": "2025-05-02T08:55:26+00:00",
+      "prediction": "Medium",
+      "confidence": 0.4121114332367739,
+      "class_probabilities": {
+        "High": 0.2406895545784558,
+        "Low": 0.34719901218476995,
+        "Medium": 0.4121114332367739
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/8a5c56ce-b075-4626-b886-ecf79e79e8a1.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 71,
+      "prediction_id": "b87d746c-1533-4945-b829-b812a510c754",
+      "predicted_at": "2026-12-12T15:32:02.388394+00:00",
+      "video_id": "ZyuRUWwEgNA",
+      "title": "Con hươu cao cổ hay con nai #shost #shortvideo",
+      "channel_title": "Bắp TV_GIA PHÚC",
+      "category_name": "Music",
+      "published_at_utc": "2024-01-16T09:24:25+00:00",
+      "prediction": "Medium",
+      "confidence": 0.7722222263107649,
+      "class_probabilities": {
+        "High": 0.13314712826179279,
+        "Low": 0.09463064542744225,
+        "Medium": 0.7722222263107649
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/b87d746c-1533-4945-b829-b812a510c754.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 72,
+      "prediction_id": "eb50f50f-95c9-4c78-a40a-852f1b597652",
+      "predicted_at": "2026-12-12T15:32:02.390398+00:00",
+      "video_id": "ghabCvRuzD8",
+      "title": "Thanh Ngân Mai Tiến Đạt - Liên Khúc Đau Xót Lý Con Cua. Cả Xóm Miền Tây Ngây Ngất Với Tuyệt Phẩm này",
+      "channel_title": "Nhạc Dân Ca 247",
+      "category_name": "Music",
+      "published_at_utc": "2020-01-03T23:54:15+00:00",
+      "prediction": "Low",
+      "confidence": 0.44428605825479683,
+      "class_probabilities": {
+        "High": 0.22888758653195976,
+        "Low": 0.44428605825479683,
+        "Medium": 0.32682635521324066
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/eb50f50f-95c9-4c78-a40a-852f1b597652.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 73,
+      "prediction_id": "b8283804-763c-4a6d-8537-7c30b50e70f2",
+      "predicted_at": "2026-12-12T15:32:02.392844+00:00",
+      "video_id": "PCWY-Cy9aU0",
+      "title": "Quang Hung MasterD - 'Mua Da' - Official Music Video",
+      "channel_title": "Quang Hùng MasterD",
+      "category_name": "Music",
+      "published_at_utc": "2024-05-14T13:00:08+00:00",
+      "prediction": "Medium",
+      "confidence": 0.4319362241095879,
+      "class_probabilities": {
+        "High": 0.27266875089174597,
+        "Low": 0.29539502499866704,
+        "Medium": 0.4319362241095879
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/b8283804-763c-4a6d-8537-7c30b50e70f2.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 74,
+      "prediction_id": "60cedf99-04dd-474c-bc51-7a4112e70ea8",
+      "predicted_at": "2026-12-12T15:32:02.394944+00:00",
+      "video_id": "5vBp9OPkIrE",
+      "title": "LẠC - Rhymastic (Lyrics Video)",
+      "channel_title": "Rhymastic Official",
+      "category_name": "Music",
+      "published_at_utc": "2021-10-22T13:13:00+00:00",
+      "prediction": "Medium",
+      "confidence": 0.39118277827574066,
+      "class_probabilities": {
+        "High": 0.2198694277863349,
+        "Low": 0.38894779393792367,
+        "Medium": 0.39118277827574066
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/60cedf99-04dd-474c-bc51-7a4112e70ea8.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 75,
+      "prediction_id": "27d6432f-f0ea-4599-98a6-c30731f8c2a6",
+      "predicted_at": "2026-12-12T15:32:02.396989+00:00",
+      "video_id": "5WEO8XmZBSc",
+      "title": "Giọt Buồn Không Tên Karaoke Tone Nữ ( Beat Chuẩn ) Karaoke Huỳnh Lê",
+      "channel_title": "Karaoke Huỳnh Lê",
+      "category_name": "Music",
+      "published_at_utc": "2022-05-09T08:28:28+00:00",
+      "prediction": "Low",
+      "confidence": 0.611190667870824,
+      "class_probabilities": {
+        "High": 0.16289268212013513,
+        "Low": 0.611190667870824,
+        "Medium": 0.22591665000903968
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/27d6432f-f0ea-4599-98a6-c30731f8c2a6.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 76,
+      "prediction_id": "620bae91-860e-4dcb-9633-cdd21ba84c78",
+      "predicted_at": "2026-12-12T15:32:02.398809+00:00",
+      "video_id": "Zpek-84ST0w",
+      "title": "#15 Hồ Quang Hiếu tâm sự chuyện tình cảm, Phát La gieo quẻ đầu năm nhưng \"lạ lắm\" | Nhà Trọ Destiny",
+      "channel_title": "Trường Giang",
+      "category_name": "Music",
+      "published_at_utc": "2023-02-03T13:00:09+00:00",
+      "prediction": "Low",
+      "confidence": 0.38153788137095174,
+      "class_probabilities": {
+        "High": 0.24879084415330605,
+        "Low": 0.38153788137095174,
+        "Medium": 0.36967127447574266
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/620bae91-860e-4dcb-9633-cdd21ba84c78.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 77,
+      "prediction_id": "715070e9-96be-4ad5-866e-ac95b42fa734",
+      "predicted_at": "2026-12-12T15:32:02.400756+00:00",
+      "video_id": "WhXfNxMlmU0",
+      "title": "Con cá không có răng #shost #shortvideo",
+      "channel_title": "Bắp TV_GIA PHÚC",
+      "category_name": "Music",
+      "published_at_utc": "2024-06-17T23:17:47+00:00",
+      "prediction": "Medium",
+      "confidence": 0.7512030915014477,
+      "class_probabilities": {
+        "High": 0.12654242265726365,
+        "Low": 0.12225448584128906,
+        "Medium": 0.7512030915014477
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/715070e9-96be-4ad5-866e-ac95b42fa734.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 78,
+      "prediction_id": "14d6ae6c-ef09-4318-a450-635beb7a618b",
+      "predicted_at": "2026-12-12T15:32:02.402804+00:00",
+      "video_id": "609Alh8uIA8",
+      "title": "DÁNG EM - Dương Edward | KHÚC HOẠ TÌNH 2021 (TẬP 1)",
+      "channel_title": "Duong Edward Nguyen",
+      "category_name": "Music",
+      "published_at_utc": "2021-05-08T13:00:15+00:00",
+      "prediction": "Low",
+      "confidence": 0.42628033869161036,
+      "class_probabilities": {
+        "High": 0.18239566068570995,
+        "Low": 0.42628033869161036,
+        "Medium": 0.3913240006226792
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/14d6ae6c-ef09-4318-a450-635beb7a618b.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 79,
+      "prediction_id": "82981c2a-6ddc-445c-98ea-afdc6cc2f697",
+      "predicted_at": "2026-12-12T15:32:02.404501+00:00",
+      "video_id": "J-1z1nQGS_k",
+      "title": "Đạt G hát Live '' Thêm bao nhiêu lâu '' cực đỉnh tại Healthesoul | #healthesoulshow @Đạt G",
+      "channel_title": "Healthesoul Show",
+      "category_name": "Music",
+      "published_at_utc": "2023-03-10T17:54:06+00:00",
+      "prediction": "Low",
+      "confidence": 0.3809214595565834,
+      "class_probabilities": {
+        "High": 0.2957866623898692,
+        "Low": 0.3809214595565834,
+        "Medium": 0.32329187805354626
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/82981c2a-6ddc-445c-98ea-afdc6cc2f697.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 80,
+      "prediction_id": "f06e6dae-d572-461d-ad5b-aa9dae53b64c",
+      "predicted_at": "2026-12-12T15:32:02.406511+00:00",
+      "video_id": "_PvvVsWLEI8",
+      "title": "Anh Có Thể Đừng Rời Xa Em Được Không? (Remix) - Oanh Tạ Cover | Nhạc Hoa Lời Việt Hot TikTok",
+      "channel_title": "Oanh Tạ official",
+      "category_name": "Music",
+      "published_at_utc": "2022-03-29T11:00:42+00:00",
+      "prediction": "Low",
+      "confidence": 0.5843973405086494,
+      "class_probabilities": {
+        "High": 0.15415143449657148,
+        "Low": 0.5843973405086494,
+        "Medium": 0.2614512249947772
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/f06e6dae-d572-461d-ad5b-aa9dae53b64c.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 81,
+      "prediction_id": "f4f4d1db-174b-4d52-94df-40d1470efb7c",
+      "predicted_at": "2026-12-12T15:32:02.408747+00:00",
+      "video_id": "ix268Am42eY",
+      "title": "Chọi trâu Hải Lựu 2024 ngày 17 âm lịch ( góc nhìn khán giả )",
+      "channel_title": "LÃM ÂM THANH VĨNH PHÚC",
+      "category_name": "Music",
+      "published_at_utc": "2024-02-26T09:54:59+00:00",
+      "prediction": "Low",
+      "confidence": 0.4082509830152957,
+      "class_probabilities": {
+        "High": 0.25035567305591566,
+        "Low": 0.4082509830152957,
+        "Medium": 0.3413933439287897
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/f4f4d1db-174b-4d52-94df-40d1470efb7c.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 82,
+      "prediction_id": "1796829a-5e6c-4f85-beab-6762b814fda8",
+      "predicted_at": "2026-12-12T15:32:02.411506+00:00",
+      "video_id": "b-3yW_wCQVQ",
+      "title": "Reality - That girl : The best music",
+      "channel_title": "MusicEveryWhere",
+      "category_name": "Music",
+      "published_at_utc": "2019-10-05T12:41:30+00:00",
+      "prediction": "High",
+      "confidence": 0.3868604007884952,
+      "class_probabilities": {
+        "High": 0.3868604007884952,
+        "Low": 0.2847250784245156,
+        "Medium": 0.3284145207869878
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/1796829a-5e6c-4f85-beab-6762b814fda8.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 83,
+      "prediction_id": "ccee1ad8-887b-4818-9296-b31fa0532fe2",
+      "predicted_at": "2026-12-12T15:32:02.414332+00:00",
+      "video_id": "UjTGNhb5KEU",
+      "title": "Full Video: Aithey Aa | Bharat | Salman Khan,Katrina Kaif |Vishal & Shekhar ft. Akasa, Neeti, Kamaal",
+      "channel_title": "T-Series",
+      "category_name": "Music",
+      "published_at_utc": "2019-06-13T12:32:59+00:00",
+      "prediction": "Medium",
+      "confidence": 0.43897440260212844,
+      "class_probabilities": {
+        "High": 0.2325806461917357,
+        "Low": 0.328444951206135,
+        "Medium": 0.43897440260212844
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/ccee1ad8-887b-4818-9296-b31fa0532fe2.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 84,
+      "prediction_id": "369eca19-922f-49ab-aba6-60a3c08880c6",
+      "predicted_at": "2026-12-12T15:32:02.417194+00:00",
+      "video_id": "SfWvpVU7Z8g",
+      "title": "Beautiful Neo-Soul/Instagram Chords on Guitar",
+      "channel_title": "Marco Cirillo",
+      "category_name": "Music",
+      "published_at_utc": "2020-01-22T18:22:13+00:00",
+      "prediction": "High",
+      "confidence": 0.4468218265913411,
+      "class_probabilities": {
+        "High": 0.4468218265913411,
+        "Low": 0.2511837023140225,
+        "Medium": 0.30199447109463323
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/369eca19-922f-49ab-aba6-60a3c08880c6.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 85,
+      "prediction_id": "6d13033e-2506-4861-bf95-a719a746b1c8",
+      "predicted_at": "2026-12-12T15:32:02.420115+00:00",
+      "video_id": "R_yQX4QeOKM",
+      "title": "Yêu Bền Bỉ phiên bản Tập Thể Dục #shost #funny",
+      "channel_title": "Bắp TV_GIA PHÚC",
+      "category_name": "Music",
+      "published_at_utc": "2024-07-14T23:15:00+00:00",
+      "prediction": "Medium",
+      "confidence": 0.572051082692118,
+      "class_probabilities": {
+        "High": 0.24369844890212472,
+        "Low": 0.184250468405756,
+        "Medium": 0.572051082692118
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/6d13033e-2506-4861-bf95-a719a746b1c8.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 86,
+      "prediction_id": "042629b3-4c5a-4b97-8955-5381954df812",
+      "predicted_at": "2026-12-12T15:32:02.422689+00:00",
+      "video_id": "zf_GSItiz5Y",
+      "title": "Đất Phương Nam | Phương Mỹ Chi | Liveshow Little Star - Big Dream #4",
+      "channel_title": "POPS MUSIC",
+      "category_name": "Music",
+      "published_at_utc": "2020-08-20T13:27:45+00:00",
+      "prediction": "Medium",
+      "confidence": 0.38028928881995444,
+      "class_probabilities": {
+        "High": 0.24821174901440785,
+        "Low": 0.3714989621656363,
+        "Medium": 0.38028928881995444
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/042629b3-4c5a-4b97-8955-5381954df812.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 87,
+      "prediction_id": "df47da88-fa04-4e33-a046-3c353c82bcbe",
+      "predicted_at": "2026-12-12T15:32:02.425853+00:00",
+      "video_id": "57HVWL0dCMo",
+      "title": "Anh Chưa Đủ Tư Cách - Lý Tuấn Kiệt HKT | Cover Út Nhị",
+      "channel_title": "Út Nhị Mino Official",
+      "category_name": "Music",
+      "published_at_utc": "2020-07-21T12:00:14+00:00",
+      "prediction": "Low",
+      "confidence": 0.39996732970929577,
+      "class_probabilities": {
+        "High": 0.22237844140207425,
+        "Low": 0.39996732970929577,
+        "Medium": 0.3776542288886296
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/df47da88-fa04-4e33-a046-3c353c82bcbe.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 88,
+      "prediction_id": "4e2b5a87-dafe-4ca9-8165-bbf458b117c1",
+      "predicted_at": "2026-12-12T15:32:02.428730+00:00",
+      "video_id": "AhT-E_iWD0k",
+      "title": "Hai mỹ nữ Bạc Liêu ca tân cổ Trở Lại Bạc Liêu xiêu lòng người nghe... - Đặng Kiều My & Biện Thuy",
+      "channel_title": "Đặng Kiều My",
+      "category_name": "Music",
+      "published_at_utc": "2024-11-27T08:45:56+00:00",
+      "prediction": "Low",
+      "confidence": 0.4764221327656985,
+      "class_probabilities": {
+        "High": 0.20176417024494922,
+        "Low": 0.4764221327656985,
+        "Medium": 0.32181369698935125
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/4e2b5a87-dafe-4ca9-8165-bbf458b117c1.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 89,
+      "prediction_id": "351e4b25-9d1e-4fb2-b8ac-75006268cfef",
+      "predicted_at": "2026-12-12T15:32:02.431486+00:00",
+      "video_id": "xweX5YnkAhs",
+      "title": "[Nhạc Chế] CHUYỆN NÀNG TIÊN CÁ | BÂY GIỜ DI KỂ | DI DI x LONG.C",
+      "channel_title": "Di Di",
+      "category_name": "Music",
+      "published_at_utc": "2020-05-25T13:15:11+00:00",
+      "prediction": "Low",
+      "confidence": 0.5016356362319823,
+      "class_probabilities": {
+        "High": 0.20298564438297959,
+        "Low": 0.5016356362319823,
+        "Medium": 0.29537871938503724
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/351e4b25-9d1e-4fb2-b8ac-75006268cfef.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 90,
+      "prediction_id": "a342a9e4-66a9-4236-b998-9bfc840a425f",
+      "predicted_at": "2026-12-12T15:32:02.433892+00:00",
+      "video_id": "RxXMTByPeoo",
+      "title": "Chị Tôi (Trần Tiến) || Thành Nghiệp || MV Lyrics",
+      "channel_title": "Thành Nghiệp",
+      "category_name": "Music",
+      "published_at_utc": "2020-10-17T13:00:13+00:00",
+      "prediction": "Low",
+      "confidence": 0.37964708998936175,
+      "class_probabilities": {
+        "High": 0.2684034638939408,
+        "Low": 0.37964708998936175,
+        "Medium": 0.35194944611669415
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/a342a9e4-66a9-4236-b998-9bfc840a425f.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 91,
+      "prediction_id": "bcf386f8-77d7-40b1-b6a2-dbe14a2d8016",
+      "predicted_at": "2026-12-12T15:32:02.435963+00:00",
+      "video_id": "4Vr-fD1LILI",
+      "title": "Bé Tập Đánh Răng #nhacthieunhi #betapdanhrang #kenhthieunhi",
+      "channel_title": "Kênh Thiếu Nhi - BHMEDIA",
+      "category_name": "Music",
+      "published_at_utc": "2025-09-01T02:15:01+00:00",
+      "prediction": "Medium",
+      "confidence": 0.4570319002239554,
+      "class_probabilities": {
+        "High": 0.2695207672530346,
+        "Low": 0.2734473325230076,
+        "Medium": 0.4570319002239554
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/bcf386f8-77d7-40b1-b6a2-dbe14a2d8016.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 92,
+      "prediction_id": "4395a224-1179-466d-b2fb-fcd0ac23dbb1",
+      "predicted_at": "2026-12-12T15:32:02.439758+00:00",
+      "video_id": "QMj-yiMHAy0",
+      "title": "Fakira - Student Of The Year 2 | Tiger Shroff, Tara & Ananya |Vishal & Shekhar|Sanam & Neeti| Anvita",
+      "channel_title": "Zee Music Company",
+      "category_name": "Music",
+      "published_at_utc": "2019-05-04T10:48:26+00:00",
+      "prediction": "Medium",
+      "confidence": 0.3689081350067903,
+      "class_probabilities": {
+        "High": 0.29637179020816407,
+        "Low": 0.3347200747850453,
+        "Medium": 0.3689081350067903
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/4395a224-1179-466d-b2fb-fcd0ac23dbb1.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 93,
+      "prediction_id": "7a5f5501-938b-4c82-926a-a24a212bac77",
+      "predicted_at": "2026-12-12T15:32:02.442330+00:00",
+      "video_id": "5-0qDNPsqE8",
+      "title": "CHỜ ANH VỀ (Feat. ANH TRAI \"SAY HI\", B Ray, AMEE)",
+      "channel_title": "ANH TRAI \"SAY HI\" 2025 - Topic",
+      "category_name": "Music",
+      "published_at_utc": "2025-12-09T03:51:38+00:00",
+      "prediction": "Low",
+      "confidence": 0.3531497317994126,
+      "class_probabilities": {
+        "High": 0.31952656034859306,
+        "Low": 0.3531497317994126,
+        "Medium": 0.32732370785199166
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/7a5f5501-938b-4c82-926a-a24a212bac77.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 94,
+      "prediction_id": "6632747e-d17a-4fe3-83ac-1735dc7a3164",
+      "predicted_at": "2026-12-12T15:32:02.444850+00:00",
+      "video_id": "d6lkstDamyY",
+      "title": "Bố Là Tất Cả | Đồ Rê Mí | Nhạc Thiếu Nhi Việt Nam Ý Nghĩa Về Tình Cảm Gia Đình",
+      "channel_title": "Đồ Rê Mí",
+      "category_name": "Music",
+      "published_at_utc": "2026-02-01T05:00:56+00:00",
+      "prediction": "Low",
+      "confidence": 0.7781183879102771,
+      "class_probabilities": {
+        "High": 0.07213846797578481,
+        "Low": 0.7781183879102771,
+        "Medium": 0.14974314411393755
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/6632747e-d17a-4fe3-83ac-1735dc7a3164.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 95,
+      "prediction_id": "9f6a2d6c-1d5a-4a6b-8c49-f2b79effeeee",
+      "predicted_at": "2026-12-12T15:32:02.447550+00:00",
+      "video_id": "ZEdCtkdvxhk",
+      "title": "KARIK X YUNO BIGBOI | BUỒN THÌ VUI LÊN (FT. HOÀNG DUYÊN) | OFFICIAL MUSIC VIDEO",
+      "channel_title": "KARIK",
+      "category_name": "Music",
+      "published_at_utc": "2021-01-21T13:00:11+00:00",
+      "prediction": "Low",
+      "confidence": 0.3990040727855906,
+      "class_probabilities": {
+        "High": 0.2220349975860528,
+        "Low": 0.3990040727855906,
+        "Medium": 0.3789609296283577
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/9f6a2d6c-1d5a-4a6b-8c49-f2b79effeeee.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 96,
+      "prediction_id": "7af75c3d-1bdc-4535-b3f1-4b0f4224bf1b",
+      "predicted_at": "2026-12-12T15:32:02.451115+00:00",
+      "video_id": "v4v7NuvCsYM",
+      "title": "Thể Dục Thể Thao - Châu Đăng Khoa x Quang Đăng x Addy Tran x Sofia x Bé Bào Ngư | Official MV",
+      "channel_title": "Superbrothers",
+      "category_name": "Music",
+      "published_at_utc": "2020-11-07T06:15:11+00:00",
+      "prediction": "Low",
+      "confidence": 0.466071211388886,
+      "class_probabilities": {
+        "High": 0.2154224144684597,
+        "Low": 0.466071211388886,
+        "Medium": 0.31850637414265515
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/7af75c3d-1bdc-4535-b3f1-4b0f4224bf1b.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 97,
+      "prediction_id": "f31683c1-c8a3-48d9-9184-66170282f611",
+      "predicted_at": "2026-12-12T15:32:02.453068+00:00",
+      "video_id": "o5lN-UgSLXs",
+      "title": "Music Box #17 | Lam Anh & Trần Thái Hòa | Chợt Nhớ",
+      "channel_title": "Thuy Nga",
+      "category_name": "Music",
+      "published_at_utc": "2020-10-11T03:00:10+00:00",
+      "prediction": "Low",
+      "confidence": 0.36543330627397136,
+      "class_probabilities": {
+        "High": 0.27546749814443416,
+        "Low": 0.36543330627397136,
+        "Medium": 0.3590991955815927
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/f31683c1-c8a3-48d9-9184-66170282f611.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 98,
+      "prediction_id": "512c59ab-5d69-4e85-b58a-1c8580293d6b",
+      "predicted_at": "2026-12-12T15:32:02.455974+00:00",
+      "video_id": "HsWCR4A0cR4",
+      "title": "[ Karaoke] Sai Lầm Của Anh - Đình Dũng | Tone Nam Beat Chuẩn",
+      "channel_title": "Nhật Phong",
+      "category_name": "Music",
+      "published_at_utc": "2019-10-29T04:23:11+00:00",
+      "prediction": "Low",
+      "confidence": 0.5845823164818874,
+      "class_probabilities": {
+        "High": 0.16418096423030037,
+        "Low": 0.5845823164818874,
+        "Medium": 0.2512367192878112
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/512c59ab-5d69-4e85-b58a-1c8580293d6b.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 99,
+      "prediction_id": "b9ba9fe7-7e95-4ae6-a65b-7c11108ec182",
+      "predicted_at": "2026-12-12T15:32:02.458241+00:00",
+      "video_id": "p9bk2bwghuE",
+      "title": "Quả Bóng Tròn Tròn - Nhạc Thiếu Nhi Vui Nhộn - Mèo Con, Heo Con, Thỏ Con, Con Bò",
+      "channel_title": "Con Heo Đất",
+      "category_name": "Music",
+      "published_at_utc": "2023-06-17T00:10:36+00:00",
+      "prediction": "Low",
+      "confidence": 0.8623234933420505,
+      "class_probabilities": {
+        "High": 0.048118585940252,
+        "Low": 0.8623234933420505,
+        "Medium": 0.08955792071769725
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/b9ba9fe7-7e95-4ae6-a65b-7c11108ec182.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 100,
+      "prediction_id": "fdbe33f7-a3df-4a02-9348-70a805907d1c",
+      "predicted_at": "2026-12-12T15:32:02.461096+00:00",
+      "video_id": "dnFn7d17Hl0",
+      "title": "TRÚC NHÂN ft. CÔ THANH THUỶ x KNORR – BẾP ẤM NGÀY TẾT (OFFICIAL MUSIC VIDEO)",
+      "channel_title": "Trúc Nhân",
+      "category_name": "Music",
+      "published_at_utc": "2020-12-28T13:00:13+00:00",
+      "prediction": "Low",
+      "confidence": 0.43509958536797294,
+      "class_probabilities": {
+        "High": 0.21520814299494412,
+        "Low": 0.43509958536797294,
+        "Medium": 0.3496922716370831
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/fdbe33f7-a3df-4a02-9348-70a805907d1c.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 101,
+      "prediction_id": "1e91e75d-b8e7-4e86-8fba-726d1e1e117f",
+      "predicted_at": "2026-12-12T15:32:02.463810+00:00",
+      "video_id": "atw9bhgGXWM",
+      "title": "karaoke Hồng Ngự mang Tên Em Tone Nữ Nhạc Sống | Trọng Hiếu",
+      "channel_title": "Hiếu Organ",
+      "category_name": "Music",
+      "published_at_utc": "2019-05-26T07:00:02+00:00",
+      "prediction": "Low",
+      "confidence": 0.9728244695676342,
+      "class_probabilities": {
+        "High": 0.007743817886754333,
+        "Low": 0.9728244695676342,
+        "Medium": 0.01943171254561145
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/1e91e75d-b8e7-4e86-8fba-726d1e1e117f.json",
+        "message": "Prediction history saved successfully."
+      }
+    }
+  ],
+  "model": {
+    "model_id": "m-c62f1199f11d49ef86543acc8d05c751",
+    "source_run_id": "36a42a441d7a472d802a621414522ae5",
+    "type": "RandomForestClassifier"
+  },
+  "note": "Low, Medium and High are relative engagement classes learned from the training dataset. Predicted probabilities are not guarantees of future video performance."
+}

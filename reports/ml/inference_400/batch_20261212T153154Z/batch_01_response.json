@@ -1,0 +1,2415 @@
+{
+  "success": true,
+  "total": 100,
+  "succeeded": 100,
+  "failed": 0,
+  "saved": 100,
+  "results": [
+    {
+      "success": true,
+      "row_number": 2,
+      "prediction_id": "9852fc25-d3c6-48a5-82a1-be56d4c5d3d5",
+      "predicted_at": "2026-12-12T15:31:56.782861+00:00",
+      "video_id": "D8m9eCcOztA",
+      "title": "CHUYỆN CÚNG KIẾNG ĐẦU NĂM 2 || LÂN JEE OFFICIAL",
+      "channel_title": "LÂN JEE OFFICIAL",
+      "category_name": "Comedy",
+      "published_at_utc": "2023-01-20T11:00:06+00:00",
+      "prediction": "Medium",
+      "confidence": 0.42930985959379175,
+      "class_probabilities": {
+        "High": 0.3500814996216635,
+        "Low": 0.22060864078454417,
+        "Medium": 0.42930985959379175
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/9852fc25-d3c6-48a5-82a1-be56d4c5d3d5.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 3,
+      "prediction_id": "e136a1e6-0f8e-4b7b-bde2-60ce0eeea146",
+      "predicted_at": "2026-12-12T15:31:57.026316+00:00",
+      "video_id": "SArBUxX_XDo",
+      "title": "TÒNG PHU THỜI NAY HÀI HƯỚC - TÒNG PHU CHẾ VUI #Shorts",
+      "channel_title": "Hy và Ni",
+      "category_name": "Comedy",
+      "published_at_utc": "2022-09-19T11:45:01+00:00",
+      "prediction": "High",
+      "confidence": 0.6264682667312897,
+      "class_probabilities": {
+        "High": 0.6264682667312897,
+        "Low": 0.12963238887443024,
+        "Medium": 0.24389934439428004
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/e136a1e6-0f8e-4b7b-bde2-60ce0eeea146.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 4,
+      "prediction_id": "2fc34808-d2ea-41ef-a55c-1e61f5a4529c",
+      "predicted_at": "2026-12-12T15:31:57.042216+00:00",
+      "video_id": "Vjfy6tsbGOI",
+      "title": "Tiến Luật tung thế kungfu dặm phấn đầy mặt Lan Ngọc - Tổng hợp các game ĐỔ BỘT tắm trắng dàn 7 Nụ",
+      "channel_title": "VieComedy",
+      "category_name": "Comedy",
+      "published_at_utc": "2022-04-21T09:00:22+00:00",
+      "prediction": "Low",
+      "confidence": 0.3737639570280278,
+      "class_probabilities": {
+        "High": 0.28625695109626,
+        "Low": 0.3737639570280278,
+        "Medium": 0.33997909187571085
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/2fc34808-d2ea-41ef-a55c-1e61f5a4529c.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 5,
+      "prediction_id": "f1eb3b01-903b-4777-9c48-3f1c8eada38d",
+      "predicted_at": "2026-12-12T15:31:57.049045+00:00",
+      "video_id": "hPQkU97S5Gs",
+      "title": "Cười Chảy Cả Nước Mắt Với Hài Trùm Nổ Bảo Chung Lên Sài Gòn -Hài Bảo Chung Đặc Sắc Không Xem Cực Phí",
+      "channel_title": "Kho Hài Việt",
+      "category_name": "Comedy",
+      "published_at_utc": "2025-06-24T12:01:16+00:00",
+      "prediction": "Low",
+      "confidence": 0.5139667409601317,
+      "class_probabilities": {
+        "High": 0.20695513701271676,
+        "Low": 0.5139667409601317,
+        "Medium": 0.2790781220271532
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/f1eb3b01-903b-4777-9c48-3f1c8eada38d.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 6,
+      "prediction_id": "f0ffac4a-eeb2-4eca-805d-d49de1317712",
+      "predicted_at": "2026-12-12T15:31:57.056031+00:00",
+      "video_id": "x11hm-BK4qQ",
+      "title": "Phim Hài Việt Nam: Giật Hụi | Phim Hài Việt Nam Xóm Trọ Bất Ổn Hay Và Mới Nhất 2026",
+      "channel_title": "Hài Tuyển Chọn Hay Nhất",
+      "category_name": "Comedy",
+      "published_at_utc": "2026-08-06T02:14:21+00:00",
+      "prediction": "Low",
+      "confidence": 0.7448318637807236,
+      "class_probabilities": {
+        "High": 0.05750540221139628,
+        "Low": 0.7448318637807236,
+        "Medium": 0.19766273400788043
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/f0ffac4a-eeb2-4eca-805d-d49de1317712.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 7,
+      "prediction_id": "f0f9a698-31b5-47bc-9dc5-36d80078f414",
+      "predicted_at": "2026-12-12T15:31:57.062943+00:00",
+      "video_id": "-BVmULZqdpA",
+      "title": "Cuộc thi thách đấu làm xiếc cực kì gay cấn #shorts",
+      "channel_title": "Cá Sao Hỏa",
+      "category_name": "Comedy",
+      "published_at_utc": "2025-04-24T10:06:12+00:00",
+      "prediction": "Medium",
+      "confidence": 0.4863863136219294,
+      "class_probabilities": {
+        "High": 0.452748387502783,
+        "Low": 0.060865298875287355,
+        "Medium": 0.4863863136219294
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/f0f9a698-31b5-47bc-9dc5-36d80078f414.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 8,
+      "prediction_id": "ee74e091-7998-464c-b083-45411ca61728",
+      "predicted_at": "2026-12-12T15:31:57.070320+00:00",
+      "video_id": "7A9X1sqPTac",
+      "title": "Hài Tết 2026 Mới Nhất | Làng Ế Vợ 12 - Tập 1 | Phim Hài Tết 2026 Hay Nhất | Chiến Thắng, Bình Trọng",
+      "channel_title": "Phim Hài - Bình Minh Film",
+      "category_name": "Comedy",
+      "published_at_utc": "2026-01-28T12:30:07+00:00",
+      "prediction": "Low",
+      "confidence": 0.9580996350719525,
+      "class_probabilities": {
+        "High": 0.010342070651933766,
+        "Low": 0.9580996350719525,
+        "Medium": 0.03155829427611356
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/ee74e091-7998-464c-b083-45411ca61728.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 9,
+      "prediction_id": "8eb6eddf-c914-4686-b069-35ebdd311fc1",
+      "predicted_at": "2026-12-12T15:31:57.075490+00:00",
+      "video_id": "OqLkcMZ081k",
+      "title": "Lật Kèo Phút Cuối #shorts",
+      "channel_title": "TMT Workout",
+      "category_name": "Comedy",
+      "published_at_utc": "2025-05-15T04:24:21+00:00",
+      "prediction": "High",
+      "confidence": 0.6439632881417249,
+      "class_probabilities": {
+        "High": 0.6439632881417249,
+        "Low": 0.07718942739554376,
+        "Medium": 0.27884728446273144
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/8eb6eddf-c914-4686-b069-35ebdd311fc1.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 10,
+      "prediction_id": "bbec3c5d-a8dd-43bb-9c4d-0e8bb5f2808a",
+      "predicted_at": "2026-12-12T15:31:57.082495+00:00",
+      "video_id": "DtiQ9QcYoJM",
+      "title": "HSK4 - Bài 17 - 人与自然",
+      "channel_title": "Ms Chau HanYu",
+      "category_name": "Comedy",
+      "published_at_utc": "2025-07-30T08:37:33+00:00",
+      "prediction": "High",
+      "confidence": 0.3947300082096171,
+      "class_probabilities": {
+        "High": 0.3947300082096171,
+        "Low": 0.2877272950735278,
+        "Medium": 0.31754269671685137
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/bbec3c5d-a8dd-43bb-9c4d-0e8bb5f2808a.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 11,
+      "prediction_id": "e9c2afcb-f3f8-438c-b286-3f520dbe8753",
+      "predicted_at": "2026-12-12T15:31:57.087801+00:00",
+      "video_id": "bnJxAedMbEw",
+      "title": "First gaslighting experience | RelationSh!t Advice ft @Hoezaay @sakshi_shivdasani @gauthamgovindan",
+      "channel_title": "Raunaq Rajani",
+      "category_name": "Comedy",
+      "published_at_utc": "2025-08-07T12:27:38+00:00",
+      "prediction": "High",
+      "confidence": 0.46158641699224623,
+      "class_probabilities": {
+        "High": 0.46158641699224623,
+        "Low": 0.2205878445180458,
+        "Medium": 0.3178257384897061
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/e9c2afcb-f3f8-438c-b286-3f520dbe8753.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 12,
+      "prediction_id": "31698fa4-277a-4113-8144-427d5f4f8ca0",
+      "predicted_at": "2026-12-12T15:31:57.098608+00:00",
+      "video_id": "dqQh1bYvJ1k",
+      "title": "Sếp Ơi ! Ổn Hông : Tập 14 - Mãi Bên Nhau Bạn Nhé",
+      "channel_title": "Đậu Phộng TV",
+      "category_name": "Comedy",
+      "published_at_utc": "2024-06-09T11:55:23+00:00",
+      "prediction": "Medium",
+      "confidence": 0.47385230378064896,
+      "class_probabilities": {
+        "High": 0.2241709038445279,
+        "Low": 0.3019767923748213,
+        "Medium": 0.47385230378064896
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/31698fa4-277a-4113-8144-427d5f4f8ca0.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 13,
+      "prediction_id": "591c4d1a-3d44-4616-8a79-2fbf528bedf7",
+      "predicted_at": "2026-12-12T15:31:57.112225+00:00",
+      "video_id": "Q4o3WN9s5Ck",
+      "title": "ÔNG NỘI GEN Z || LÂN JEE OFFICIAL",
+      "channel_title": "LÂN JEE OFFICIAL",
+      "category_name": "Comedy",
+      "published_at_utc": "2022-04-26T12:30:09+00:00",
+      "prediction": "High",
+      "confidence": 0.40158785821820264,
+      "class_probabilities": {
+        "High": 0.40158785821820264,
+        "Low": 0.20707343285574695,
+        "Medium": 0.39133870892604855
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/591c4d1a-3d44-4616-8a79-2fbf528bedf7.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 14,
+      "prediction_id": "6e9ff2c9-7d06-4058-b7d0-4e1a89010ae7",
+      "predicted_at": "2026-12-12T15:31:57.120128+00:00",
+      "video_id": "47ghIZ7oTcc",
+      "title": "Hài Tết 2020 Chiến Thắng, Bình Trọng | Nghệ Thuật Chửi Vợ (Nói Xấu Vợ 6) Phim Hài Tết Mới Hay Nhất",
+      "channel_title": "Phim Hài - Bình Minh Film",
+      "category_name": "Comedy",
+      "published_at_utc": "2019-11-16T02:32:16+00:00",
+      "prediction": "Low",
+      "confidence": 0.9432103233997703,
+      "class_probabilities": {
+        "High": 0.01285469777748504,
+        "Low": 0.9432103233997703,
+        "Medium": 0.0439349788227444
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/6e9ff2c9-7d06-4058-b7d0-4e1a89010ae7.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 15,
+      "prediction_id": "04602256-710e-4e8a-8030-c68814bbbd1f",
+      "predicted_at": "2026-12-12T15:31:57.125920+00:00",
+      "video_id": "0_nlgcDRTXg",
+      "title": "Tiến Luật xui chồng xui bị Lâm Vỹ Dạ & Lan Ngọc \"đổ ốp la\" lên đầu khiến Thúy Ngân cười xỉu | 7NCX",
+      "channel_title": "VieComedy",
+      "category_name": "Comedy",
+      "published_at_utc": "2022-03-08T09:15:00+00:00",
+      "prediction": "Low",
+      "confidence": 0.40001148702030537,
+      "class_probabilities": {
+        "High": 0.252563135268632,
+        "Low": 0.40001148702030537,
+        "Medium": 0.3474253777110622
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/04602256-710e-4e8a-8030-c68814bbbd1f.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 16,
+      "prediction_id": "5bedc7e1-28e6-472c-8d9f-871f37a64be5",
+      "predicted_at": "2026-12-12T15:31:57.132193+00:00",
+      "video_id": "LQUajWKdlYs",
+      "title": "resposta no ar quem é mais verdadeiro agustin o lambu",
+      "channel_title": "ozael oficial 👍🤝",
+      "category_name": "Comedy",
+      "published_at_utc": "2021-07-19T20:23:05+00:00",
+      "prediction": "High",
+      "confidence": 0.5043657044471759,
+      "class_probabilities": {
+        "High": 0.5043657044471759,
+        "Low": 0.2117175140873593,
+        "Medium": 0.28391678146546223
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/5bedc7e1-28e6-472c-8d9f-871f37a64be5.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 17,
+      "prediction_id": "6b8e516b-e999-4a6b-a3bb-b123d595ce36",
+      "predicted_at": "2026-12-12T15:31:57.138343+00:00",
+      "video_id": "1uYJa0fVMEo",
+      "title": "Nhảy buổi sáng cùng tiếp viên Việt Nam airline",
+      "channel_title": "hang hangxidau",
+      "category_name": "Comedy",
+      "published_at_utc": "2019-08-11T14:42:44+00:00",
+      "prediction": "Medium",
+      "confidence": 0.3515709425613196,
+      "class_probabilities": {
+        "High": 0.3413526326896512,
+        "Low": 0.30707642474902824,
+        "Medium": 0.3515709425613196
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/6b8e516b-e999-4a6b-a3bb-b123d595ce36.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 18,
+      "prediction_id": "a94a7488-61ed-4230-8b65-76f4ade8c726",
+      "predicted_at": "2026-12-12T15:31:57.143907+00:00",
+      "video_id": "YqLe5ykyAfw",
+      "title": "Nhạc chế phiên bản hát không cần nhạc - hậu trường",
+      "channel_title": "Đức Minder Official",
+      "category_name": "Comedy",
+      "published_at_utc": "2026-07-09T13:05:28+00:00",
+      "prediction": "Low",
+      "confidence": 0.4787376572170168,
+      "class_probabilities": {
+        "High": 0.17876621737032064,
+        "Low": 0.4787376572170168,
+        "Medium": 0.342496125412662
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/a94a7488-61ed-4230-8b65-76f4ade8c726.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 19,
+      "prediction_id": "e0a73794-4e1f-4ce6-b577-866b7fd2b047",
+      "predicted_at": "2026-12-12T15:31:57.148637+00:00",
+      "video_id": "mRYiNRB0RS8",
+      "title": "Khai giảng bất ôn #lanjee",
+      "channel_title": "LÂN JEE OFFICIAL",
+      "category_name": "Comedy",
+      "published_at_utc": "2024-09-08T10:09:07+00:00",
+      "prediction": "High",
+      "confidence": 0.46535665649333274,
+      "class_probabilities": {
+        "High": 0.46535665649333274,
+        "Low": 0.23580544012546378,
+        "Medium": 0.2988379033812019
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/e0a73794-4e1f-4ce6-b577-866b7fd2b047.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 20,
+      "prediction_id": "09860d35-c362-4106-b2f2-a982d0dee98d",
+      "predicted_at": "2026-12-12T15:31:57.153732+00:00",
+      "video_id": "ndVfXWdX32w",
+      "title": "BÀ 5 BỐNG | CÁC DIỄN VIÊN NÓI GÌ ? | DUY KHÁNH, QUANG TRUNG, JANG MI, CRIS, HUỲNH LẬP, MISTHY, ...",
+      "channel_title": "DUY KHÁNH Official",
+      "category_name": "Comedy",
+      "published_at_utc": "2019-01-21T12:05:28+00:00",
+      "prediction": "Medium",
+      "confidence": 0.33869757988831056,
+      "class_probabilities": {
+        "High": 0.328793349620866,
+        "Low": 0.332509070490823,
+        "Medium": 0.33869757988831056
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/09860d35-c362-4106-b2f2-a982d0dee98d.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 21,
+      "prediction_id": "3c51d8b5-3d33-4714-8672-08de026d8f94",
+      "predicted_at": "2026-12-12T15:31:57.157070+00:00",
+      "video_id": "Nr-wdOmayXA",
+      "title": "Mây nhảy trên sân khấu",
+      "channel_title": "quyet huynh",
+      "category_name": "Comedy",
+      "published_at_utc": "2019-11-17T11:39:51+00:00",
+      "prediction": "Medium",
+      "confidence": 0.3509354567971786,
+      "class_probabilities": {
+        "High": 0.34709840571832645,
+        "Low": 0.3019661374844921,
+        "Medium": 0.3509354567971786
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/3c51d8b5-3d33-4714-8672-08de026d8f94.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 22,
+      "prediction_id": "9305733f-4521-4112-9fc9-73575287d393",
+      "predicted_at": "2026-12-12T15:31:57.160344+00:00",
+      "video_id": "FS-INcO3ARo",
+      "title": "PHÁT BIỂU KHAI GIẢNG NĂM HỌC MỚI CỦA HIỆU TRƯỞNG MẦM NON",
+      "channel_title": "Thầy Tùng Kỹ Năng",
+      "category_name": "Comedy",
+      "published_at_utc": "2024-08-23T12:02:01+00:00",
+      "prediction": "Low",
+      "confidence": 0.41380935098268806,
+      "class_probabilities": {
+        "High": 0.23145421680938444,
+        "Low": 0.41380935098268806,
+        "Medium": 0.35473643220792955
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/9305733f-4521-4112-9fc9-73575287d393.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 23,
+      "prediction_id": "80e3aa41-9e61-42d1-b349-3874d031ec54",
+      "predicted_at": "2026-12-12T15:31:57.164451+00:00",
+      "video_id": "WO4cTQrbDwk",
+      "title": "FAKE A.I TẬP 4: A.I LẬT MẶT || LÂN JEE OFFICIAL",
+      "channel_title": "LÂN JEE OFFICIAL",
+      "category_name": "Comedy",
+      "published_at_utc": "2025-08-07T11:00:57+00:00",
+      "prediction": "Medium",
+      "confidence": 0.4440440103789786,
+      "class_probabilities": {
+        "High": 0.34995549995271424,
+        "Low": 0.2060004896683057,
+        "Medium": 0.4440440103789786
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/80e3aa41-9e61-42d1-b349-3874d031ec54.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 24,
+      "prediction_id": "074be8e6-edc9-4564-bad7-94ea7c66320c",
+      "predicted_at": "2026-12-12T15:31:57.168674+00:00",
+      "video_id": "KcnAIYPKouk",
+      "title": "Kiếp Nạn Thần Chết #shorts #comedy",
+      "channel_title": "TMT Workout",
+      "category_name": "Comedy",
+      "published_at_utc": "2026-09-20T04:30:21+00:00",
+      "prediction": "High",
+      "confidence": 0.6100941304001862,
+      "class_probabilities": {
+        "High": 0.6100941304001862,
+        "Low": 0.06690476195264322,
+        "Medium": 0.3230011076471707
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/074be8e6-edc9-4564-bad7-94ea7c66320c.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 25,
+      "prediction_id": "da8a0ddc-5ee7-4af1-8984-c86bbf5660bd",
+      "predicted_at": "2026-12-12T15:31:57.171657+00:00",
+      "video_id": "MpJTr0W0BnU",
+      "title": "2N1D DU KÝ #133: Dương Lâm kiếp làm hề mỗi trước bữa cơm vì bị ekip hãm hại",
+      "channel_title": "VieComedy",
+      "category_name": "Comedy",
+      "published_at_utc": "2024-08-23T13:20:30+00:00",
+      "prediction": "Low",
+      "confidence": 0.506861374712859,
+      "class_probabilities": {
+        "High": 0.20976304659882042,
+        "Low": 0.506861374712859,
+        "Medium": 0.28337557868831864
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/da8a0ddc-5ee7-4af1-8984-c86bbf5660bd.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 26,
+      "prediction_id": "a2f90618-9a94-4291-a132-14c73124b307",
+      "predicted_at": "2026-12-12T15:31:57.176630+00:00",
+      "video_id": "cT__tMd-CTw",
+      "title": "HÀI ĐỘC THOẠI - Tửu Nhi Quẹt Phải - Minh Ti Saigon Tếu",
+      "channel_title": "Saigon Tếu",
+      "category_name": "Comedy",
+      "published_at_utc": "2022-03-30T13:00:13+00:00",
+      "prediction": "High",
+      "confidence": 0.6024248096793265,
+      "class_probabilities": {
+        "High": 0.6024248096793265,
+        "Low": 0.18384662186595743,
+        "Medium": 0.21372856845471683
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/a2f90618-9a94-4291-a132-14c73124b307.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 27,
+      "prediction_id": "638266dd-822b-42e9-bfbc-6cfd0191ca76",
+      "predicted_at": "2026-12-12T15:31:57.184035+00:00",
+      "video_id": "BJx3gdozmPE",
+      "title": "Anh Shipper Có Tâm | TMT Workout #shorts #trendingshorts",
+      "channel_title": "TMT Workout",
+      "category_name": "Comedy",
+      "published_at_utc": "2025-01-26T00:01:34+00:00",
+      "prediction": "High",
+      "confidence": 0.7175718987557375,
+      "class_probabilities": {
+        "High": 0.7175718987557375,
+        "Low": 0.05786403701129459,
+        "Medium": 0.22456406423296782
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/638266dd-822b-42e9-bfbc-6cfd0191ca76.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 28,
+      "prediction_id": "892d5ee1-6a66-4522-aaa2-8725da4ca6a4",
+      "predicted_at": "2026-12-12T15:31:57.190033+00:00",
+      "video_id": "kRUghIZRIQ4",
+      "title": "KỸ NGHỆ ĐONG ĐƯA | TẬP 240 | SERIES PHIM HAY CHI PU, B TRẦN, MẠNH QUÂN",
+      "channel_title": "5Plus Online",
+      "category_name": "Comedy",
+      "published_at_utc": "2021-05-10T13:30:14+00:00",
+      "prediction": "Low",
+      "confidence": 0.988285467605053,
+      "class_probabilities": {
+        "High": 0.004237936371936769,
+        "Low": 0.988285467605053,
+        "Medium": 0.007476596023010309
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/892d5ee1-6a66-4522-aaa2-8725da4ca6a4.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 29,
+      "prediction_id": "62d54d4c-9604-42fa-a636-adb5af214760",
+      "predicted_at": "2026-12-12T15:31:57.197157+00:00",
+      "video_id": "wHrLVRxyUaA",
+      "title": "Chuyện Tình Ngàn Năm - Tập Cuối | Phim Xuyên Không Cổ Trang Hay Nhất 2025 | Phim Lồng Tiếng Mới Nhất",
+      "channel_title": "Bình Dương Film",
+      "category_name": "Comedy",
+      "published_at_utc": "2025-06-18T10:00:06+00:00",
+      "prediction": "Low",
+      "confidence": 0.4949323711248305,
+      "class_probabilities": {
+        "High": 0.06001178052115091,
+        "Low": 0.4949323711248305,
+        "Medium": 0.4450558483540187
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/62d54d4c-9604-42fa-a636-adb5af214760.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 30,
+      "prediction_id": "a4ce4300-2b8c-476a-93a7-7a8fa2bc6a33",
+      "predicted_at": "2026-12-12T15:31:57.204846+00:00",
+      "video_id": "55R6gdxUeY0",
+      "title": "Pensamientos y reflexiones sobre entrenadores, por Pepe Colubi #IlustresIgnorantes",
+      "channel_title": "Ilustres Ignorantes por Movistar Plus",
+      "category_name": "Comedy",
+      "published_at_utc": "2024-11-30T13:00:09+00:00",
+      "prediction": "High",
+      "confidence": 0.49162050665115015,
+      "class_probabilities": {
+        "High": 0.49162050665115015,
+        "Low": 0.2198437164928994,
+        "Medium": 0.2885357768559483
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/a4ce4300-2b8c-476a-93a7-7a8fa2bc6a33.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 31,
+      "prediction_id": "6ff52f89-2e03-46c1-9aa3-4d7a8fe6dd4d",
+      "predicted_at": "2026-12-12T15:31:57.219993+00:00",
+      "video_id": "QCmsvf8tTMY",
+      "title": "Con Chim của Tôi cái Lồng của Bà - Coi Cấm Cười với Hài Kịch Việt Nam Hay Nhất",
+      "channel_title": "Phim Hài Hay - Phim Hài Việt",
+      "category_name": "Comedy",
+      "published_at_utc": "2019-09-19T11:00:04+00:00",
+      "prediction": "Low",
+      "confidence": 0.8920143200241024,
+      "class_probabilities": {
+        "High": 0.04681711030558024,
+        "Low": 0.8920143200241024,
+        "Medium": 0.06116856967031813
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/6ff52f89-2e03-46c1-9aa3-4d7a8fe6dd4d.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 32,
+      "prediction_id": "72b7a6a2-f496-46f1-b471-e7387da01d8b",
+      "predicted_at": "2026-12-12T15:31:57.225924+00:00",
+      "video_id": "5umT3oeBhYc",
+      "title": "Dương Lâm trù dập chị Thắm để rồi nhận cái kết thảm, Cris Phan mỏ hỗn đã trở lại 2 Ngày 1 Đêm",
+      "channel_title": "VieComedy",
+      "category_name": "Comedy",
+      "published_at_utc": "2024-12-15T13:25:41+00:00",
+      "prediction": "Low",
+      "confidence": 0.41887317520061096,
+      "class_probabilities": {
+        "High": 0.2238828885562319,
+        "Low": 0.41887317520061096,
+        "Medium": 0.35724393624315604
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/72b7a6a2-f496-46f1-b471-e7387da01d8b.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 33,
+      "prediction_id": "6c30d280-a88d-4a3e-8159-cfdb2b7512fd",
+      "predicted_at": "2026-12-12T15:31:57.230083+00:00",
+      "video_id": "Poil8zOuXoE",
+      "title": "Na Tra và mẹ bị lạc mất nhau trên tàu điện#natra #hoathinh #ngaobinh",
+      "channel_title": "Tamthaitu",
+      "category_name": "Comedy",
+      "published_at_utc": "2025-08-14T12:16:22+00:00",
+      "prediction": "Medium",
+      "confidence": 0.36015513869015336,
+      "class_probabilities": {
+        "High": 0.3263505247202182,
+        "Low": 0.31349433658962805,
+        "Medium": 0.36015513869015336
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/6c30d280-a88d-4a3e-8159-cfdb2b7512fd.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 34,
+      "prediction_id": "cc3cac78-3c69-4f15-ad82-2b0a99f59dfc",
+      "predicted_at": "2026-12-12T15:31:57.233627+00:00",
+      "video_id": "jqROP-0GcAE",
+      "title": "CrisDevilGamer LẦN ĐẦU XEM PARODY EM KHÔNG SAI, CHỨ AI SAI của HUỲNH LẬP",
+      "channel_title": "Cris Devil Gamer",
+      "category_name": "Comedy",
+      "published_at_utc": "2020-06-27T11:00:24+00:00",
+      "prediction": "High",
+      "confidence": 0.44519807621122987,
+      "class_probabilities": {
+        "High": 0.44519807621122987,
+        "Low": 0.24255950263256795,
+        "Medium": 0.31224242115619805
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/cc3cac78-3c69-4f15-ad82-2b0a99f59dfc.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 35,
+      "prediction_id": "531a9eb6-cc2f-438c-b9b2-96d0a8485108",
+      "predicted_at": "2026-12-12T15:31:57.237973+00:00",
+      "video_id": "QKA-AewVzT0",
+      "title": "Tóc nâu đen auto dịu dàng",
+      "channel_title": "Bắc Trần Tiến",
+      "category_name": "Comedy",
+      "published_at_utc": "2020-05-25T16:30:48+00:00",
+      "prediction": "High",
+      "confidence": 0.4034503816591505,
+      "class_probabilities": {
+        "High": 0.4034503816591505,
+        "Low": 0.2706857285361581,
+        "Medium": 0.3258638898046899
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/531a9eb6-cc2f-438c-b9b2-96d0a8485108.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 36,
+      "prediction_id": "e2adf814-e135-4256-8b99-2e536b1ba87e",
+      "predicted_at": "2026-12-12T15:31:57.244302+00:00",
+      "video_id": "y2XRB1vdwPE",
+      "title": "Điều tui nói và thực tế bạn tui thấy... có hiểu lầm gì hong dạ ? | Khiết Đan",
+      "channel_title": "Khiết Đan",
+      "category_name": "Comedy",
+      "published_at_utc": "2024-11-15T08:00:49+00:00",
+      "prediction": "Medium",
+      "confidence": 0.36355629132698947,
+      "class_probabilities": {
+        "High": 0.3174674257649584,
+        "Low": 0.31897628290805324,
+        "Medium": 0.36355629132698947
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/e2adf814-e135-4256-8b99-2e536b1ba87e.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 37,
+      "prediction_id": "d40cd0c2-5bc6-406d-97ad-4b76bd10b88b",
+      "predicted_at": "2026-12-12T15:31:57.248797+00:00",
+      "video_id": "dnE7gITxJ0w",
+      "title": "Múa hát tập thể thiếu nhi 2019: MÙA HÈ CỦA EM. Nhạc và lời Linh Dũng, biên đạo múa Thanh Vân.",
+      "channel_title": "Dung Linh",
+      "category_name": "Comedy",
+      "published_at_utc": "2019-05-24T01:23:47+00:00",
+      "prediction": "Low",
+      "confidence": 0.6894758015358187,
+      "class_probabilities": {
+        "High": 0.11898005518208037,
+        "Low": 0.6894758015358187,
+        "Medium": 0.19154414328210137
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/d40cd0c2-5bc6-406d-97ad-4b76bd10b88b.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 38,
+      "prediction_id": "2a13e953-5c81-4e39-9a0f-d337392d3f15",
+      "predicted_at": "2026-12-12T15:31:57.251533+00:00",
+      "video_id": "82BMR5Ig0jA",
+      "title": "Hài Tết 2021 ❤️ Hài Chí Tài, Trường Giang, Hoài Linh, Trấn Thành | Tưởng Nhớ Danh Hài Chí Tài",
+      "channel_title": "Đồng Giao Comedy",
+      "category_name": "Comedy",
+      "published_at_utc": "2020-12-14T11:01:39+00:00",
+      "prediction": "Low",
+      "confidence": 0.40241960063309634,
+      "class_probabilities": {
+        "High": 0.2224052857692763,
+        "Low": 0.40241960063309634,
+        "Medium": 0.3751751135976259
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/2a13e953-5c81-4e39-9a0f-d337392d3f15.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 39,
+      "prediction_id": "9b07e76f-88ca-4853-869b-8192d69de2b9",
+      "predicted_at": "2026-12-12T15:31:57.254615+00:00",
+      "video_id": "pd8Slv3Xwf4",
+      "title": "CHỊ EM SONG SINH | TẬP 20 | TẾT SUM VẦY (FULL) | BB TRẦN x HẢI TRIỀU x NGỌC PHƯỚC x NGỌC HOA",
+      "channel_title": "BB Trần",
+      "category_name": "Comedy",
+      "published_at_utc": "2021-01-26T14:25:58+00:00",
+      "prediction": "Medium",
+      "confidence": 0.4859119774852927,
+      "class_probabilities": {
+        "High": 0.20795549735408977,
+        "Low": 0.30613252516061645,
+        "Medium": 0.4859119774852927
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/9b07e76f-88ca-4853-869b-8192d69de2b9.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 40,
+      "prediction_id": "60e0c7ac-f09d-41fe-b3a2-e18cf8235eb4",
+      "predicted_at": "2026-12-12T15:31:57.257293+00:00",
+      "video_id": "zWIO2LJ6TDg",
+      "title": "Tiết kiệm tiền về Việt Nam ăn Tết thôi ✌️🥰 #shorts",
+      "channel_title": "Hannah Life in Germany 🇩🇪",
+      "category_name": "Comedy",
+      "published_at_utc": "2025-01-25T05:14:57+00:00",
+      "prediction": "High",
+      "confidence": 0.5641938435071204,
+      "class_probabilities": {
+        "High": 0.5641938435071204,
+        "Low": 0.0955285178683868,
+        "Medium": 0.3402776386244926
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/60e0c7ac-f09d-41fe-b3a2-e18cf8235eb4.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 41,
+      "prediction_id": "8bbb8f47-7368-47b5-8f53-7ef4d8ec578d",
+      "predicted_at": "2026-12-12T15:31:57.260101+00:00",
+      "video_id": "NqcHfJPfPZ4",
+      "title": "VAN SON 😊 Cổ Nhạc Hài |  Bá Nha Tử Kỳ | Chí Tâm - Linh Tuấn",
+      "channel_title": "Van Son",
+      "category_name": "Comedy",
+      "published_at_utc": "2020-08-05T12:00:12+00:00",
+      "prediction": "Low",
+      "confidence": 0.4891831896656804,
+      "class_probabilities": {
+        "High": 0.1745994356622841,
+        "Low": 0.4891831896656804,
+        "Medium": 0.33621737467203444
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/8bbb8f47-7368-47b5-8f53-7ef4d8ec578d.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 42,
+      "prediction_id": "a900b3cb-0b9b-45f1-a69a-2cb92967a69c",
+      "predicted_at": "2026-12-12T15:31:57.263619+00:00",
+      "video_id": "b3Y3yZgJf0s",
+      "title": "Top 5 điều bạn cần biết nếu muốn học Guitar #nhuquynhthichhatbaigi #guitar",
+      "channel_title": "Như Quỳnh thích hát bài gì?",
+      "category_name": "Comedy",
+      "published_at_utc": "2023-05-27T10:12:11+00:00",
+      "prediction": "High",
+      "confidence": 0.4340969489692118,
+      "class_probabilities": {
+        "High": 0.4340969489692118,
+        "Low": 0.2423209519887685,
+        "Medium": 0.32358209904201923
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/a900b3cb-0b9b-45f1-a69a-2cb92967a69c.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 43,
+      "prediction_id": "bea89d31-4ab3-41ed-859c-4ed6de6de445",
+      "predicted_at": "2026-12-12T15:31:57.265973+00:00",
+      "video_id": "xlBJBtvWg6k",
+      "title": "THỬ THÁCH CHƠI TRỐN TÌM | Tiểu Thư Về Làng Phần 16 | Phim Ngắn Hài Học Đường Hay Nhất SVM SCHOOL",
+      "channel_title": "Chinh Chị",
+      "category_name": "Comedy",
+      "published_at_utc": "2021-08-17T12:00:26+00:00",
+      "prediction": "Medium",
+      "confidence": 0.6944574822175887,
+      "class_probabilities": {
+        "High": 0.06742584454976232,
+        "Low": 0.23811667323264854,
+        "Medium": 0.6944574822175887
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/bea89d31-4ab3-41ed-859c-4ed6de6de445.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 44,
+      "prediction_id": "e471bafd-c1b0-439a-ab65-4807a374e33c",
+      "predicted_at": "2026-12-12T15:31:57.268831+00:00",
+      "video_id": "qyh4B1WHFVQ",
+      "title": "LẦN ĐẦU XEM TRUYỀN THÁI Y của NGÔ KIẾN HUY | CrisDevilGamer Reaction",
+      "channel_title": "Cris Devil Gamer",
+      "category_name": "Comedy",
+      "published_at_utc": "2019-08-29T11:00:15+00:00",
+      "prediction": "High",
+      "confidence": 0.47078888618306114,
+      "class_probabilities": {
+        "High": 0.47078888618306114,
+        "Low": 0.2453902011686207,
+        "Medium": 0.2838209126483192
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/e471bafd-c1b0-439a-ab65-4807a374e33c.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 45,
+      "prediction_id": "aaf8b3e3-ea2b-4f30-9b82-b7d94b0e261e",
+      "predicted_at": "2026-12-12T15:31:57.272351+00:00",
+      "video_id": "8-AliLyv214",
+      "title": "Việt Hương Trở Về Mỹ Tranh Giành Tài Sản Khán Giả Xem Cười Bể Bụng - Hài Việt Hương - Hoài Linh Hay",
+      "channel_title": "Hài Việt Nam - Hài Hải Ngoại",
+      "category_name": "Comedy",
+      "published_at_utc": "2026-06-17T11:30:37+00:00",
+      "prediction": "Low",
+      "confidence": 0.7825688245087145,
+      "class_probabilities": {
+        "High": 0.07704737845497812,
+        "Low": 0.7825688245087145,
+        "Medium": 0.1403837970363066
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/aaf8b3e3-ea2b-4f30-9b82-b7d94b0e261e.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 46,
+      "prediction_id": "9e1be360-ed25-409a-8dc7-ef86fa495371",
+      "predicted_at": "2026-12-12T15:31:57.276103+00:00",
+      "video_id": "70MHLeTDFXA",
+      "title": "MỐI TÌNH ĐẦU | TẬP 236 | SERIES PHIM HAY CHI PU, B TRẦN, MẠNH QUÂN",
+      "channel_title": "5Plus Online",
+      "category_name": "Comedy",
+      "published_at_utc": "2021-05-09T12:30:15+00:00",
+      "prediction": "Low",
+      "confidence": 0.9933122119499628,
+      "class_probabilities": {
+        "High": 0.0025748886069826026,
+        "Low": 0.9933122119499628,
+        "Medium": 0.004112899443054664
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/9e1be360-ed25-409a-8dc7-ef86fa495371.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 47,
+      "prediction_id": "9abda08a-89bf-4516-a32e-6f671fd23430",
+      "predicted_at": "2026-12-12T15:31:57.279377+00:00",
+      "video_id": "g3GWSPbgD3E",
+      "title": "🤣Cười Lệch Cả Hàm🤣 Với Hài Trùm Nổ Bảo Chung Về Quê | Hài Bảo Chung Hay Đặc Sắc - Không Xem Cực Phí",
+      "channel_title": "Phim Hài Hay - Phim Hài Việt",
+      "category_name": "Comedy",
+      "published_at_utc": "2025-04-01T04:30:15+00:00",
+      "prediction": "Low",
+      "confidence": 0.7578043122313918,
+      "class_probabilities": {
+        "High": 0.1002616200920404,
+        "Low": 0.7578043122313918,
+        "Medium": 0.14193406767656958
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/9abda08a-89bf-4516-a32e-6f671fd23430.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 48,
+      "prediction_id": "afba820a-36bd-49bb-9591-10c4ce54ffcf",
+      "predicted_at": "2026-12-12T15:31:57.282766+00:00",
+      "video_id": "8HfM6frGBtg",
+      "title": "PHÁP SƯ GANGSTER [TẬP 31] Bành Thị Mô Yêu Anh Cương Thi, PennyWise Bị Đánh Tơi Bời",
+      "channel_title": "Thế Dũ Style",
+      "category_name": "Comedy",
+      "published_at_utc": "2021-05-26T13:37:59+00:00",
+      "prediction": "Medium",
+      "confidence": 0.4081555042911672,
+      "class_probabilities": {
+        "High": 0.2472407747094364,
+        "Low": 0.344603720999395,
+        "Medium": 0.4081555042911672
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/afba820a-36bd-49bb-9591-10c4ce54ffcf.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 49,
+      "prediction_id": "ed1ca002-8554-4ac1-a2ca-d9d239ea83e9",
+      "predicted_at": "2026-12-12T15:31:57.285751+00:00",
+      "video_id": "sviJzGi2xro",
+      "title": "Liên Khúc Tôi Muốn, Yêu Người Yêu Đời - Tay Chơi Guitar Điêu Luyện Chí Tài",
+      "channel_title": "CTB Entertainment & Media",
+      "category_name": "Comedy",
+      "published_at_utc": "2019-09-04T07:15:08+00:00",
+      "prediction": "Low",
+      "confidence": 0.3859257119193627,
+      "class_probabilities": {
+        "High": 0.2586536253026023,
+        "Low": 0.3859257119193627,
+        "Medium": 0.35542066277803314
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/ed1ca002-8554-4ac1-a2ca-d9d239ea83e9.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 50,
+      "prediction_id": "84ac7d7c-3363-42e1-9090-9a1c04fbba62",
+      "predicted_at": "2026-12-12T15:31:57.289455+00:00",
+      "video_id": "N3vNlWhJSo4",
+      "title": "CÔNG CHÚA THẤT TÌNH  | TẬP 110 | SERIES PHIM HAY CHI PU, B TRẦN, MẠNH QUÂN",
+      "channel_title": "5Plus Online",
+      "category_name": "Comedy",
+      "published_at_utc": "2021-03-23T13:30:17+00:00",
+      "prediction": "Low",
+      "confidence": 0.9823329307538172,
+      "class_probabilities": {
+        "High": 0.00658788647960572,
+        "Low": 0.9823329307538172,
+        "Medium": 0.011079182766577106
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/84ac7d7c-3363-42e1-9090-9a1c04fbba62.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 51,
+      "prediction_id": "e9dfb3ec-a8b5-4f93-a548-dbae89bf1c83",
+      "predicted_at": "2026-12-12T15:31:57.291932+00:00",
+      "video_id": "11NfSIInETU",
+      "title": "Hài Dân Gian Mới Nhất \" Tốt Mái Hại Trống Full HD \" Phim Hài Mới Nhất 2021 Cười Vỡ Bụng",
+      "channel_title": "BH Media Comedy",
+      "category_name": "Comedy",
+      "published_at_utc": "2021-03-06T11:00:01+00:00",
+      "prediction": "Low",
+      "confidence": 0.8301646486869376,
+      "class_probabilities": {
+        "High": 0.05307144322071898,
+        "Low": 0.8301646486869376,
+        "Medium": 0.11676390809234193
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/e9dfb3ec-a8b5-4f93-a548-dbae89bf1c83.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 52,
+      "prediction_id": "53cecdb5-5557-425c-a350-98257328234a",
+      "predicted_at": "2026-12-12T15:31:57.294706+00:00",
+      "video_id": "eUgXhY1P7_0",
+      "title": "[Trailer] Chủ Tịch Bị Cắm Sừng Và Cái Kết #Shorts || Vua Bảo Hiểm",
+      "channel_title": "Hán Duy Mỹ Luxury",
+      "category_name": "Comedy",
+      "published_at_utc": "2021-12-23T13:15:21+00:00",
+      "prediction": "High",
+      "confidence": 0.5577084032246996,
+      "class_probabilities": {
+        "High": 0.5577084032246996,
+        "Low": 0.11072014334660782,
+        "Medium": 0.3315714534286928
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/53cecdb5-5557-425c-a350-98257328234a.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 53,
+      "prediction_id": "2ec5111f-583d-4e8a-860e-10eff8fbac0b",
+      "predicted_at": "2026-12-12T15:31:57.296994+00:00",
+      "video_id": "GBDmkQST8JY",
+      "title": "[ Tập 121 - 126 | DÀI TẬP | 4K ULTRAHD ] Tiệm Bánh Hoàng Tử Bé Phần 1 - Phim Sitcom Hài Hước - 4K",
+      "channel_title": "Cuồng Phim Sitcom",
+      "category_name": "Comedy",
+      "published_at_utc": "2026-04-16T03:00:06+00:00",
+      "prediction": "Low",
+      "confidence": 0.7010998154121236,
+      "class_probabilities": {
+        "High": 0.1001173243304805,
+        "Low": 0.7010998154121236,
+        "Medium": 0.19878286025739692
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/2ec5111f-583d-4e8a-860e-10eff8fbac0b.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 54,
+      "prediction_id": "2afb09cc-7214-4230-a83c-dbb9f703ceab",
+      "predicted_at": "2026-12-12T15:31:57.299517+00:00",
+      "video_id": "vh_yruhGbuE",
+      "title": "FAPTV Shorts| Bạn Thân Nó Lại Ở Cái Tầm #shorts",
+      "channel_title": "FAPTV",
+      "category_name": "Comedy",
+      "published_at_utc": "2023-02-21T04:30:14+00:00",
+      "prediction": "High",
+      "confidence": 0.7791062091841456,
+      "class_probabilities": {
+        "High": 0.7791062091841456,
+        "Low": 0.048032667682915094,
+        "Medium": 0.17286112313293955
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/2afb09cc-7214-4230-a83c-dbb9f703ceab.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 55,
+      "prediction_id": "9683ba41-fdf3-4084-b998-01969c5bfab1",
+      "predicted_at": "2026-12-12T15:31:57.301755+00:00",
+      "video_id": "IbAZTL925jg",
+      "title": "Giờ đã hiểu lý do",
+      "channel_title": "Vui Mỗi Ngày",
+      "category_name": "Comedy",
+      "published_at_utc": "2023-08-31T10:49:14+00:00",
+      "prediction": "High",
+      "confidence": 0.4377079020065529,
+      "class_probabilities": {
+        "High": 0.4377079020065529,
+        "Low": 0.24240367199542243,
+        "Medium": 0.3198884259980235
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/9683ba41-fdf3-4084-b998-01969c5bfab1.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 56,
+      "prediction_id": "50975942-23fc-4137-b4d1-1afc6745db26",
+      "predicted_at": "2026-12-12T15:31:57.303872+00:00",
+      "video_id": "yALT09eieec",
+      "title": "Tiệm Bánh Hoàng Tử Bé Phần 2 - Tập 17: Là tui, Linda Kiều",
+      "channel_title": "Cuồng Phim Sitcom",
+      "category_name": "Comedy",
+      "published_at_utc": "2024-12-12T11:30:40+00:00",
+      "prediction": "Low",
+      "confidence": 0.46110421155870135,
+      "class_probabilities": {
+        "High": 0.1895293934672839,
+        "Low": 0.46110421155870135,
+        "Medium": 0.3493663949740145
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/50975942-23fc-4137-b4d1-1afc6745db26.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 57,
+      "prediction_id": "42fdadab-4a37-4c09-868c-7f4da22ad216",
+      "predicted_at": "2026-12-12T15:31:57.306257+00:00",
+      "video_id": "Rp60CWWZmOU",
+      "title": "Phim Hài 2022 | GẬY ÔNG ĐẬP MÔNG EM FULL HD | Hài Thái Dương Mới Hay Nhất 2022 | Cười Vỡ Bụng",
+      "channel_title": "Kho Hài Tết",
+      "category_name": "Comedy",
+      "published_at_utc": "2022-03-26T11:00:28+00:00",
+      "prediction": "Low",
+      "confidence": 0.8789649890921071,
+      "class_probabilities": {
+        "High": 0.027724265063055184,
+        "Low": 0.8789649890921071,
+        "Medium": 0.09331074584483773
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/42fdadab-4a37-4c09-868c-7f4da22ad216.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 58,
+      "prediction_id": "86396661-1357-45e6-bd1c-f8492abcd714",
+      "predicted_at": "2026-12-12T15:31:57.308707+00:00",
+      "video_id": "oVZW5KXRgAc",
+      "title": "Lớp Học Báo Đời Đa Vũ Trụ Của Vương Dương (Con Ông Cháu Cha) | Hài Cốt Channel #shorts",
+      "channel_title": "Hài Cốt Channel",
+      "category_name": "Comedy",
+      "published_at_utc": "2026-05-03T10:46:00+00:00",
+      "prediction": "Low",
+      "confidence": 0.4455826611215853,
+      "class_probabilities": {
+        "High": 0.32668107456505774,
+        "Low": 0.4455826611215853,
+        "Medium": 0.22773626431335667
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/86396661-1357-45e6-bd1c-f8492abcd714.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 59,
+      "prediction_id": "412e7fd7-011d-4305-892d-4a15442abfbb",
+      "predicted_at": "2026-12-12T15:31:57.311344+00:00",
+      "video_id": "3GOukUAz4ik",
+      "title": "Em gái bản dân tộc \"MÔNG\" xinh đẹp ngỡ ngàng nhưng chưa có người yêu \"Crush\" | Tô Tin Tức ✔",
+      "channel_title": "TÔ TIN TỨC",
+      "category_name": "Comedy",
+      "published_at_utc": "2022-05-27T05:08:35+00:00",
+      "prediction": "Medium",
+      "confidence": 0.40445980791121744,
+      "class_probabilities": {
+        "High": 0.25633452069671353,
+        "Low": 0.33920567139206764,
+        "Medium": 0.40445980791121744
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/412e7fd7-011d-4305-892d-4a15442abfbb.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 60,
+      "prediction_id": "884a6d09-7f2c-448a-bd12-b0b2452cf133",
+      "predicted_at": "2026-12-12T15:31:57.316396+00:00",
+      "video_id": "DM0pT-qHnO8",
+      "title": "Mẹ việt nam anh hùng",
+      "channel_title": "Vân Đinh",
+      "category_name": "Comedy",
+      "published_at_utc": "2025-02-22T18:30:34+00:00",
+      "prediction": "High",
+      "confidence": 0.39332140325118786,
+      "class_probabilities": {
+        "High": 0.39332140325118786,
+        "Low": 0.27269547562450447,
+        "Medium": 0.3339831211243055
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/884a6d09-7f2c-448a-bd12-b0b2452cf133.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 61,
+      "prediction_id": "44c07aca-c0af-49fd-a61e-0c6c382b65c1",
+      "predicted_at": "2026-12-12T15:31:57.322465+00:00",
+      "video_id": "0F2jk0dmXD4",
+      "title": "Puka không ngại ngần quăng thính Gin Tuấn Kiệt \"Lấy chị hả?\" #shorts #nhanhnhuchop",
+      "channel_title": "VieComedy",
+      "category_name": "Comedy",
+      "published_at_utc": "2022-08-08T13:00:01+00:00",
+      "prediction": "High",
+      "confidence": 0.5818320461268303,
+      "class_probabilities": {
+        "High": 0.5818320461268303,
+        "Low": 0.0774903126704881,
+        "Medium": 0.3406776412026811
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/44c07aca-c0af-49fd-a61e-0c6c382b65c1.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 62,
+      "prediction_id": "934a3df6-3394-41e5-b9b4-7917529ba96d",
+      "predicted_at": "2026-12-12T15:31:57.326959+00:00",
+      "video_id": "XfxJoJsIRXM",
+      "title": "Tiệm giặt ủi của ông chủ người châu Á #familyguy #longtieng #fgvn99",
+      "channel_title": "Người Đàn Ông Của Gia Đình",
+      "category_name": "Comedy",
+      "published_at_utc": "2025-09-15T10:23:47+00:00",
+      "prediction": "High",
+      "confidence": 0.5179858402893027,
+      "class_probabilities": {
+        "High": 0.5179858402893027,
+        "Low": 0.20246412295689542,
+        "Medium": 0.2795500367538008
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/934a3df6-3394-41e5-b9b4-7917529ba96d.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 63,
+      "prediction_id": "dfbfde14-58e8-4fd9-8e96-37afa7e127b9",
+      "predicted_at": "2026-12-12T15:31:57.330179+00:00",
+      "video_id": "PmiALCDyVGg",
+      "title": "Tony |  Siêu Nhân Chó - Tập【16】",
+      "channel_title": "TonyTV",
+      "category_name": "Comedy",
+      "published_at_utc": "2019-06-20T11:00:04+00:00",
+      "prediction": "Medium",
+      "confidence": 0.4157044673904506,
+      "class_probabilities": {
+        "High": 0.27883173277839257,
+        "Low": 0.305463799831154,
+        "Medium": 0.4157044673904506
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/dfbfde14-58e8-4fd9-8e96-37afa7e127b9.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 64,
+      "prediction_id": "94c93c48-6705-4a8d-8651-eb496f08103b",
+      "predicted_at": "2026-12-12T15:31:57.333016+00:00",
+      "video_id": "Pq7xOX0sCy0",
+      "title": "THANH XUÂN KHÔNG DỄ DÀNG | Tập 4: Bí Mật Gia Truyền - Hải Triều, Năm Chà, Tuấn Kiệt | Hài Tết 2024",
+      "channel_title": "Hài Media",
+      "category_name": "Comedy",
+      "published_at_utc": "2024-01-05T12:00:12+00:00",
+      "prediction": "Medium",
+      "confidence": 0.42820920752185354,
+      "class_probabilities": {
+        "High": 0.17798819717662243,
+        "Low": 0.3938025953015241,
+        "Medium": 0.42820920752185354
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/94c93c48-6705-4a8d-8651-eb496f08103b.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 65,
+      "prediction_id": "af55c6ea-75f8-48ef-bfcc-1962bc7e4efa",
+      "predicted_at": "2026-12-12T15:31:57.336217+00:00",
+      "video_id": "dmCJrjY9R8U",
+      "title": "Cười Bể Bụng Khi Xem Hài Việt Nam Hay Nhất - Hài Kịch Hoài Tâm, Việt Hương Kinh Điển",
+      "channel_title": "Phim Hài Hay - Phim Hài Việt",
+      "category_name": "Comedy",
+      "published_at_utc": "2020-03-16T11:00:13+00:00",
+      "prediction": "Low",
+      "confidence": 0.9555551392660049,
+      "class_probabilities": {
+        "High": 0.011369140875326264,
+        "Low": 0.9555551392660049,
+        "Medium": 0.03307571985866892
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/af55c6ea-75f8-48ef-bfcc-1962bc7e4efa.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 66,
+      "prediction_id": "71d8c08b-477c-415e-9021-0cbafeacbdc7",
+      "predicted_at": "2026-12-12T15:31:57.339574+00:00",
+      "video_id": "tNMZ16h2NXM",
+      "title": "Eugene Ranks Popular Cocktails Around The World",
+      "channel_title": "The Try Guys",
+      "category_name": "Comedy",
+      "published_at_utc": "2019-10-23T15:00:11+00:00",
+      "prediction": "High",
+      "confidence": 0.5372140032005231,
+      "class_probabilities": {
+        "High": 0.5372140032005231,
+        "Low": 0.19609976015421823,
+        "Medium": 0.2666862366452564
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/71d8c08b-477c-415e-9021-0cbafeacbdc7.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 67,
+      "prediction_id": "33923864-8e80-4471-b48c-22e92b58a02b",
+      "predicted_at": "2026-12-12T15:31:57.342316+00:00",
+      "video_id": "n4b_RWcuyS4",
+      "title": "Thầy Giáo Giang Hồ - Tập 6 | Phim Hành Động Xã Hội Đen Hay Nhất 2025 | Phim Tình Cảm Học Đường",
+      "channel_title": "Bình Dương Film",
+      "category_name": "Comedy",
+      "published_at_utc": "2025-03-27T10:00:07+00:00",
+      "prediction": "Low",
+      "confidence": 0.583750164099038,
+      "class_probabilities": {
+        "High": 0.0625871496284999,
+        "Low": 0.583750164099038,
+        "Medium": 0.3536626862724622
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/33923864-8e80-4471-b48c-22e92b58a02b.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 68,
+      "prediction_id": "c02c67f0-2202-47b7-8ec4-ede57565baaa",
+      "predicted_at": "2026-12-12T15:31:57.345913+00:00",
+      "video_id": "B8uQX-JC0jU",
+      "title": "Trai Bao 2 - The Gigolo 2 Full HD Phim Tâm Lý Yêu Nhau Phần 1",
+      "channel_title": "TOP HAY VN",
+      "category_name": "Comedy",
+      "published_at_utc": "2019-05-07T13:30:22+00:00",
+      "prediction": "Low",
+      "confidence": 0.4034229428054876,
+      "class_probabilities": {
+        "High": 0.2668135851891626,
+        "Low": 0.4034229428054876,
+        "Medium": 0.3297634720053498
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/c02c67f0-2202-47b7-8ec4-ede57565baaa.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 69,
+      "prediction_id": "522f4a91-0b8e-4b12-97e4-49cecd4c8562",
+      "predicted_at": "2026-12-12T15:31:57.348625+00:00",
+      "video_id": "CC73VcLmrgo",
+      "title": "título agustín inativa numa disputa de chupar limão quem fazer careta perde quem leva a melhor",
+      "channel_title": "ozael oficial 👍🤝",
+      "category_name": "Comedy",
+      "published_at_utc": "2021-10-12T19:58:25+00:00",
+      "prediction": "High",
+      "confidence": 0.5423764716355215,
+      "class_probabilities": {
+        "High": 0.5423764716355215,
+        "Low": 0.19327130244649993,
+        "Medium": 0.26435222591797597
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/522f4a91-0b8e-4b12-97e4-49cecd4c8562.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 70,
+      "prediction_id": "a01d6fda-ad45-4a63-8c6b-bb6dcf1ba2f8",
+      "predicted_at": "2026-12-12T15:31:57.352213+00:00",
+      "video_id": "ak9W1kJ5RMo",
+      "title": "MC : Kỳ Duyên, Trấn Thành, Anh Quân | Sao Lòng Còn Thương - Quang Lê | HTQT 3",
+      "channel_title": "Quang Lê Official",
+      "category_name": "Comedy",
+      "published_at_utc": "2020-03-17T07:34:42+00:00",
+      "prediction": "Low",
+      "confidence": 0.45408481209509866,
+      "class_probabilities": {
+        "High": 0.1992360044095173,
+        "Low": 0.45408481209509866,
+        "Medium": 0.3466791834953829
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/a01d6fda-ad45-4a63-8c6b-bb6dcf1ba2f8.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 71,
+      "prediction_id": "f30a326d-a458-4ec0-9d79-c68160a11083",
+      "predicted_at": "2026-12-12T15:31:57.355567+00:00",
+      "video_id": "gl2_rKRnUtU",
+      "title": "Gia đình bất ổn 2 | Tinh Long #shorts",
+      "channel_title": "Tinh Long",
+      "category_name": "Comedy",
+      "published_at_utc": "2023-03-25T13:44:31+00:00",
+      "prediction": "High",
+      "confidence": 0.8547495345266877,
+      "class_probabilities": {
+        "High": 0.8547495345266877,
+        "Low": 0.030564887432366586,
+        "Medium": 0.1146855780409458
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/f30a326d-a458-4ec0-9d79-c68160a11083.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 72,
+      "prediction_id": "380570cc-8926-4031-a186-f10987df4a81",
+      "predicted_at": "2026-12-12T15:31:57.357762+00:00",
+      "video_id": "7TP5j4UARYQ",
+      "title": "Anh Là Ai ? : Tập 3 - Bạn Mới",
+      "channel_title": "FAPTV",
+      "category_name": "Comedy",
+      "published_at_utc": "2019-06-26T12:34:15+00:00",
+      "prediction": "Medium",
+      "confidence": 0.3512517722865832,
+      "class_probabilities": {
+        "High": 0.3129436213420006,
+        "Low": 0.335804606371414,
+        "Medium": 0.3512517722865832
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/380570cc-8926-4031-a186-f10987df4a81.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 73,
+      "prediction_id": "e5f53c17-06da-4111-a4ec-c856be24cb2e",
+      "predicted_at": "2026-12-12T15:31:57.361554+00:00",
+      "video_id": "u327FECKhos",
+      "title": "NGƯỜI CÁ HUYỀN THOẠI BIỂN XANH tập CUỐI 20",
+      "channel_title": "THIỆN VY TV",
+      "category_name": "Comedy",
+      "published_at_utc": "2020-08-15T15:06:03+00:00",
+      "prediction": "Medium",
+      "confidence": 0.36606055916060354,
+      "class_probabilities": {
+        "High": 0.3015270134660284,
+        "Low": 0.3324124273733672,
+        "Medium": 0.36606055916060354
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/e5f53c17-06da-4111-a4ec-c856be24cb2e.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 74,
+      "prediction_id": "eab7f336-642e-4211-aa4b-4012a6254392",
+      "predicted_at": "2026-12-12T15:31:57.365044+00:00",
+      "video_id": "bopDknFL6jI",
+      "title": "Phim Ca Nhạc \" Vu Lan Nhớ Mẹ \"| Về Với Mẹ Đi Con - Những Bài Hát Về Mẹ Hay Nhất của Chiến Thắng 2019",
+      "channel_title": "Phim Hài Hay - Phim Hài Việt",
+      "category_name": "Comedy",
+      "published_at_utc": "2019-08-14T12:35:51+00:00",
+      "prediction": "Low",
+      "confidence": 0.8028653482499963,
+      "class_probabilities": {
+        "High": 0.051635711534272155,
+        "Low": 0.8028653482499963,
+        "Medium": 0.14549894021573231
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/eab7f336-642e-4211-aa4b-4012a6254392.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 75,
+      "prediction_id": "a1b48020-eb3e-4a13-b5e2-c079d7ffbd92",
+      "predicted_at": "2026-12-12T15:31:57.369359+00:00",
+      "video_id": "FI9XlVX58tw",
+      "title": "Check in Việt Nam: Hơi thở mới cho ngôi làng cổ",
+      "channel_title": "Đức Hoàng Lê",
+      "category_name": "Comedy",
+      "published_at_utc": "2026-09-26T15:16:09+00:00",
+      "prediction": "High",
+      "confidence": 0.3402104166253014,
+      "class_probabilities": {
+        "High": 0.3402104166253014,
+        "Low": 0.32339316762457404,
+        "Medium": 0.3363964157501237
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/a1b48020-eb3e-4a13-b5e2-c079d7ffbd92.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 76,
+      "prediction_id": "a3c52d0c-f1e1-4525-84e1-63696156c490",
+      "predicted_at": "2026-12-12T15:31:57.372832+00:00",
+      "video_id": "ozKLt8uyOGc",
+      "title": "2N1D DU KÝ #102: THÁNH HƠN THUA Dương Lâm dùng \"quy luật bàn tay phải\" dạy dỗ Cris Phan vì quá hỗn",
+      "channel_title": "VieComedy",
+      "category_name": "Comedy",
+      "published_at_utc": "2024-06-27T13:00:59+00:00",
+      "prediction": "Low",
+      "confidence": 0.4176837881632392,
+      "class_probabilities": {
+        "High": 0.24020441633521553,
+        "Low": 0.4176837881632392,
+        "Medium": 0.34211179550154325
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/a3c52d0c-f1e1-4525-84e1-63696156c490.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 77,
+      "prediction_id": "e547c1cc-91d0-411f-9a6b-a465edf7926e",
+      "predicted_at": "2026-12-12T15:31:57.377459+00:00",
+      "video_id": "Cntr0XNSSqU",
+      "title": "LỚP DẠY THÊM BẤT ỔN || LÂN JEE OFFICIAL",
+      "channel_title": "LÂN JEE OFFICIAL",
+      "category_name": "Comedy",
+      "published_at_utc": "2024-10-08T11:23:25+00:00",
+      "prediction": "High",
+      "confidence": 0.41525568819327724,
+      "class_probabilities": {
+        "High": 0.41525568819327724,
+        "Low": 0.18651805136941507,
+        "Medium": 0.39822626043730586
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/e547c1cc-91d0-411f-9a6b-a465edf7926e.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 78,
+      "prediction_id": "fee3561e-28f1-4ede-bc09-891e137bf14c",
+      "predicted_at": "2026-12-12T15:31:57.382961+00:00",
+      "video_id": "ZFbFGUQlpl4",
+      "title": "¡Es una Emergencia! | Aquí NO Duerme Nadie #11 | #shorts",
+      "channel_title": "Ynsomniac Typho",
+      "category_name": "Comedy",
+      "published_at_utc": "2025-11-16T17:00:53+00:00",
+      "prediction": "High",
+      "confidence": 0.6470599071711659,
+      "class_probabilities": {
+        "High": 0.6470599071711659,
+        "Low": 0.08842301398458578,
+        "Medium": 0.26451707884424824
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/fee3561e-28f1-4ede-bc09-891e137bf14c.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 79,
+      "prediction_id": "3918b0a2-3f9d-49e0-a762-6fb60ef70d65",
+      "predicted_at": "2026-12-12T15:31:57.393041+00:00",
+      "video_id": "P_DO_wXzXqc",
+      "title": "Hài Mùng 2 Tết - Hài Kịch Hay Nhất | Việt Hương, Minh Nhí, Thái Hòa",
+      "channel_title": "Phim Hài Hay - Phim Hài Việt",
+      "category_name": "Comedy",
+      "published_at_utc": "2020-01-26T01:00:02+00:00",
+      "prediction": "Low",
+      "confidence": 0.8889512806999416,
+      "class_probabilities": {
+        "High": 0.03210945458230546,
+        "Low": 0.8889512806999416,
+        "Medium": 0.07893926471775364
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/3918b0a2-3f9d-49e0-a762-6fb60ef70d65.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 80,
+      "prediction_id": "f41982f0-fba0-40dd-b4db-bbd56d035d76",
+      "predicted_at": "2026-12-12T15:31:57.399266+00:00",
+      "video_id": "ZCKXheXmWg8",
+      "title": "Pakistani girl who I thought was white was filming our conversation",
+      "channel_title": "Lucas Zelnick",
+      "category_name": "Comedy",
+      "published_at_utc": "2026-04-04T00:00:00+00:00",
+      "prediction": "High",
+      "confidence": 0.49427286901549333,
+      "class_probabilities": {
+        "High": 0.49427286901549333,
+        "Low": 0.21604202646535564,
+        "Medium": 0.28968510451914775
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/f41982f0-fba0-40dd-b4db-bbd56d035d76.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 81,
+      "prediction_id": "5a0acb46-7afc-42c8-897f-00d993116cad",
+      "predicted_at": "2026-12-12T15:31:57.404136+00:00",
+      "video_id": "OlChqlXOJKI",
+      "title": "Bữa Cơm Ấm Áp (VỀ NHÀ ĂN CƠM) #Shorts",
+      "channel_title": "Hy và Ni",
+      "category_name": "Comedy",
+      "published_at_utc": "2022-06-05T12:46:14+00:00",
+      "prediction": "High",
+      "confidence": 0.73849475608432,
+      "class_probabilities": {
+        "High": 0.73849475608432,
+        "Low": 0.04702311728526696,
+        "Medium": 0.21448212663041283
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/5a0acb46-7afc-42c8-897f-00d993116cad.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 82,
+      "prediction_id": "6b07adb3-d127-44fa-ba46-7963a57df367",
+      "predicted_at": "2026-12-12T15:31:57.407798+00:00",
+      "video_id": "rkd9381QVLg",
+      "title": "Diệu Nhi phát biểu trong đám cưới của Đông Ngi cực đáng yêu",
+      "channel_title": "TỔNG HỢP CHANNEL",
+      "category_name": "Comedy",
+      "published_at_utc": "2019-11-09T11:53:35+00:00",
+      "prediction": "Medium",
+      "confidence": 0.3898159320165604,
+      "class_probabilities": {
+        "High": 0.2895510130850021,
+        "Low": 0.3206330548984375,
+        "Medium": 0.3898159320165604
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/6b07adb3-d127-44fa-ba46-7963a57df367.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 83,
+      "prediction_id": "ca940f29-2e00-4908-981b-07d130ed4bb0",
+      "predicted_at": "2026-12-12T15:31:57.411162+00:00",
+      "video_id": "gqMEIPbWRFE",
+      "title": "ngày 31 tháng 5, 2026",
+      "channel_title": "conmeongu",
+      "category_name": "Comedy",
+      "published_at_utc": "2026-05-31T01:29:59+00:00",
+      "prediction": "High",
+      "confidence": 0.39020768843557146,
+      "class_probabilities": {
+        "High": 0.39020768843557146,
+        "Low": 0.26885620812036165,
+        "Medium": 0.34093610344406705
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/ca940f29-2e00-4908-981b-07d130ed4bb0.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 84,
+      "prediction_id": "01f0cad9-e6b9-4c88-91f6-de418416cd88",
+      "predicted_at": "2026-12-12T15:31:57.414126+00:00",
+      "video_id": "tv4pLodvyuo",
+      "title": "#shorts Thả Thính Thời 'Ông Bà Anh' - Nhi Võ Saigon Tếu",
+      "channel_title": "Saigon Tếu",
+      "category_name": "Comedy",
+      "published_at_utc": "2022-10-27T11:42:50+00:00",
+      "prediction": "High",
+      "confidence": 0.7316393909354544,
+      "class_probabilities": {
+        "High": 0.7316393909354544,
+        "Low": 0.05598738010844924,
+        "Medium": 0.2123732289560968
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/01f0cad9-e6b9-4c88-91f6-de418416cd88.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 85,
+      "prediction_id": "27d3bc58-b01e-4524-b0bf-5544699457ee",
+      "predicted_at": "2026-12-12T15:31:57.417175+00:00",
+      "video_id": "dhgujnVcvd8",
+      "title": "NỖI KHỔ CỦA NHÀ CÓ CON HAY BỎ HỌC | Nhật Minh",
+      "channel_title": "Nhật Minh",
+      "category_name": "Comedy",
+      "published_at_utc": "2026-01-26T10:22:19+00:00",
+      "prediction": "Low",
+      "confidence": 0.6084577360699872,
+      "class_probabilities": {
+        "High": 0.1559818494978268,
+        "Low": 0.6084577360699872,
+        "Medium": 0.23556041443218645
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/27d3bc58-b01e-4524-b0bf-5544699457ee.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 86,
+      "prediction_id": "6c486945-1004-4655-ae83-a6e841d163cb",
+      "predicted_at": "2026-12-12T15:31:57.424206+00:00",
+      "video_id": "evUQazlawvY",
+      "title": "2Ngày1Đêm Du Ký #10: Cris Phan TẠO PHẢN bắn tét đầu Dương Lâm để rồi nhận cái kết trúng chỗ hiểm hóc",
+      "channel_title": "VieComedy",
+      "category_name": "Comedy",
+      "published_at_utc": "2023-11-15T13:00:28+00:00",
+      "prediction": "Low",
+      "confidence": 0.42745699376674423,
+      "class_probabilities": {
+        "High": 0.23456157015161125,
+        "Low": 0.42745699376674423,
+        "Medium": 0.3379814360816424
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/6c486945-1004-4655-ae83-a6e841d163cb.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 87,
+      "prediction_id": "9223493d-39fe-490d-b193-2fbbc5c2cf46",
+      "predicted_at": "2026-12-12T15:31:57.426695+00:00",
+      "video_id": "1Dgjj3tQir0",
+      "title": "Đào tạo Kỹ Thuật Viên Âm Thanh - Khoá I - Miễn Phí - Fb: 0974743311",
+      "channel_title": "VinhAudio77 - Âm Thanh Số",
+      "category_name": "Comedy",
+      "published_at_utc": "2020-06-19T12:00:01+00:00",
+      "prediction": "Low",
+      "confidence": 0.3804685441258826,
+      "class_probabilities": {
+        "High": 0.2833540541695261,
+        "Low": 0.3804685441258826,
+        "Medium": 0.33617740170459187
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/9223493d-39fe-490d-b193-2fbbc5c2cf46.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 88,
+      "prediction_id": "3f48fa51-ab29-4b18-ab1a-6bc9a65a7157",
+      "predicted_at": "2026-12-12T15:31:57.430847+00:00",
+      "video_id": "BQ0__AR-KPw",
+      "title": "VAN SON 😊 Minnesota Part 1 | Khám Phá Xứ Vạn Hồ | Vân Sơn - Việt Thảo",
+      "channel_title": "Van Son",
+      "category_name": "Comedy",
+      "published_at_utc": "2020-08-24T12:00:09+00:00",
+      "prediction": "Medium",
+      "confidence": 0.38041484617404725,
+      "class_probabilities": {
+        "High": 0.2957861828456098,
+        "Low": 0.3237989709803418,
+        "Medium": 0.38041484617404725
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/3f48fa51-ab29-4b18-ab1a-6bc9a65a7157.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 89,
+      "prediction_id": "9a59cf57-aebe-4bd8-a7b2-32e8c10f9199",
+      "predicted_at": "2026-12-12T15:31:57.434017+00:00",
+      "video_id": "f_WUeEidg3Y",
+      "title": "Trấn Thành điệu đà múa ba lê trên không trung và cái kết cắm đầu | Kỳ Tài Thách Đấu Mùa 2",
+      "channel_title": "VieComedy",
+      "category_name": "Comedy",
+      "published_at_utc": "2019-12-06T12:45:00+00:00",
+      "prediction": "Medium",
+      "confidence": 0.382741552356291,
+      "class_probabilities": {
+        "High": 0.2621047604534021,
+        "Low": 0.35515368719030566,
+        "Medium": 0.382741552356291
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/9a59cf57-aebe-4bd8-a7b2-32e8c10f9199.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 90,
+      "prediction_id": "35bfc78e-6c08-45a2-a69e-21979fef7305",
+      "predicted_at": "2026-12-12T15:31:57.436040+00:00",
+      "video_id": "dEn9FCxluQY",
+      "title": "5S Online - Tập 283: Danh Sách Tình Đầu",
+      "channel_title": "5S Memories",
+      "category_name": "Comedy",
+      "published_at_utc": "2026-01-28T12:01:12+00:00",
+      "prediction": "Medium",
+      "confidence": 0.3766063731055169,
+      "class_probabilities": {
+        "High": 0.30413393935665695,
+        "Low": 0.3192596875378235,
+        "Medium": 0.3766063731055169
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/35bfc78e-6c08-45a2-a69e-21979fef7305.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 91,
+      "prediction_id": "b9adde5a-774c-431e-8042-76d1364e7aa1",
+      "predicted_at": "2026-12-12T15:31:57.438161+00:00",
+      "video_id": "1XzYczGUOAA",
+      "title": "Tôi Và Maz Cảm Thấy Không Thỏa Mãn Và Tức Giận Vì Video Này",
+      "channel_title": "Buron",
+      "category_name": "Comedy",
+      "published_at_utc": "2022-06-03T11:30:00+00:00",
+      "prediction": "Medium",
+      "confidence": 0.36806539610229694,
+      "class_probabilities": {
+        "High": 0.3214087923971907,
+        "Low": 0.31052581150051156,
+        "Medium": 0.36806539610229694
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/b9adde5a-774c-431e-8042-76d1364e7aa1.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 92,
+      "prediction_id": "1569e951-0f43-4a4c-9149-454fba71bb99",
+      "predicted_at": "2026-12-12T15:31:57.441587+00:00",
+      "video_id": "H6AbE4P2ZZk",
+      "title": "102 VIỆT RAP 2003 THROWBACK & Raw Footage - Lúc Khanh Nhỏ Còn Rap Và Phúc Tóc Dài Còn Mộng Làm Ca Sĩ",
+      "channel_title": "102Productions",
+      "category_name": "Comedy",
+      "published_at_utc": "2022-04-19T04:35:11+00:00",
+      "prediction": "Low",
+      "confidence": 0.379833046456662,
+      "class_probabilities": {
+        "High": 0.2629089082342518,
+        "Low": 0.379833046456662,
+        "Medium": 0.35725804530908484
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/1569e951-0f43-4a4c-9149-454fba71bb99.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 93,
+      "prediction_id": "1524fc58-e509-4580-9ea8-f81dd28f06c3",
+      "predicted_at": "2026-12-12T15:31:57.443473+00:00",
+      "video_id": "QB3n8JM_Nrw",
+      "title": "QUẢN(G) TRỊ GIỌNG NÓI - ĐĂNG HÒA Saigon Tếu | Hài Độc Thoại",
+      "channel_title": "Saigon Tếu",
+      "category_name": "Comedy",
+      "published_at_utc": "2025-02-19T11:00:06+00:00",
+      "prediction": "High",
+      "confidence": 0.6073836496763928,
+      "class_probabilities": {
+        "High": 0.6073836496763928,
+        "Low": 0.17997238869207813,
+        "Medium": 0.21264396163152943
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/1524fc58-e509-4580-9ea8-f81dd28f06c3.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 94,
+      "prediction_id": "ae5cc3f0-5967-45fc-8490-d96a15105045",
+      "predicted_at": "2026-12-12T15:31:57.445314+00:00",
+      "video_id": "sH_hJ3PcNcc",
+      "title": "HÀI HAY NHẤT | CƯỜI ĐAU BỤNG| HÀI KỊCH : Tập Làm Văn",
+      "channel_title": "JET Entertainment",
+      "category_name": "Comedy",
+      "published_at_utc": "2021-09-03T12:00:11+00:00",
+      "prediction": "Low",
+      "confidence": 0.8673891074120621,
+      "class_probabilities": {
+        "High": 0.040656041628264895,
+        "Low": 0.8673891074120621,
+        "Medium": 0.09195485095967247
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/ae5cc3f0-5967-45fc-8490-d96a15105045.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 95,
+      "prediction_id": "79a33fdf-eb61-4a57-a237-309382d1394c",
+      "predicted_at": "2026-12-12T15:31:57.449672+00:00",
+      "video_id": "RprdDji8cPU",
+      "title": "Chuyện Tình Chàng Ế - Tập 3 | Hẹn Hò",
+      "channel_title": "RUPtv",
+      "category_name": "Comedy",
+      "published_at_utc": "2025-09-23T11:40:38+00:00",
+      "prediction": "Medium",
+      "confidence": 0.3859388880266278,
+      "class_probabilities": {
+        "High": 0.2683632699863866,
+        "Low": 0.3456978419869852,
+        "Medium": 0.3859388880266278
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/79a33fdf-eb61-4a57-a237-309382d1394c.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 96,
+      "prediction_id": "390016d6-60a0-4648-b8d5-0bd9de5623eb",
+      "predicted_at": "2026-12-12T15:31:57.452366+00:00",
+      "video_id": "cjPhjVA9daw",
+      "title": "Khả Như bò quỳ khắp sân khấu vì vạ miệng với khả năng trả lời Nhanh Như Chớp của Dương Lâm",
+      "channel_title": "VieComedy",
+      "category_name": "Comedy",
+      "published_at_utc": "2020-12-08T12:30:04+00:00",
+      "prediction": "Low",
+      "confidence": 0.39914572949119975,
+      "class_probabilities": {
+        "High": 0.22879286161668816,
+        "Low": 0.39914572949119975,
+        "Medium": 0.37206140889210815
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/390016d6-60a0-4648-b8d5-0bd9de5623eb.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 97,
+      "prediction_id": "85e1ef20-0eeb-4df1-ba0b-04be71df8a02",
+      "predicted_at": "2026-12-12T15:31:57.454403+00:00",
+      "video_id": "MVZK5QPeL-o",
+      "title": "Hài kịch Thể Dục Thẩm Mỹ | Chí Tài, Việt Hương, Thúy Nga, Hoài Tâm | Hài Thúy Nga PBN",
+      "channel_title": "Hài Official",
+      "category_name": "Comedy",
+      "published_at_utc": "2022-04-02T04:15:36+00:00",
+      "prediction": "Low",
+      "confidence": 0.7369360727646599,
+      "class_probabilities": {
+        "High": 0.09086316468635472,
+        "Low": 0.7369360727646599,
+        "Medium": 0.17220076254898725
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/85e1ef20-0eeb-4df1-ba0b-04be71df8a02.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 98,
+      "prediction_id": "e450b5ea-5365-44da-a331-9f2e67ee3e4d",
+      "predicted_at": "2026-12-12T15:31:57.457342+00:00",
+      "video_id": "jEws016nZcc",
+      "title": "Lệ Thủy KHÓC CẠN Nước Mắt Vì Trọng Hữu Không Chịu Nhận Con | Tuồng Cải Lương Đẫm Nước Mắt",
+      "channel_title": "Giai Điệu Tinh Hoa",
+      "category_name": "Comedy",
+      "published_at_utc": "2026-09-10T05:00:15+00:00",
+      "prediction": "Low",
+      "confidence": 0.4813654483109157,
+      "class_probabilities": {
+        "High": 0.20420597276028446,
+        "Low": 0.4813654483109157,
+        "Medium": 0.3144285789287975
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/e450b5ea-5365-44da-a331-9f2e67ee3e4d.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 99,
+      "prediction_id": "73891fb3-0347-4aa6-adac-afb488a25dfe",
+      "predicted_at": "2026-12-12T15:31:57.459640+00:00",
+      "video_id": "D0YNYUL2E7s",
+      "title": "Pháp Sư Gangster Đối Đầu Với Cô Giáo Ma Mập",
+      "channel_title": "Thế Dũ Style",
+      "category_name": "Comedy",
+      "published_at_utc": "2021-07-20T11:01:08+00:00",
+      "prediction": "Medium",
+      "confidence": 0.35789693511146337,
+      "class_probabilities": {
+        "High": 0.35727741988298545,
+        "Low": 0.28482564500555063,
+        "Medium": 0.35789693511146337
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/73891fb3-0347-4aa6-adac-afb488a25dfe.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 100,
+      "prediction_id": "8cbf0576-0fdd-4c3b-ab23-e4acbe8c630f",
+      "predicted_at": "2026-12-12T15:31:57.462345+00:00",
+      "video_id": "DxRIgJHY4y8",
+      "title": "The Best of Johnny Knoxville - Drunk History",
+      "channel_title": "Comedy Central",
+      "category_name": "Comedy",
+      "published_at_utc": "2020-12-15T21:00:07+00:00",
+      "prediction": "High",
+      "confidence": 0.4885918699658382,
+      "class_probabilities": {
+        "High": 0.4885918699658382,
+        "Low": 0.21685455422084007,
+        "Medium": 0.29455357581332026
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/8cbf0576-0fdd-4c3b-ab23-e4acbe8c630f.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 101,
+      "prediction_id": "42fba18b-9216-4e90-a45d-7bb175056950",
+      "predicted_at": "2026-12-12T15:31:57.464363+00:00",
+      "video_id": "9XpwLe_TejQ",
+      "title": "Lần đầu qua Hàn Quốc của Mạc Văn Khoa lầy như thế này đây 😂",
+      "channel_title": "Mạc Văn Khoa Official",
+      "category_name": "Comedy",
+      "published_at_utc": "2019-09-03T11:50:07+00:00",
+      "prediction": "Medium",
+      "confidence": 0.3498088429155951,
+      "class_probabilities": {
+        "High": 0.33930069217494613,
+        "Low": 0.31089046490945865,
+        "Medium": 0.3498088429155951
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/42fba18b-9216-4e90-a45d-7bb175056950.json",
+        "message": "Prediction history saved successfully."
+      }
+    }
+  ],
+  "model": {
+    "model_id": "m-c62f1199f11d49ef86543acc8d05c751",
+    "source_run_id": "36a42a441d7a472d802a621414522ae5",
+    "type": "RandomForestClassifier"
+  },
+  "note": "Low, Medium and High are relative engagement classes learned from the training dataset. Predicted probabilities are not guarantees of future video performance."
+}

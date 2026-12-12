@@ -1,0 +1,2415 @@
+{
+  "success": true,
+  "total": 100,
+  "succeeded": 100,
+  "failed": 0,
+  "saved": 100,
+  "results": [
+    {
+      "success": true,
+      "row_number": 2,
+      "prediction_id": "50d823d0-3ac2-4bca-88d1-05041fa875b9",
+      "predicted_at": "2026-12-12T15:32:00.335743+00:00",
+      "video_id": "d3sKRvFNH-U",
+      "title": "Brick Rigs #14 - Thử Lấy Xe Giường Nằm Đi Đường Đèo Dốc",
+      "channel_title": "ND Gaming",
+      "category_name": "Gaming",
+      "published_at_utc": "2020-02-21T10:41:17+00:00",
+      "prediction": "Medium",
+      "confidence": 0.39649892637598494,
+      "class_probabilities": {
+        "High": 0.3188909857091165,
+        "Low": 0.2846100879148951,
+        "Medium": 0.39649892637598494
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/50d823d0-3ac2-4bca-88d1-05041fa875b9.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 3,
+      "prediction_id": "2743e43f-5e58-4221-9a6f-00a22537957b",
+      "predicted_at": "2026-12-12T15:32:00.353110+00:00",
+      "video_id": "MN2DCu6H-18",
+      "title": "NHÀ TÙ $1 vs $1.000.000 Trong GTA 5! 💵💰",
+      "channel_title": "Deann",
+      "category_name": "Gaming",
+      "published_at_utc": "2024-09-18T11:00:27+00:00",
+      "prediction": "Medium",
+      "confidence": 0.38226857901628725,
+      "class_probabilities": {
+        "High": 0.348098536664678,
+        "Low": 0.2696328843190311,
+        "Medium": 0.38226857901628725
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/2743e43f-5e58-4221-9a6f-00a22537957b.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 4,
+      "prediction_id": "38ae926f-af7b-4304-baa4-35fe10217594",
+      "predicted_at": "2026-12-12T15:32:00.370588+00:00",
+      "video_id": "ZMGTSPvZzmQ",
+      "title": "Chiến thần Robot Lữ bố ép đường win lane là dễ - Trang phục mới Tư lệnh robot",
+      "channel_title": "Mobile MOBA Việt",
+      "category_name": "Gaming",
+      "published_at_utc": "2019-11-15T04:52:13+00:00",
+      "prediction": "Low",
+      "confidence": 0.3590622710290428,
+      "class_probabilities": {
+        "High": 0.29660394141863144,
+        "Low": 0.3590622710290428,
+        "Medium": 0.3443337875523253
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/38ae926f-af7b-4304-baa4-35fe10217594.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 5,
+      "prediction_id": "9598b5ac-e131-427a-b0b7-5bae155d7dd6",
+      "predicted_at": "2026-12-12T15:32:00.391840+00:00",
+      "video_id": "kl7n536SHPI",
+      "title": "V GAMING THẲNG TIẾN CHUNG KẾT, HỦY DIỆT HKA | BÁN KẾT AIC 2021 [17.12.2021]",
+      "channel_title": "Liên Quân Mobile eSports-Garena",
+      "category_name": "Gaming",
+      "published_at_utc": "2021-12-17T14:05:27+00:00",
+      "prediction": "Medium",
+      "confidence": 0.45830105908125984,
+      "class_probabilities": {
+        "High": 0.29947453092142357,
+        "Low": 0.2422244099973162,
+        "Medium": 0.45830105908125984
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/9598b5ac-e131-427a-b0b7-5bae155d7dd6.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 6,
+      "prediction_id": "ac0cff24-23e5-428c-955b-21f77919ade7",
+      "predicted_at": "2026-12-12T15:32:00.409010+00:00",
+      "video_id": "m2HiHMD14sA",
+      "title": "TÔ GÀ THỬ THÁCH 24H ĐẠI CHIẾN GIA ĐÌNH VỚI NABEE TRONG MINECRAFT*GIA ĐÌNH TÔ GÀ VS GIA ĐÌNH NABEE",
+      "channel_title": "Toga TV",
+      "category_name": "Gaming",
+      "published_at_utc": "2023-12-01T10:45:09+00:00",
+      "prediction": "Medium",
+      "confidence": 0.6679256351476603,
+      "class_probabilities": {
+        "High": 0.11897835135210758,
+        "Low": 0.21309601350023222,
+        "Medium": 0.6679256351476603
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/ac0cff24-23e5-428c-955b-21f77919ade7.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 7,
+      "prediction_id": "4e961e57-1d7e-48d3-9728-a97e68884f7b",
+      "predicted_at": "2026-12-12T15:32:00.422629+00:00",
+      "video_id": "4xY9l-br98k",
+      "title": "Nếu Mèo Simmy Sở Hữu Thần Hộ Mệnh Nguyên Tố Lửa Nước Cây Gió Trong Minecraft",
+      "channel_title": "Mèo Simmy",
+      "category_name": "Gaming",
+      "published_at_utc": "2023-06-21T10:30:03+00:00",
+      "prediction": "Medium",
+      "confidence": 0.5222744708581945,
+      "class_probabilities": {
+        "High": 0.4328104881857443,
+        "Low": 0.04491504095606074,
+        "Medium": 0.5222744708581945
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/4e961e57-1d7e-48d3-9728-a97e68884f7b.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 8,
+      "prediction_id": "01ca5bfb-2e17-43b5-9ce2-fce9de61d379",
+      "predicted_at": "2026-12-12T15:32:00.451134+00:00",
+      "video_id": "o07O5lTkai0",
+      "title": "I Built a Colony Designed for Perpetual Suffering - Surviving the Aftermath - Ad",
+      "channel_title": "Let's Game It Out",
+      "category_name": "Gaming",
+      "published_at_utc": "2020-04-11T14:00:31+00:00",
+      "prediction": "High",
+      "confidence": 0.5031451990243703,
+      "class_probabilities": {
+        "High": 0.5031451990243703,
+        "Low": 0.20305370321672928,
+        "Medium": 0.2938010977588996
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/01ca5bfb-2e17-43b5-9ce2-fce9de61d379.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 9,
+      "prediction_id": "6a674ab5-d995-4ce8-8faf-182440133f18",
+      "predicted_at": "2026-12-12T15:32:00.460707+00:00",
+      "video_id": "kB3z15AL0-A",
+      "title": "LẦN ĐẦU CHƠI ONLY UP VÀ TRẢI NGHIỆM KHÓ QUÊN! | ONLY UP",
+      "channel_title": "ManDk",
+      "category_name": "Gaming",
+      "published_at_utc": "2023-07-03T06:30:11+00:00",
+      "prediction": "High",
+      "confidence": 0.38627849946902726,
+      "class_probabilities": {
+        "High": 0.38627849946902726,
+        "Low": 0.2580735442460413,
+        "Medium": 0.35564795628492823
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/6a674ab5-d995-4ce8-8faf-182440133f18.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 10,
+      "prediction_id": "d4231404-c37f-4513-b1cb-de31c1af3182",
+      "predicted_at": "2026-12-12T15:32:00.469265+00:00",
+      "video_id": "2G54P_QLgWE",
+      "title": "¡NUEVO SPRUNKI! Italian brainrot meme Brr Brr Patapim Phase 4 - Incredibox Sprunki",
+      "channel_title": "El Terror de Pepe",
+      "category_name": "Gaming",
+      "published_at_utc": "2025-04-24T21:30:00+00:00",
+      "prediction": "High",
+      "confidence": 0.4233582924918419,
+      "class_probabilities": {
+        "High": 0.4233582924918419,
+        "Low": 0.26140531209612755,
+        "Medium": 0.31523639541202914
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/d4231404-c37f-4513-b1cb-de31c1af3182.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 11,
+      "prediction_id": "ad2cbe69-f72d-485b-9558-83328492785a",
+      "predicted_at": "2026-12-12T15:32:00.481318+00:00",
+      "video_id": "eR_oBBP35VY",
+      "title": "FREE FIRE | Đức Mõm \"Tank Bo\" Lấy Top 1, Chế Độ Xạ Thủ Bóng Đêm !!!",
+      "channel_title": "Đức Mõm TV",
+      "category_name": "Gaming",
+      "published_at_utc": "2022-05-09T10:15:01+00:00",
+      "prediction": "High",
+      "confidence": 0.44561859583803526,
+      "class_probabilities": {
+        "High": 0.44561859583803526,
+        "Low": 0.20029317735504806,
+        "Medium": 0.35408822680691304
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/ad2cbe69-f72d-485b-9558-83328492785a.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 12,
+      "prediction_id": "167650bb-454e-4f20-bfed-582d7832db79",
+      "predicted_at": "2026-12-12T15:32:00.495905+00:00",
+      "video_id": "9mFsE9b0Yo0",
+      "title": "[Free Fire] Nắm Đấm Lửa Đắt Nhất Hành Tinh !!! | AS Mobile",
+      "channel_title": "AS Mobile",
+      "category_name": "Gaming",
+      "published_at_utc": "2020-09-29T05:18:45+00:00",
+      "prediction": "High",
+      "confidence": 0.43669737712318935,
+      "class_probabilities": {
+        "High": 0.43669737712318935,
+        "Low": 0.2456672042243218,
+        "Medium": 0.3176354186524876
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/167650bb-454e-4f20-bfed-582d7832db79.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 13,
+      "prediction_id": "0c5a6bdb-b57f-4f72-842b-a01adac0b339",
+      "predicted_at": "2026-12-12T15:32:00.507154+00:00",
+      "video_id": "AIRg13XiAOo",
+      "title": "NẾU SLENDERMAN ĐIỀU KHIỂN SIÊU THÚ KHỔNG LỒ TIÊU DIỆT TRÙM CUỐI SCP-QUỶ HƯƠU TRONG DEER SIMULATOR",
+      "channel_title": "SlenderMan™",
+      "category_name": "Gaming",
+      "published_at_utc": "2022-07-01T10:20:26+00:00",
+      "prediction": "Medium",
+      "confidence": 0.4020025853846525,
+      "class_probabilities": {
+        "High": 0.3270889948721475,
+        "Low": 0.27090841974319807,
+        "Medium": 0.4020025853846525
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/0c5a6bdb-b57f-4f72-842b-a01adac0b339.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 14,
+      "prediction_id": "b872c3ca-1ccf-4f8f-b4f1-984180b7c188",
+      "predicted_at": "2026-12-12T15:32:00.522810+00:00",
+      "video_id": "hH28x3ZmhY4",
+      "title": "Tôi Đánh Giá Các Vị Tướng Có Tỉ Lệ Pick Thấp Nhất Liên Quân",
+      "channel_title": "Ha Le Quyen",
+      "category_name": "Gaming",
+      "published_at_utc": "2025-04-27T11:00:58+00:00",
+      "prediction": "Medium",
+      "confidence": 0.41147014427029543,
+      "class_probabilities": {
+        "High": 0.27977151988547644,
+        "Low": 0.3087583358442248,
+        "Medium": 0.41147014427029543
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/b872c3ca-1ccf-4f8f-b4f1-984180b7c188.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 15,
+      "prediction_id": "906d1622-834d-4843-a461-d0d646cc12af",
+      "predicted_at": "2026-12-12T15:32:00.538916+00:00",
+      "video_id": "DtUBweL6WRc",
+      "title": "TÔI Tiến Hoá SIÊU MÈO KHỔNG LỒ ĂN CẢ TRÁI ĐẤT | Tasty Planet",
+      "channel_title": "RAV",
+      "category_name": "Gaming",
+      "published_at_utc": "2024-04-20T03:00:06+00:00",
+      "prediction": "Medium",
+      "confidence": 0.36695977697495175,
+      "class_probabilities": {
+        "High": 0.3051817500761512,
+        "Low": 0.32785847294889564,
+        "Medium": 0.36695977697495175
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/906d1622-834d-4843-a461-d0d646cc12af.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 16,
+      "prediction_id": "13613414-428e-4731-9b71-bf4d28a937b0",
+      "predicted_at": "2026-12-12T15:32:00.548780+00:00",
+      "video_id": "DCnIW0DCAn0",
+      "title": "Tất Cả Kiểu Người Chơi GACHA Games Trong 13 phút",
+      "channel_title": "Game Cực Hay",
+      "category_name": "Gaming",
+      "published_at_utc": "2024-11-21T11:00:22+00:00",
+      "prediction": "High",
+      "confidence": 0.4204038554073073,
+      "class_probabilities": {
+        "High": 0.4204038554073073,
+        "Low": 0.2246211054059596,
+        "Medium": 0.35497503918673096
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/13613414-428e-4731-9b71-bf4d28a937b0.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 17,
+      "prediction_id": "403d02e0-e1e6-4d8d-8c90-38dd899d1359",
+      "predicted_at": "2026-12-12T15:32:00.606668+00:00",
+      "video_id": "znICZ5Cy_Vs",
+      "title": "CÒ QUAY NGA NHƯNG LÀ BI-A",
+      "channel_title": "sangtraan",
+      "category_name": "Gaming",
+      "published_at_utc": "2025-04-05T11:01:17+00:00",
+      "prediction": "High",
+      "confidence": 0.39247725553180224,
+      "class_probabilities": {
+        "High": 0.39247725553180224,
+        "Low": 0.237309901649971,
+        "Medium": 0.37021284281822375
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/403d02e0-e1e6-4d8d-8c90-38dd899d1359.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 18,
+      "prediction_id": "65d07834-9220-4f5a-9eaf-7489dbc0cd02",
+      "predicted_at": "2026-12-12T15:32:00.628042+00:00",
+      "video_id": "6OHfrh1Ha0g",
+      "title": "Minecraft Nhưng Rương Dân Làng Siêu Cấp",
+      "channel_title": "Cà Na",
+      "category_name": "Gaming",
+      "published_at_utc": "2026-03-06T10:56:27+00:00",
+      "prediction": "Medium",
+      "confidence": 0.7133457546963733,
+      "class_probabilities": {
+        "High": 0.12807174628968598,
+        "Low": 0.15858249901394064,
+        "Medium": 0.7133457546963733
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/65d07834-9220-4f5a-9eaf-7489dbc0cd02.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 19,
+      "prediction_id": "624c3241-0600-4454-a643-7086894709a1",
+      "predicted_at": "2026-12-12T15:32:00.639016+00:00",
+      "video_id": "y6sucUG-u3w",
+      "title": "[18.01.2023] GEN vs T1 | Game 2 | Bình Luận Tiếng Việt | LCK Mùa Xuân 2023",
+      "channel_title": "LCK Tiếng Việt",
+      "category_name": "Gaming",
+      "published_at_utc": "2023-01-18T12:42:09+00:00",
+      "prediction": "Medium",
+      "confidence": 0.44903960711766794,
+      "class_probabilities": {
+        "High": 0.304961712036336,
+        "Low": 0.24599868084599572,
+        "Medium": 0.44903960711766794
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/624c3241-0600-4454-a643-7086894709a1.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 20,
+      "prediction_id": "15643c15-7b2f-4880-b191-0785f7a38b55",
+      "predicted_at": "2026-12-12T15:32:00.650836+00:00",
+      "video_id": "NxGCfOzc5rE",
+      "title": "UNun♥️Nhà búp bê giấy- Paper Dollhouse  #paperplay #diy #handmade #papercraft",
+      "channel_title": "UNun",
+      "category_name": "Gaming",
+      "published_at_utc": "2024-01-25T04:27:42+00:00",
+      "prediction": "High",
+      "confidence": 0.5302894974394836,
+      "class_probabilities": {
+        "High": 0.5302894974394836,
+        "Low": 0.1600436565547799,
+        "Medium": 0.30966684600573424
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/15643c15-7b2f-4880-b191-0785f7a38b55.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 21,
+      "prediction_id": "7432ccc8-fdfb-4338-9919-5a721d3f726c",
+      "predicted_at": "2026-12-12T15:32:00.670923+00:00",
+      "video_id": "2o9hXY339rQ",
+      "title": "Acabado profesional en tus impresiones. #3dprinting #bambulab #impresion3d",
+      "channel_title": "Afon",
+      "category_name": "Gaming",
+      "published_at_utc": "2026-02-02T13:14:14+00:00",
+      "prediction": "High",
+      "confidence": 0.5166192322269355,
+      "class_probabilities": {
+        "High": 0.5166192322269355,
+        "Low": 0.17760314087972356,
+        "Medium": 0.30577762689333693
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/7432ccc8-fdfb-4338-9919-5a721d3f726c.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 22,
+      "prediction_id": "5fbc2512-eb67-410d-acdd-5282bf12ba6d",
+      "predicted_at": "2026-12-12T15:32:00.683745+00:00",
+      "video_id": "ruhbJDIcS-c",
+      "title": "SLENDERNAN BỊ VỢ CHỒNG BÀ NGOẠI GRANNY TRẢ THÙ VÌ DÁM TROLL ÔNG GRANDPA TRONG MINECRAFT",
+      "channel_title": "SlenderMan™",
+      "category_name": "Gaming",
+      "published_at_utc": "2019-10-18T13:00:19+00:00",
+      "prediction": "High",
+      "confidence": 0.6643287475077554,
+      "class_probabilities": {
+        "High": 0.6643287475077554,
+        "Low": 0.03095192643398854,
+        "Medium": 0.3047193260582564
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/5fbc2512-eb67-410d-acdd-5282bf12ba6d.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 23,
+      "prediction_id": "e898d70d-b1dd-4a02-918d-1897103144fe",
+      "predicted_at": "2026-12-12T15:32:00.692695+00:00",
+      "video_id": "4nYvTM6ltE8",
+      "title": "Văn Tùng ft. Levi bình luận CKTG 2025 T1 vs TES (BO5) #Worlds2025",
+      "channel_title": "Văn Tùng",
+      "category_name": "Gaming",
+      "published_at_utc": "2025-11-02T11:42:46+00:00",
+      "prediction": "Medium",
+      "confidence": 0.389468232209328,
+      "class_probabilities": {
+        "High": 0.36790003433021,
+        "Low": 0.24263173346046116,
+        "Medium": 0.389468232209328
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/e898d70d-b1dd-4a02-918d-1897103144fe.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 24,
+      "prediction_id": "a1b60052-740d-475a-bc49-87557ba2ad36",
+      "predicted_at": "2026-12-12T15:32:00.701806+00:00",
+      "video_id": "tA1b6C5dS18",
+      "title": "Roblox | TEAM LẦY ĐI TÌM CARTOON CAT ÁC ĐỘC HƠN CẢ SIREN HEAD - Cult Of The Cryptids | KiA Phạm",
+      "channel_title": "KiA Phạm",
+      "category_name": "Gaming",
+      "published_at_utc": "2020-07-24T01:03:35+00:00",
+      "prediction": "Medium",
+      "confidence": 0.4541211045718877,
+      "class_probabilities": {
+        "High": 0.3017821701157259,
+        "Low": 0.2440967253123859,
+        "Medium": 0.4541211045718877
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/a1b60052-740d-475a-bc49-87557ba2ad36.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 25,
+      "prediction_id": "cab78dff-ff91-4d77-aecd-d8bc1cb0bb5b",
+      "predicted_at": "2026-12-12T15:32:00.712919+00:00",
+      "video_id": "i_tyQPWSaSg",
+      "title": "Minecraft nhưng đập block sẽ ra Cúp Siêu Mạnh",
+      "channel_title": "Oops Zeros",
+      "category_name": "Gaming",
+      "published_at_utc": "2022-06-08T10:43:41+00:00",
+      "prediction": "Medium",
+      "confidence": 0.5628901142886625,
+      "class_probabilities": {
+        "High": 0.3527142658161903,
+        "Low": 0.08439561989514714,
+        "Medium": 0.5628901142886625
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/cab78dff-ff91-4d77-aecd-d8bc1cb0bb5b.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 26,
+      "prediction_id": "cd240bc6-d340-48dc-87e7-855fcf5c8e0a",
+      "predicted_at": "2026-12-12T15:32:00.717273+00:00",
+      "video_id": "_LE-2aPBlsQ",
+      "title": "Outlast Nhưng Đó Là 1 Video Hài (Phần 2)",
+      "channel_title": "Dương404",
+      "category_name": "Gaming",
+      "published_at_utc": "2020-01-29T12:46:26+00:00",
+      "prediction": "High",
+      "confidence": 0.37852924625226125,
+      "class_probabilities": {
+        "High": 0.37852924625226125,
+        "Low": 0.27952737608371253,
+        "Medium": 0.3419433776640251
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/cd240bc6-d340-48dc-87e7-855fcf5c8e0a.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 27,
+      "prediction_id": "33aa16f6-500d-4d79-86f4-f17aa8676741",
+      "predicted_at": "2026-12-12T15:32:00.721580+00:00",
+      "video_id": "c_-3ymqHUrc",
+      "title": "5 DayZ Tips You Probably Didn't KNOW... ✅️",
+      "channel_title": "Fresh Spawns",
+      "category_name": "Gaming",
+      "published_at_utc": "2025-01-20T17:52:02+00:00",
+      "prediction": "High",
+      "confidence": 0.4955229871539571,
+      "class_probabilities": {
+        "High": 0.4955229871539571,
+        "Low": 0.19623583328449684,
+        "Medium": 0.30824117956154157
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/33aa16f6-500d-4d79-86f4-f17aa8676741.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 28,
+      "prediction_id": "ab71f23e-62db-41e3-bf5d-e67cf85b88d9",
+      "predicted_at": "2026-12-12T15:32:00.728403+00:00",
+      "video_id": "Eef1Ahu_gKM",
+      "title": "BI-A MIỀN TÂY TẾU",
+      "channel_title": "HK15",
+      "category_name": "Gaming",
+      "published_at_utc": "2025-04-24T11:30:09+00:00",
+      "prediction": "High",
+      "confidence": 0.4579108678358133,
+      "class_probabilities": {
+        "High": 0.4579108678358133,
+        "Low": 0.2130869436847294,
+        "Medium": 0.3290021884794551
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/ab71f23e-62db-41e3-bf5d-e67cf85b88d9.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 29,
+      "prediction_id": "c9a0c4f8-519a-4d6e-b8dd-b3e7066e6859",
+      "predicted_at": "2026-12-12T15:32:00.741463+00:00",
+      "video_id": "jgtCTMpyUdw",
+      "title": "Lu & Mạnh bình luận T1 vs KT - Chung kết CKTG 2025 #worlds2025",
+      "channel_title": "Hoàng Luân",
+      "category_name": "Gaming",
+      "published_at_utc": "2025-11-09T13:07:19+00:00",
+      "prediction": "Medium",
+      "confidence": 0.40441368104713266,
+      "class_probabilities": {
+        "High": 0.33843346462988144,
+        "Low": 0.25715285432298424,
+        "Medium": 0.40441368104713266
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/c9a0c4f8-519a-4d6e-b8dd-b3e7066e6859.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 30,
+      "prediction_id": "c4b55f43-9b6c-482e-ad93-e805dad1d629",
+      "predicted_at": "2026-12-12T15:32:00.748017+00:00",
+      "video_id": "CDaTll_TtBg",
+      "title": "CHUYÊN GIA MỸ THỪA NHẬN: UAV “MADE IN VIỆT NAM” ĐANG ÂM THẦM ĐỔI LUẬT CHƠI CHIẾN TRANH HIỆN ĐẠI?",
+      "channel_title": "Chính Trị Gia",
+      "category_name": "Gaming",
+      "published_at_utc": "2026-02-08T03:58:34+00:00",
+      "prediction": "Medium",
+      "confidence": 0.3772363704443618,
+      "class_probabilities": {
+        "High": 0.304985407278352,
+        "Low": 0.3177782222772842,
+        "Medium": 0.3772363704443618
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/c4b55f43-9b6c-482e-ad93-e805dad1d629.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 31,
+      "prediction_id": "e14fac3f-aa98-433d-a1b6-cd03584c4eb1",
+      "predicted_at": "2026-12-12T15:32:00.759042+00:00",
+      "video_id": "jxzWUmVDQwA",
+      "title": "CHUNG KẾT APL 2020 -  NGÀY 20 | Flash Wolves lên ngôi vô địch nghẹt thở",
+      "channel_title": "Liên Quân Mobile eSports-Garena",
+      "category_name": "Gaming",
+      "published_at_utc": "2020-07-26T16:20:30+00:00",
+      "prediction": "Medium",
+      "confidence": 0.46993113763590316,
+      "class_probabilities": {
+        "High": 0.2872830439151219,
+        "Low": 0.2427858184489745,
+        "Medium": 0.46993113763590316
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/e14fac3f-aa98-433d-a1b6-cd03584c4eb1.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 32,
+      "prediction_id": "1a72f77e-033e-4ae0-bd60-f696987d01a9",
+      "predicted_at": "2026-12-12T15:32:00.771100+00:00",
+      "video_id": "MaTPKY94baE",
+      "title": "Transformer: Optimus Prime và Megatron. Tự làm Mô Hình Robot Biến Hình Bằng Giấy",
+      "channel_title": "Paper Hero AHG",
+      "category_name": "Gaming",
+      "published_at_utc": "2019-04-30T11:17:30+00:00",
+      "prediction": "High",
+      "confidence": 0.3842129167313322,
+      "class_probabilities": {
+        "High": 0.3842129167313322,
+        "Low": 0.2612176656874106,
+        "Medium": 0.35456941758125393
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/1a72f77e-033e-4ae0-bd60-f696987d01a9.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 33,
+      "prediction_id": "a0cff84b-8bb6-4b95-b528-3fa1948e0d16",
+      "predicted_at": "2026-12-12T15:32:00.779086+00:00",
+      "video_id": "GbfRklcvIvo",
+      "title": "Căn Bệnh OCD Của Chichi Đáng Sợ Như Thế Nào ??!🤣 - Tập 373 #shorts",
+      "channel_title": "Anh Gà MC",
+      "category_name": "Gaming",
+      "published_at_utc": "2024-11-13T04:00:14+00:00",
+      "prediction": "High",
+      "confidence": 0.5959952900034555,
+      "class_probabilities": {
+        "High": 0.5959952900034555,
+        "Low": 0.06448928135066768,
+        "Medium": 0.3395154286458768
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/a0cff84b-8bb6-4b95-b528-3fa1948e0d16.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 34,
+      "prediction_id": "75642493-04b1-4628-b0b5-38bd82e9db10",
+      "predicted_at": "2026-12-12T15:32:00.782510+00:00",
+      "video_id": "YA63D14FW1w",
+      "title": "NẾU NHƯ HIHA SỞ HỮU SỨC MẠNH NGANG BẰNG VỚI JACKVN TRONG MINECRAFT*SINH TỐ NẾU NHƯ 😍🤩",
+      "channel_title": "Oops Hiha",
+      "category_name": "Gaming",
+      "published_at_utc": "2021-11-27T11:00:13+00:00",
+      "prediction": "High",
+      "confidence": 0.7198527079877877,
+      "class_probabilities": {
+        "High": 0.7198527079877877,
+        "Low": 0.018428344626139577,
+        "Medium": 0.2617189473860727
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/75642493-04b1-4628-b0b5-38bd82e9db10.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 35,
+      "prediction_id": "c26dea12-8d92-44e1-87df-84c894d20436",
+      "predicted_at": "2026-12-12T15:32:00.799208+00:00",
+      "video_id": "GAnOQ_Y8i74",
+      "title": "2B2T Huyền Thoại MU Megabase Lục Địa Thất Lạc | Channy Minecraft không luật lệ",
+      "channel_title": "Channy",
+      "category_name": "Gaming",
+      "published_at_utc": "2020-12-08T12:40:42+00:00",
+      "prediction": "High",
+      "confidence": 0.6594327947305227,
+      "class_probabilities": {
+        "High": 0.6594327947305227,
+        "Low": 0.032694311286868366,
+        "Medium": 0.3078728939826091
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/c26dea12-8d92-44e1-87df-84c894d20436.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 36,
+      "prediction_id": "d4aa29a2-6b45-4c35-81b8-55f97093400d",
+      "predicted_at": "2026-12-12T15:32:00.814576+00:00",
+      "video_id": "LpxugKtPuzo",
+      "title": "Game Kinh Dị Nhật Yuppie Psycho| Sự Thật Kinh Hãi Đằng Sau Tờ Hợp Đồng Quỷ Ám | Mọt Game",
+      "channel_title": "Mot Game",
+      "category_name": "Gaming",
+      "published_at_utc": "2021-03-18T12:30:30+00:00",
+      "prediction": "High",
+      "confidence": 0.410771416141273,
+      "class_probabilities": {
+        "High": 0.410771416141273,
+        "Low": 0.312157626935484,
+        "Medium": 0.277070956923242
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/d4aa29a2-6b45-4c35-81b8-55f97093400d.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 37,
+      "prediction_id": "4071e2e1-b91c-48ea-b730-fa77e4562faf",
+      "predicted_at": "2026-12-12T15:32:00.818983+00:00",
+      "video_id": "q_ZAmUVX8vM",
+      "title": "Hướng Dẫn Giải Rubik 3x3 Cho Người Mới - Dễ Hiểu - Dễ Làm ( Rubik Cube )",
+      "channel_title": "Rubik Cube",
+      "category_name": "Gaming",
+      "published_at_utc": "2021-03-27T03:00:08+00:00",
+      "prediction": "Medium",
+      "confidence": 0.4020990416765028,
+      "class_probabilities": {
+        "High": 0.2764506276349895,
+        "Low": 0.32145033068850687,
+        "Medium": 0.4020990416765028
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/4071e2e1-b91c-48ea-b730-fa77e4562faf.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 38,
+      "prediction_id": "c58eee82-0309-42fd-aa8f-ad8b73be7f66",
+      "predicted_at": "2026-12-12T15:32:00.822954+00:00",
+      "video_id": "l4phXKPh9TM",
+      "title": "Trò Chơi Bé Pin Quảng Trường Đà Lạt ❤ ChiChi ToysReview TV ❤ Đồ Chơi Trẻ Em Baby Doli Fun Song Bài H",
+      "channel_title": "ChiChi TV",
+      "category_name": "Gaming",
+      "published_at_utc": "2019-12-07T11:00:08+00:00",
+      "prediction": "Low",
+      "confidence": 0.5341572935705426,
+      "class_probabilities": {
+        "High": 0.2110526637392473,
+        "Low": 0.5341572935705426,
+        "Medium": 0.2547900426902073
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/c58eee82-0309-42fd-aa8f-ad8b73be7f66.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 39,
+      "prediction_id": "cc343c40-52ef-447f-9c69-2c5879651588",
+      "predicted_at": "2026-12-12T15:32:00.832850+00:00",
+      "video_id": "NN6wkPoPprI",
+      "title": "Mèo Simmy Cô Bé Tiểu Thư Đáng Yêu Và Chàng Quản Gia Đầu Gấu Trong Minecraft",
+      "channel_title": "Mèo Simmy",
+      "category_name": "Gaming",
+      "published_at_utc": "2023-06-07T10:30:09+00:00",
+      "prediction": "Medium",
+      "confidence": 0.46587500731158493,
+      "class_probabilities": {
+        "High": 0.46572750134809376,
+        "Low": 0.06839749134032132,
+        "Medium": 0.46587500731158493
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/cc343c40-52ef-447f-9c69-2c5879651588.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 40,
+      "prediction_id": "c607e115-6855-4b07-88be-29f7933abc67",
+      "predicted_at": "2026-12-12T15:32:00.845121+00:00",
+      "video_id": "V9J5p-wrIkk",
+      "title": "CÁCH LÀM MÁY ĂN TRỘM KIM CƯƠNG ĐỂ TROLL ÔNG THỢ RÈN TRONG MINECRAFT | Thử Thách SlenderMan",
+      "channel_title": "SlenderMan™",
+      "category_name": "Gaming",
+      "published_at_utc": "2019-01-12T10:35:23+00:00",
+      "prediction": "High",
+      "confidence": 0.6220504856915963,
+      "class_probabilities": {
+        "High": 0.6220504856915963,
+        "Low": 0.034128357939634084,
+        "Medium": 0.34382115636876986
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/c607e115-6855-4b07-88be-29f7933abc67.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 41,
+      "prediction_id": "237de883-11e0-447e-93ca-3128bd795ca5",
+      "predicted_at": "2026-12-12T15:32:00.852826+00:00",
+      "video_id": "VW3sn835syU",
+      "title": "Streamer Đại Chiến| CHƠI ĐI NGẠI GÌ@GAO BẠC TV @Cô Ngân Tv @Hải Đăng Gamer @Ma Gaming @Hà Thảo Linh",
+      "channel_title": "Garena Free Fire VN",
+      "category_name": "Gaming",
+      "published_at_utc": "2020-09-27T11:00:10+00:00",
+      "prediction": "High",
+      "confidence": 0.39726845439400693,
+      "class_probabilities": {
+        "High": 0.39726845439400693,
+        "Low": 0.30475665729798096,
+        "Medium": 0.2979748883080105
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/237de883-11e0-447e-93ca-3128bd795ca5.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 42,
+      "prediction_id": "983dff38-431c-4ece-bd73-9f4fa554177c",
+      "predicted_at": "2026-12-12T15:32:00.867279+00:00",
+      "video_id": "M0mncJvIG94",
+      "title": "Roblox - GAME ANIME JOJO NÀY SIÊU HAY CHIÊU THỨC KHỦNG CỰC DỄ CÓ SỨC MẠNH STAND - World of Stands",
+      "channel_title": "Tấn Tài Gaming",
+      "category_name": "Gaming",
+      "published_at_utc": "2023-01-23T01:30:14+00:00",
+      "prediction": "Medium",
+      "confidence": 0.4087091210287185,
+      "class_probabilities": {
+        "High": 0.3588609042923655,
+        "Low": 0.23242997467891607,
+        "Medium": 0.4087091210287185
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/983dff38-431c-4ece-bd73-9f4fa554177c.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 43,
+      "prediction_id": "60ee2fca-328f-46b4-867c-44dc3c279cc7",
+      "predicted_at": "2026-12-12T15:32:00.871633+00:00",
+      "video_id": "Jpq6skTLziU",
+      "title": "The BEST Fuel Generator Power Plant Tutorial, 300 Oil to 16,700 MW! - Satisfactory Tips",
+      "channel_title": "ImKibitz",
+      "category_name": "Gaming",
+      "published_at_utc": "2020-04-21T17:39:07+00:00",
+      "prediction": "High",
+      "confidence": 0.47768674679940337,
+      "class_probabilities": {
+        "High": 0.47768674679940337,
+        "Low": 0.21319876450764258,
+        "Medium": 0.3091144886929513
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/60ee2fca-328f-46b4-867c-44dc3c279cc7.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 44,
+      "prediction_id": "919952b6-13a6-4cb1-8608-8ed507e6396a",
+      "predicted_at": "2026-12-12T15:32:00.879213+00:00",
+      "video_id": "6yyRUyfPcUY",
+      "title": "Minecraft Nhưng Đố Ai Có Vũ Khí Siêu Khổng Lồ",
+      "channel_title": "Cà Na",
+      "category_name": "Gaming",
+      "published_at_utc": "2022-05-14T09:32:59+00:00",
+      "prediction": "Medium",
+      "confidence": 0.8048756904684726,
+      "class_probabilities": {
+        "High": 0.11138639108616309,
+        "Low": 0.08373791844536459,
+        "Medium": 0.8048756904684726
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/919952b6-13a6-4cb1-8608-8ed507e6396a.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 45,
+      "prediction_id": "de4f56a9-f4aa-4b9f-90df-541be6433776",
+      "predicted_at": "2026-12-12T15:32:00.884564+00:00",
+      "video_id": "1vsDpl5GDro",
+      "title": "Game Này Làm Tôi Dở Hơi Theo (Just Die Already #1)",
+      "channel_title": "Duy Lê",
+      "category_name": "Gaming",
+      "published_at_utc": "2020-08-15T03:34:08+00:00",
+      "prediction": "High",
+      "confidence": 0.4621448049014918,
+      "class_probabilities": {
+        "High": 0.4621448049014918,
+        "Low": 0.1920035274091648,
+        "Medium": 0.34585166768933945
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/de4f56a9-f4aa-4b9f-90df-541be6433776.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 46,
+      "prediction_id": "d701ce4d-58c3-416f-8696-2e8a7cc3e104",
+      "predicted_at": "2026-12-12T15:32:00.891582+00:00",
+      "video_id": "Uz0KAkNiO_w",
+      "title": "Câu cá mà có nhiều kiểu thế",
+      "channel_title": "TOP STORY",
+      "category_name": "Gaming",
+      "published_at_utc": "2026-08-17T03:45:32+00:00",
+      "prediction": "High",
+      "confidence": 0.42654949109235024,
+      "class_probabilities": {
+        "High": 0.42654949109235024,
+        "Low": 0.24602961252049232,
+        "Medium": 0.32742089638715544
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/d701ce4d-58c3-416f-8696-2e8a7cc3e104.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 47,
+      "prediction_id": "e67b0a1a-48d5-400f-8da5-1a98b898dfe3",
+      "predicted_at": "2026-12-12T15:32:00.903093+00:00",
+      "video_id": "xfQvFp7b2Fs",
+      "title": "[Bomman] Hướng dẫn chơi cơ bản T side map de_inferno",
+      "channel_title": "Bomman",
+      "category_name": "Gaming",
+      "published_at_utc": "2019-03-27T02:21:34+00:00",
+      "prediction": "High",
+      "confidence": 0.42874639340732446,
+      "class_probabilities": {
+        "High": 0.42874639340732446,
+        "Low": 0.23548342185963145,
+        "Medium": 0.3357701847330428
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/e67b0a1a-48d5-400f-8da5-1a98b898dfe3.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 48,
+      "prediction_id": "f2aaded5-6508-400a-a65d-4836a885d8ad",
+      "predicted_at": "2026-12-12T15:32:00.907337+00:00",
+      "video_id": "7c9wQj32lig",
+      "title": "Chơi ké mô hình lắp ráp của em trai, tui trở thành thợ đóng tàu THOUSAND SUNNY ONE PIECE GRAND SHIP",
+      "channel_title": "nShop | Game & Hobby",
+      "category_name": "Gaming",
+      "published_at_utc": "2022-12-19T08:00:05+00:00",
+      "prediction": "High",
+      "confidence": 0.3730676501272551,
+      "class_probabilities": {
+        "High": 0.3730676501272551,
+        "Low": 0.2784062313602171,
+        "Medium": 0.34852611851252546
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/f2aaded5-6508-400a-a65d-4836a885d8ad.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 49,
+      "prediction_id": "eb8c126d-ab08-495f-9170-3ad07b4fa7d0",
+      "predicted_at": "2026-12-12T15:32:00.910529+00:00",
+      "video_id": "1wSgCVVVAyw",
+      "title": "Lần Đầu Chơi Microsoft Flight Simulator 2024: Hành Trình Học Lái Máy Bay Siêu Thực Tế",
+      "channel_title": "ND Gaming",
+      "category_name": "Gaming",
+      "published_at_utc": "2024-11-21T10:00:02+00:00",
+      "prediction": "High",
+      "confidence": 0.37359936574320635,
+      "class_probabilities": {
+        "High": 0.37359936574320635,
+        "Low": 0.26651935495575224,
+        "Medium": 0.35988127930104025
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/eb8c126d-ab08-495f-9170-3ad07b4fa7d0.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 50,
+      "prediction_id": "70462e3a-cec3-4a97-9621-316bdf4841e5",
+      "predicted_at": "2026-12-12T15:32:00.914789+00:00",
+      "video_id": "q4qSZ1nL5ZU",
+      "title": "Lightstick Disney về rồi cả nhà mình ơi !!!!😱🥹 #quynhsanhdieu #hypersquad",
+      "channel_title": "Quỳnh Sành Điệu",
+      "category_name": "Gaming",
+      "published_at_utc": "2026-06-26T11:29:21+00:00",
+      "prediction": "High",
+      "confidence": 0.43831225545400426,
+      "class_probabilities": {
+        "High": 0.43831225545400426,
+        "Low": 0.22647008624321172,
+        "Medium": 0.3352176583027811
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/70462e3a-cec3-4a97-9621-316bdf4841e5.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 51,
+      "prediction_id": "bcd33ab1-6027-4c53-8dbd-990ab64c286b",
+      "predicted_at": "2026-12-12T15:32:00.919529+00:00",
+      "video_id": "TueJsoXBse4",
+      "title": "VALIANT HEARTS | Những Trái Tim Quả Cảm",
+      "channel_title": "Phê Game",
+      "category_name": "Gaming",
+      "published_at_utc": "2020-01-31T12:30:16+00:00",
+      "prediction": "High",
+      "confidence": 0.47968254061523846,
+      "class_probabilities": {
+        "High": 0.47968254061523846,
+        "Low": 0.20784967505450483,
+        "Medium": 0.3124677843302564
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/bcd33ab1-6027-4c53-8dbd-990ab64c286b.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 52,
+      "prediction_id": "1251286e-11f1-48f8-80d7-380a1540746f",
+      "predicted_at": "2026-12-12T15:32:00.926583+00:00",
+      "video_id": "Wqo2KzlIzxw",
+      "title": "PUBG Mobile - Trên Tay Combo Rocket Mạnh Nhất Việt Nam | Cái Kết Khi Công Xe Phun Lửa Vào M202",
+      "channel_title": "loc bignose",
+      "category_name": "Gaming",
+      "published_at_utc": "2020-10-21T04:00:08+00:00",
+      "prediction": "Medium",
+      "confidence": 0.3725498103464378,
+      "class_probabilities": {
+        "High": 0.29309375513473296,
+        "Low": 0.334356434518826,
+        "Medium": 0.3725498103464378
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/1251286e-11f1-48f8-80d7-380a1540746f.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 53,
+      "prediction_id": "7f4708f6-ceae-4552-b459-ceb236ff51a0",
+      "predicted_at": "2026-12-12T15:32:00.944271+00:00",
+      "video_id": "ovsjZYqrRsg",
+      "title": "SỨC MẠNH BÁ ĐẠO CỦA YONE 25.22 VỚI CHIÊU Q TỬ KIẾM ĐƯỢC BUFF MẠNH Ở 5 CẤP ĐỘ | HÀ TIỀU PHU",
+      "channel_title": "Hà Tiều Phu",
+      "category_name": "Gaming",
+      "published_at_utc": "2025-11-18T11:10:47+00:00",
+      "prediction": "Medium",
+      "confidence": 0.36121551762028414,
+      "class_probabilities": {
+        "High": 0.3514332996241025,
+        "Low": 0.28735118275561294,
+        "Medium": 0.36121551762028414
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/7f4708f6-ceae-4552-b459-ceb236ff51a0.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 54,
+      "prediction_id": "c007ff6e-8225-48c4-bb93-95341ac04189",
+      "predicted_at": "2026-12-12T15:32:00.956155+00:00",
+      "video_id": "2st7_NPGJ8w",
+      "title": "Hà Sam Tham Gia Cuộc Thi Nhảy Patin Ở Trường Dành Giải Nhất - Roller Skating Girls",
+      "channel_title": "Hà Sam TV",
+      "category_name": "Gaming",
+      "published_at_utc": "2022-12-17T10:14:09+00:00",
+      "prediction": "Medium",
+      "confidence": 0.3862294642533008,
+      "class_probabilities": {
+        "High": 0.2592597981112867,
+        "Low": 0.3545107376354124,
+        "Medium": 0.3862294642533008
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/c007ff6e-8225-48c4-bb93-95341ac04189.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 55,
+      "prediction_id": "f4d74b60-c863-48eb-8884-d52df84ec9a5",
+      "predicted_at": "2026-12-12T15:32:00.967261+00:00",
+      "video_id": "v1jdYLeZ6Xc",
+      "title": "SINH TỐ TEAM BẤT NGỜ KHI H1H4 BIẾN HÓA HIHI THÀNH H1H1 SIÊU ÁC NHÂN *HIHI TRỞ THÀNH H1H1 😎😈",
+      "channel_title": "Oops Hiha",
+      "category_name": "Gaming",
+      "published_at_utc": "2022-08-08T11:00:16+00:00",
+      "prediction": "High",
+      "confidence": 0.4384871611851906,
+      "class_probabilities": {
+        "High": 0.4384871611851906,
+        "Low": 0.2496800496800686,
+        "Medium": 0.3118327891347399
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/f4d74b60-c863-48eb-8884-d52df84ec9a5.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 56,
+      "prediction_id": "695314f0-28e3-4abe-9d95-7590228a6086",
+      "predicted_at": "2026-12-12T15:32:00.975367+00:00",
+      "video_id": "31mqxesQIws",
+      "title": "Tạm Biệt Làng Thiên Sứ...💔 |Minecraft MEGA SMP| Tập 6",
+      "channel_title": "Mèo Simmy",
+      "category_name": "Gaming",
+      "published_at_utc": "2025-06-03T10:15:01+00:00",
+      "prediction": "High",
+      "confidence": 0.6010642021532977,
+      "class_probabilities": {
+        "High": 0.6010642021532977,
+        "Low": 0.08636645840168712,
+        "Medium": 0.3125693394450151
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/695314f0-28e3-4abe-9d95-7590228a6086.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 57,
+      "prediction_id": "7bf49e14-8e47-4f55-b08e-5ff546de3567",
+      "predicted_at": "2026-12-12T15:32:00.980584+00:00",
+      "video_id": "kETNaaIMPbA",
+      "title": "Mèo Simmy Thử Thách XÂY NHÀ HOẠT HÌNH EM BÉ SIÊU DỄ THƯƠNG Trong Minecraft",
+      "channel_title": "Mèo Simmy",
+      "category_name": "Gaming",
+      "published_at_utc": "2023-03-28T10:30:23+00:00",
+      "prediction": "High",
+      "confidence": 0.5006205902559999,
+      "class_probabilities": {
+        "High": 0.5006205902559999,
+        "Low": 0.0503288751999335,
+        "Medium": 0.4490505345440661
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/7bf49e14-8e47-4f55-b08e-5ff546de3567.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 58,
+      "prediction_id": "4317c36c-3873-4670-bc0d-ab3b02b9e910",
+      "predicted_at": "2026-12-12T15:32:00.995486+00:00",
+      "video_id": "NWwYv-0qoFs",
+      "title": "Chú Tư CrisDevilGamer và Cristiano Ronaldo CÙNG TROLL SHOPEE",
+      "channel_title": "Cris Devil Gamer",
+      "category_name": "Gaming",
+      "published_at_utc": "2019-08-20T11:00:02+00:00",
+      "prediction": "High",
+      "confidence": 0.5112930720031788,
+      "class_probabilities": {
+        "High": 0.5112930720031788,
+        "Low": 0.183550438207293,
+        "Medium": 0.3051564897895248
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/4317c36c-3873-4670-bc0d-ab3b02b9e910.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 59,
+      "prediction_id": "3546684b-25ad-4f1d-a5ef-25ae3e662ffb",
+      "predicted_at": "2026-12-12T15:32:01.000317+00:00",
+      "video_id": "y8jV0qVHU-8",
+      "title": "Crea un Frame Perfect fácil en Geometry Dash",
+      "channel_title": "GuitarHeroStyles",
+      "category_name": "Gaming",
+      "published_at_utc": "2026-09-23T20:59:47+00:00",
+      "prediction": "High",
+      "confidence": 0.5349529650321273,
+      "class_probabilities": {
+        "High": 0.5349529650321273,
+        "Low": 0.1759240926298004,
+        "Medium": 0.2891229423380684
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/3546684b-25ad-4f1d-a5ef-25ae3e662ffb.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 60,
+      "prediction_id": "1d2db459-9a5f-4bf1-b26c-a582c568c5b0",
+      "predicted_at": "2026-12-12T15:32:01.015023+00:00",
+      "video_id": "POF5UUJnyYc",
+      "title": "TEAM :THẰNG XINZHAO LÊN ĐỒ PHÁ GAME À!? - CỰC DỊ VỚI XINZHAO FULL AP ĐƯỜNG TRÊN | HÀ TIỀU PHU",
+      "channel_title": "Hà Tiều Phu",
+      "category_name": "Gaming",
+      "published_at_utc": "2025-04-13T11:00:39+00:00",
+      "prediction": "High",
+      "confidence": 0.4034896710522498,
+      "class_probabilities": {
+        "High": 0.4034896710522498,
+        "Low": 0.23912016924018265,
+        "Medium": 0.35739015970756643
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/1d2db459-9a5f-4bf1-b26c-a582c568c5b0.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 61,
+      "prediction_id": "2d36b246-569d-4edd-8bf2-964e5f45f1e3",
+      "predicted_at": "2026-12-12T15:32:01.023270+00:00",
+      "video_id": "9Sehoe5JBwY",
+      "title": "ĐẠI DỊCH ZOMBIE TẠI NHẬT BẢN | World War Z",
+      "channel_title": "RAV",
+      "category_name": "Gaming",
+      "published_at_utc": "2023-05-24T03:00:04+00:00",
+      "prediction": "Medium",
+      "confidence": 0.3659954853164394,
+      "class_probabilities": {
+        "High": 0.3602416256725253,
+        "Low": 0.273762889011032,
+        "Medium": 0.3659954853164394
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/2d36b246-569d-4edd-8bf2-964e5f45f1e3.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 62,
+      "prediction_id": "ff0fb931-c0bb-49af-8acc-74dd841a2e22",
+      "predicted_at": "2026-12-12T15:32:01.030474+00:00",
+      "video_id": "YtMKOCOyPic",
+      "title": "[VN] AL vs T1 | MSI 2025 - Vòng Phân Nhánh Ngày 12.07.2025",
+      "channel_title": "LoL Esports VN",
+      "category_name": "Gaming",
+      "published_at_utc": "2025-07-12T04:40:51+00:00",
+      "prediction": "Medium",
+      "confidence": 0.5653461008635772,
+      "class_probabilities": {
+        "High": 0.1978401777409733,
+        "Low": 0.23681372139544968,
+        "Medium": 0.5653461008635772
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/ff0fb931-c0bb-49af-8acc-74dd841a2e22.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 63,
+      "prediction_id": "16326d01-6284-4a67-9499-1ced9559dbe2",
+      "predicted_at": "2026-12-12T15:32:01.038974+00:00",
+      "video_id": "KvWnNUopz08",
+      "title": "YUMMIE VÀ YOMOST ĐÁNH BẠI VUA HẮC ÁM TRONG MINECRAFT*THANH GƯƠM HẮC ÁM TẬP 5✨⚔️😍",
+      "channel_title": "YUMMIE TV",
+      "category_name": "Gaming",
+      "published_at_utc": "2022-04-15T10:00:13+00:00",
+      "prediction": "High",
+      "confidence": 0.6856524986962732,
+      "class_probabilities": {
+        "High": 0.6856524986962732,
+        "Low": 0.03227283395785268,
+        "Medium": 0.2820746673458743
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/16326d01-6284-4a67-9499-1ced9559dbe2.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 64,
+      "prediction_id": "30be51a4-dec5-4757-9138-20791f04871e",
+      "predicted_at": "2026-12-12T15:32:01.042747+00:00",
+      "video_id": "Txly094bDCA",
+      "title": "NẾU HIHA HOÀNG TỬ HỔ YÊU YUMMIE CÔNG CHÚA HỔ TRẮNG TRONG MINECRAFT*EM BÉ HOÀNG TỬ HỔ 😍🔥",
+      "channel_title": "Oops Hiha",
+      "category_name": "Gaming",
+      "published_at_utc": "2021-11-29T11:00:15+00:00",
+      "prediction": "High",
+      "confidence": 0.6490967282656005,
+      "class_probabilities": {
+        "High": 0.6490967282656005,
+        "Low": 0.017635263202099613,
+        "Medium": 0.33326800853229954
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/30be51a4-dec5-4757-9138-20791f04871e.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 65,
+      "prediction_id": "1bd05052-07ef-4809-afd8-20f4be19a741",
+      "predicted_at": "2026-12-12T15:32:01.048698+00:00",
+      "video_id": "J8HC9229aA0",
+      "title": "Chiến Binh Titan MẠNH NHẤT Đã Bị Skibidi Tẩy Não...",
+      "channel_title": "Sơn Đù",
+      "category_name": "Gaming",
+      "published_at_utc": "2024-12-11T12:15:02+00:00",
+      "prediction": "High",
+      "confidence": 0.3748401324680581,
+      "class_probabilities": {
+        "High": 0.3748401324680581,
+        "Low": 0.26783315368407207,
+        "Medium": 0.35732671384786785
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/1bd05052-07ef-4809-afd8-20f4be19a741.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 66,
+      "prediction_id": "12f067ea-318e-4a22-a236-f060cb928a24",
+      "predicted_at": "2026-12-12T15:32:01.054082+00:00",
+      "video_id": "879YaO5Whdg",
+      "title": "K1 Học Võ Gì ??? #island9ff #freefire",
+      "channel_title": "K1 Gaming",
+      "category_name": "Gaming",
+      "published_at_utc": "2026-07-17T06:14:14+00:00",
+      "prediction": "High",
+      "confidence": 0.5059605453785363,
+      "class_probabilities": {
+        "High": 0.5059605453785363,
+        "Low": 0.1824852332847993,
+        "Medium": 0.3115542213366618
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/12f067ea-318e-4a22-a236-f060cb928a24.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 67,
+      "prediction_id": "a3f152c7-4321-47ee-857d-37a30b8dddd9",
+      "predicted_at": "2026-12-12T15:32:01.062832+00:00",
+      "video_id": "2YB5VAgpyvY",
+      "title": "CrisDevilGamer LẦN ĐẦU XEM BÙA ĂN CỦA HUỲNH LẬP",
+      "channel_title": "Cris Devil Gamer",
+      "category_name": "Gaming",
+      "published_at_utc": "2019-01-24T03:00:13+00:00",
+      "prediction": "High",
+      "confidence": 0.5523146318741053,
+      "class_probabilities": {
+        "High": 0.5523146318741053,
+        "Low": 0.16222267160284956,
+        "Medium": 0.28546269652304157
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/a3f152c7-4321-47ee-857d-37a30b8dddd9.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 68,
+      "prediction_id": "c3d432c9-1ea0-4c62-a964-15aa7dbeb8b1",
+      "predicted_at": "2026-12-12T15:32:01.078600+00:00",
+      "video_id": "Bf_7soLbfO0",
+      "title": "CUỘC THI CHẶT CÂY VÀ CHẾ TẠO RÌU SIÊU CẤP THẦN TRONG MINI WORLD",
+      "channel_title": "Game One",
+      "category_name": "Gaming",
+      "published_at_utc": "2019-06-22T01:30:00+00:00",
+      "prediction": "Medium",
+      "confidence": 0.38543579733294153,
+      "class_probabilities": {
+        "High": 0.3613766414012512,
+        "Low": 0.2531875612658045,
+        "Medium": 0.38543579733294153
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/c3d432c9-1ea0-4c62-a964-15aa7dbeb8b1.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 69,
+      "prediction_id": "1ae44ed8-2b0c-43c7-8397-9324d8160e7e",
+      "predicted_at": "2026-12-12T15:32:01.082923+00:00",
+      "video_id": "Z2cA76X-ZEQ",
+      "title": "SAMMY THỬ THÁCH RỦ TẤT CẢ MỌI NGƯỜI ĂN KHUYA 12H ĐÊM TRONG ROBLOX",
+      "channel_title": "Sammy Đào",
+      "category_name": "Gaming",
+      "published_at_utc": "2024-12-12T12:00:53+00:00",
+      "prediction": "Medium",
+      "confidence": 0.5156172683982594,
+      "class_probabilities": {
+        "High": 0.2604775604488836,
+        "Low": 0.2239051711528552,
+        "Medium": 0.5156172683982594
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/1ae44ed8-2b0c-43c7-8397-9324d8160e7e.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 70,
+      "prediction_id": "9fb7352b-321a-4284-9e9b-136d9ff20fc9",
+      "predicted_at": "2026-12-12T15:32:01.090719+00:00",
+      "video_id": "iTVi6ypfvTA",
+      "title": "ĐẠI DỊCH SLENDY-TUBBIES!😨 (Chạy ngay đi.)",
+      "channel_title": "Teacute",
+      "category_name": "Gaming",
+      "published_at_utc": "2019-07-06T12:30:02+00:00",
+      "prediction": "High",
+      "confidence": 0.4253335486817567,
+      "class_probabilities": {
+        "High": 0.4253335486817567,
+        "Low": 0.20151801192170532,
+        "Medium": 0.37314843939653625
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/9fb7352b-321a-4284-9e9b-136d9ff20fc9.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 71,
+      "prediction_id": "e7e8e559-ff43-413b-9e61-7756377d0b42",
+      "predicted_at": "2026-12-12T15:32:01.098604+00:00",
+      "video_id": "pN6oeumAxBo",
+      "title": "GOD OF WAR nhưng ĐÂY LÀ TẬP CUỐI",
+      "channel_title": "RAV",
+      "category_name": "Gaming",
+      "published_at_utc": "2022-12-21T03:00:31+00:00",
+      "prediction": "Medium",
+      "confidence": 0.4334871857426273,
+      "class_probabilities": {
+        "High": 0.33503283983104554,
+        "Low": 0.23147997442632326,
+        "Medium": 0.4334871857426273
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/e7e8e559-ff43-413b-9e61-7756377d0b42.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 72,
+      "prediction_id": "59b8e284-b5f8-4c94-a3f0-840ea7b063f0",
+      "predicted_at": "2026-12-12T15:32:01.108364+00:00",
+      "video_id": "qymReWgOQ1A",
+      "title": "SIRO ĐỐN TIM FAN BẰNG GIỌNG THẬT || PARKOUR KỂ CHUYỆN #160",
+      "channel_title": "Siro Official",
+      "category_name": "Gaming",
+      "published_at_utc": "2020-10-29T10:15:02+00:00",
+      "prediction": "High",
+      "confidence": 0.4957973750997509,
+      "class_probabilities": {
+        "High": 0.4957973750997509,
+        "Low": 0.2015670428194684,
+        "Medium": 0.30263558208078034
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/59b8e284-b5f8-4c94-a3f0-840ea7b063f0.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 73,
+      "prediction_id": "503dedad-62bb-4cbe-818f-396ddc9e70b9",
+      "predicted_at": "2026-12-12T15:32:01.112227+00:00",
+      "video_id": "r1_WbDWQZwk",
+      "title": "HIHA CÙNG 10 NGƯỜI SINH TỐ TEAM PHÁ ĐẢO 100 CÁNH CỬA DOORS TRONG MINECRAFT*HIHA 10 NGƯỜI DOORS 🤩😍",
+      "channel_title": "Oops Hiha",
+      "category_name": "Gaming",
+      "published_at_utc": "2023-04-20T11:00:11+00:00",
+      "prediction": "High",
+      "confidence": 0.49759405390284334,
+      "class_probabilities": {
+        "High": 0.49759405390284334,
+        "Low": 0.01998390158338747,
+        "Medium": 0.48242204451376863
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/503dedad-62bb-4cbe-818f-396ddc9e70b9.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 74,
+      "prediction_id": "27a434dc-0015-48ba-8a74-89348bec3568",
+      "predicted_at": "2026-12-12T15:32:01.117142+00:00",
+      "video_id": "2EMOetUOY4o",
+      "title": "HALF-LIFE ALYX #1: TRÁI ĐẤT BỊ XÂM LĂNG, LOÀI NGƯỜI THÀNH NÔ LỆ CHO SINH VẬT VŨ TRỤ !!!",
+      "channel_title": "Trực Tiếp Game",
+      "category_name": "Gaming",
+      "published_at_utc": "2024-07-17T19:37:23+00:00",
+      "prediction": "High",
+      "confidence": 0.7280730781960206,
+      "class_probabilities": {
+        "High": 0.7280730781960206,
+        "Low": 0.10647717546311125,
+        "Medium": 0.1654497463408665
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/27a434dc-0015-48ba-8a74-89348bec3568.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 75,
+      "prediction_id": "8bc604a4-edeb-49bd-b9b2-f53b5b3411e6",
+      "predicted_at": "2026-12-12T15:32:01.123867+00:00",
+      "video_id": "Da_ioClP2HA",
+      "title": "Phim Ngắn Học Đường FF| Khoảng trời ấy vừa hay có các cậu(phần 2) #tetlanglafreefire",
+      "channel_title": "Cat Đáng Yêu",
+      "category_name": "Gaming",
+      "published_at_utc": "2025-02-19T11:00:06+00:00",
+      "prediction": "Medium",
+      "confidence": 0.4425416132724998,
+      "class_probabilities": {
+        "High": 0.27947557967733977,
+        "Low": 0.27798280705016143,
+        "Medium": 0.4425416132724998
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/8bc604a4-edeb-49bd-b9b2-f53b5b3411e6.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 76,
+      "prediction_id": "8996723a-7e6a-4094-ac9e-f7b268a17307",
+      "predicted_at": "2026-12-12T15:32:01.127982+00:00",
+      "video_id": "gmBqmro9vHY",
+      "title": "KiraMC Tóm Tắt 100 Ngày Minecraft Khủng Long Thời Tiền Sử Cùng 4 Youtuber Nổi Tiếng Nhưng Bị Khùm..",
+      "channel_title": "KiraMC",
+      "category_name": "Gaming",
+      "published_at_utc": "2026-09-27T11:00:16+00:00",
+      "prediction": "High",
+      "confidence": 0.592408283436838,
+      "class_probabilities": {
+        "High": 0.592408283436838,
+        "Low": 0.041027341988842086,
+        "Medium": 0.3665643745743201
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/8996723a-7e6a-4094-ac9e-f7b268a17307.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 77,
+      "prediction_id": "fbf8c2e2-2e6d-465e-adad-4ac00c4e609c",
+      "predicted_at": "2026-12-12T15:32:01.140819+00:00",
+      "video_id": "McSTppGHyUI",
+      "title": "MRVIT THỬ THÁCH XÂY NHÀ AN TOÀN TRONG NÚI ĐÁ LÀNG HERO TEAM MINI WORLD !!!",
+      "channel_title": "Mister Vit",
+      "category_name": "Gaming",
+      "published_at_utc": "2020-02-25T11:13:45+00:00",
+      "prediction": "High",
+      "confidence": 0.5428106935998814,
+      "class_probabilities": {
+        "High": 0.5428106935998814,
+        "Low": 0.17056101353649586,
+        "Medium": 0.28662829286362046
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/fbf8c2e2-2e6d-465e-adad-4ac00c4e609c.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 78,
+      "prediction_id": "d2e70ed5-d169-4855-998b-8f2de9c6a9cf",
+      "predicted_at": "2026-12-12T15:32:01.149509+00:00",
+      "video_id": "lWmbeLNLF3A",
+      "title": "Sự Thật Đáng Sợ Về Phòng Tập Bất Ổn | Duy Lê",
+      "channel_title": "Duy Lê",
+      "category_name": "Gaming",
+      "published_at_utc": "2022-09-16T03:04:02+00:00",
+      "prediction": "Medium",
+      "confidence": 0.40325803057565524,
+      "class_probabilities": {
+        "High": 0.3374598156020652,
+        "Low": 0.25928215382227743,
+        "Medium": 0.40325803057565524
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/d2e70ed5-d169-4855-998b-8f2de9c6a9cf.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 79,
+      "prediction_id": "8fb60b4c-08fd-48fe-b261-ea43ad439d8b",
+      "predicted_at": "2026-12-12T15:32:01.158634+00:00",
+      "video_id": "SDUYj4l2fF0",
+      "title": "Tôi Làm Thành Tựu HOW DID WE GET HERE Trong Minecraft Hardcore",
+      "channel_title": "BIG Shark- Official",
+      "category_name": "Gaming",
+      "published_at_utc": "2022-04-12T11:30:22+00:00",
+      "prediction": "High",
+      "confidence": 0.4855116135060297,
+      "class_probabilities": {
+        "High": 0.4855116135060297,
+        "Low": 0.08262993123870413,
+        "Medium": 0.43185845525526595
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/8fb60b4c-08fd-48fe-b261-ea43ad439d8b.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 80,
+      "prediction_id": "188cbf41-1c6d-4c2a-956a-92cdf7130cc2",
+      "predicted_at": "2026-12-12T15:32:01.164922+00:00",
+      "video_id": "WcFSYrUG5Xw",
+      "title": "Anh em chơi VALORANT nhớ để ý, không phải tự dưng có bản đồ mà Odin lên ngôi 🤓#VALORANTvn",
+      "channel_title": "VALORANT Vietnam",
+      "category_name": "Gaming",
+      "published_at_utc": "2023-09-09T09:00:30+00:00",
+      "prediction": "Medium",
+      "confidence": 0.35125457084260814,
+      "class_probabilities": {
+        "High": 0.3324625576532662,
+        "Low": 0.3162828715041235,
+        "Medium": 0.35125457084260814
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/188cbf41-1c6d-4c2a-956a-92cdf7130cc2.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 81,
+      "prediction_id": "8286f1b9-4209-43f3-bd7f-a7301dc2aa17",
+      "predicted_at": "2026-12-12T15:32:01.175400+00:00",
+      "video_id": "70YxB0GCGoo",
+      "title": "HIHA CATNAP ĐƯỢC HIHA ALPHA DẪN ĐẾN LÀNG HIHA ĐA VŨ TRỤ TRONG MINECRAFT*LÀNG HIHA AUT 🥰😎",
+      "channel_title": "Oops Hiha",
+      "category_name": "Gaming",
+      "published_at_utc": "2024-02-25T11:30:10+00:00",
+      "prediction": "High",
+      "confidence": 0.6000871521723787,
+      "class_probabilities": {
+        "High": 0.6000871521723787,
+        "Low": 0.016111162790528644,
+        "Medium": 0.383801685037092
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/8286f1b9-4209-43f3-bd7f-a7301dc2aa17.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 82,
+      "prediction_id": "7eef63de-a689-4450-b126-93ba7eb2af7f",
+      "predicted_at": "2026-12-12T15:32:01.183479+00:00",
+      "video_id": "8lti3CJGfgk",
+      "title": "MINECRAFT KỴ SĨ RỒNG - TẬP CUỐI | KIẾM DIỆT RỒNG, BỘ GIÁP RỒNG CUỐI CÙNG VÀ TẠM BIỆT THẾ GIỚI RỒNG",
+      "channel_title": "Lộc Zutaki",
+      "category_name": "Gaming",
+      "published_at_utc": "2019-10-04T10:00:02+00:00",
+      "prediction": "Medium",
+      "confidence": 0.6585858026036775,
+      "class_probabilities": {
+        "High": 0.29775026396508336,
+        "Low": 0.04366393343123897,
+        "Medium": 0.6585858026036775
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/7eef63de-a689-4450-b126-93ba7eb2af7f.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 83,
+      "prediction_id": "e0a28215-3ae7-4077-b1fe-e960d1541b9a",
+      "predicted_at": "2026-12-12T15:32:01.190352+00:00",
+      "video_id": "bGcfNikFCVQ",
+      "title": "Roblox | CHẠY ĐUA OBBY THĂNG CẤP NINJA CỦA TEAM LẦY - Master Ninja Obby | KiA Phạm",
+      "channel_title": "KiA Phạm",
+      "category_name": "Gaming",
+      "published_at_utc": "2020-04-25T01:02:36+00:00",
+      "prediction": "Medium",
+      "confidence": 0.4797040645768313,
+      "class_probabilities": {
+        "High": 0.30906349483839585,
+        "Low": 0.21123244058477217,
+        "Medium": 0.4797040645768313
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/e0a28215-3ae7-4077-b1fe-e960d1541b9a.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 84,
+      "prediction_id": "3c39e2d8-55a4-4fe2-9193-9eaadae324f7",
+      "predicted_at": "2026-12-12T15:32:01.192688+00:00",
+      "video_id": "-uq-L1Va65M",
+      "title": "Kairon Troll Phong Cận Sammy GIẤU BÉ ĐẬU VÀ CÁI KẾT BỊ ĐẤM CỰC HÀI 😂",
+      "channel_title": "Kairon TV",
+      "category_name": "Gaming",
+      "published_at_utc": "2024-06-19T12:15:00+00:00",
+      "prediction": "Medium",
+      "confidence": 0.3791142146547256,
+      "class_probabilities": {
+        "High": 0.3474230305783473,
+        "Low": 0.27346275476692766,
+        "Medium": 0.3791142146547256
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/3c39e2d8-55a4-4fe2-9193-9eaadae324f7.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 85,
+      "prediction_id": "41352674-d287-4682-bf0c-6c9d3d245ffc",
+      "predicted_at": "2026-12-12T15:32:01.200997+00:00",
+      "video_id": "kqNPLgQUgBI",
+      "title": "Anh Đen Xì Xì Troll Thầy Giáo Siêu Hài Hước ( Tập Cuối ) 🤣 Hoàng ACC",
+      "channel_title": "Hoàng ACC",
+      "category_name": "Gaming",
+      "published_at_utc": "2024-06-09T23:00:30+00:00",
+      "prediction": "Low",
+      "confidence": 0.39547393106476036,
+      "class_probabilities": {
+        "High": 0.2728459099682575,
+        "Low": 0.39547393106476036,
+        "Medium": 0.3316801589669825
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/41352674-d287-4682-bf0c-6c9d3d245ffc.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 86,
+      "prediction_id": "8cfe3947-f9e2-449c-b43f-019c07cfb05f",
+      "predicted_at": "2026-12-12T15:32:01.209378+00:00",
+      "video_id": "qq0wMDQFLg4",
+      "title": "Hà Sam Về Quê Bắn Xe Tăng Giải Cứu Quê Ngoại - Tank Stars",
+      "channel_title": "Hà Sam TV",
+      "category_name": "Gaming",
+      "published_at_utc": "2020-07-30T09:00:11+00:00",
+      "prediction": "Medium",
+      "confidence": 0.3589743329693872,
+      "class_probabilities": {
+        "High": 0.3274213470885959,
+        "Low": 0.3136043199420146,
+        "Medium": 0.3589743329693872
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/8cfe3947-f9e2-449c-b43f-019c07cfb05f.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 87,
+      "prediction_id": "3de56140-abcb-4cb6-8592-63443986a25d",
+      "predicted_at": "2026-12-12T15:32:01.217024+00:00",
+      "video_id": "5pbDdWUhnxs",
+      "title": "Baby Long Legs Tấn Công Nhà Được Bảo Vệ Bởi bqThanh và Ốc Trong Minecraft",
+      "channel_title": "bqThanh",
+      "category_name": "Gaming",
+      "published_at_utc": "2022-09-16T10:09:18+00:00",
+      "prediction": "Medium",
+      "confidence": 0.7849475501168929,
+      "class_probabilities": {
+        "High": 0.09467174900936098,
+        "Low": 0.12038070087374632,
+        "Medium": 0.7849475501168929
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/3de56140-abcb-4cb6-8592-63443986a25d.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 88,
+      "prediction_id": "1ac935b4-4f0d-4e28-8cd6-1bc99c9cf5ec",
+      "predicted_at": "2026-12-12T15:32:01.230480+00:00",
+      "video_id": "RUBkbp9Ixh8",
+      "title": "OBBY ROBLOX LỪA ĐẢO NHẤT MỌI THỜI ĐẠI! 🤣| Tricksy69",
+      "channel_title": "Tricksy69",
+      "category_name": "Gaming",
+      "published_at_utc": "2025-11-18T04:00:27+00:00",
+      "prediction": "Medium",
+      "confidence": 0.4299669400198189,
+      "class_probabilities": {
+        "High": 0.2959104478501002,
+        "Low": 0.2741226121300803,
+        "Medium": 0.4299669400198189
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/1ac935b4-4f0d-4e28-8cd6-1bc99c9cf5ec.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 89,
+      "prediction_id": "6b0da98c-3699-4352-9270-36e1ba6f4767",
+      "predicted_at": "2026-12-12T15:32:01.237121+00:00",
+      "video_id": "U3Es5aldFIA",
+      "title": "Map Minecraft Nặng Nhất Thế Giới To Hơn Vũ Trụ?",
+      "channel_title": "Sang Blu Gaming",
+      "category_name": "Gaming",
+      "published_at_utc": "2022-11-03T05:24:17+00:00",
+      "prediction": "High",
+      "confidence": 0.5557695037825301,
+      "class_probabilities": {
+        "High": 0.5557695037825301,
+        "Low": 0.10142527518767827,
+        "Medium": 0.3428052210297911
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/6b0da98c-3699-4352-9270-36e1ba6f4767.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 90,
+      "prediction_id": "3c322853-89b4-47e6-8488-0b184868747f",
+      "predicted_at": "2026-12-12T15:32:01.243461+00:00",
+      "video_id": "FxQAe0zl8K0",
+      "title": "Mèo Simmy Dùng CAMERA SIÊU HACK Để Chơi Trốn Tìm Trong Minecraft",
+      "channel_title": "Mèo Simmy",
+      "category_name": "Gaming",
+      "published_at_utc": "2022-05-13T10:30:02+00:00",
+      "prediction": "High",
+      "confidence": 0.5985223905189282,
+      "class_probabilities": {
+        "High": 0.5985223905189282,
+        "Low": 0.034170891933871954,
+        "Medium": 0.3673067175471993
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/3c322853-89b4-47e6-8488-0b184868747f.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 91,
+      "prediction_id": "e9e1e81e-77e5-4b0d-b87a-1236a61793ce",
+      "predicted_at": "2026-12-12T15:32:01.247695+00:00",
+      "video_id": "dlrX5rbP6dk",
+      "title": "COOP GAME RÙNG RỢN CÙNG ĐẠT, VŨ, HUNTER !!! Thỏa mãn mong ước ae rồi nhé =)))) - MAN OF MEDAN ĐỤT #1",
+      "channel_title": "Trực Tiếp Game",
+      "category_name": "Gaming",
+      "published_at_utc": "2019-09-08T21:21:45+00:00",
+      "prediction": "High",
+      "confidence": 0.8393533304767694,
+      "class_probabilities": {
+        "High": 0.8393533304767694,
+        "Low": 0.06987899603441769,
+        "Medium": 0.09076767348881161
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/e9e1e81e-77e5-4b0d-b87a-1236a61793ce.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 92,
+      "prediction_id": "a524d42b-3f6a-4417-868b-bfb69331fce3",
+      "predicted_at": "2026-12-12T15:32:01.256295+00:00",
+      "video_id": "nKxfO7y8XEE",
+      "title": "CHIẾC SIÊU XE NÀY CÒN NHANH HƠN CẢ LAMBORGHINI?! | Forza Horizon 5",
+      "channel_title": "RAV",
+      "category_name": "Gaming",
+      "published_at_utc": "2026-03-21T03:00:49+00:00",
+      "prediction": "High",
+      "confidence": 0.34034057217110564,
+      "class_probabilities": {
+        "High": 0.34034057217110564,
+        "Low": 0.3208399713119338,
+        "Medium": 0.338819456516959
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/a524d42b-3f6a-4417-868b-bfb69331fce3.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 93,
+      "prediction_id": "1f552734-1c9f-4889-b607-22169fa043c9",
+      "predicted_at": "2026-12-12T15:32:01.268830+00:00",
+      "video_id": "bXlfpSWS--s",
+      "title": "GIẢI VÔ ĐỊCH MORTAL KOMBAT 11 | PHÊ TEAM",
+      "channel_title": "Phê Game",
+      "category_name": "Gaming",
+      "published_at_utc": "2019-05-19T12:54:08+00:00",
+      "prediction": "High",
+      "confidence": 0.5017565666188758,
+      "class_probabilities": {
+        "High": 0.5017565666188758,
+        "Low": 0.19284239541298667,
+        "Medium": 0.30540103796813534
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/1f552734-1c9f-4889-b607-22169fa043c9.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 94,
+      "prediction_id": "8e210284-b76c-4c36-8aa8-b9d43d33bf4c",
+      "predicted_at": "2026-12-12T15:32:01.288176+00:00",
+      "video_id": "k85FGeZODQ0",
+      "title": "Minecraft Nhưng Chạm Vào Là Kim Cương",
+      "channel_title": "Cà Na",
+      "category_name": "Gaming",
+      "published_at_utc": "2022-09-18T10:23:47+00:00",
+      "prediction": "Medium",
+      "confidence": 0.4821740162724181,
+      "class_probabilities": {
+        "High": 0.1756767156602806,
+        "Low": 0.3421492680673009,
+        "Medium": 0.4821740162724181
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/8e210284-b76c-4c36-8aa8-b9d43d33bf4c.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 95,
+      "prediction_id": "6641f59d-d1c3-47ed-a0b5-1c8cee671a28",
+      "predicted_at": "2026-12-12T15:32:01.296751+00:00",
+      "video_id": "FHjbUYd05CU",
+      "title": "CHẾ TẠO THÀNH CÔNG BỘ GIÁP CÓ THỂ ĐI XUYÊN QUA BEDROCK*TROLL MỀU BẰNG BỘ GIÁP XUYÊN TƯỜNG MINECRAFT",
+      "channel_title": "RedhoodVN",
+      "category_name": "Gaming",
+      "published_at_utc": "2019-06-10T14:33:17+00:00",
+      "prediction": "High",
+      "confidence": 0.7312759064881827,
+      "class_probabilities": {
+        "High": 0.7312759064881827,
+        "Low": 0.030939614109494452,
+        "Medium": 0.23778447940232272
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/6641f59d-d1c3-47ed-a0b5-1c8cee671a28.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 96,
+      "prediction_id": "2a36b687-6a2c-4a47-b94b-368c7e99706e",
+      "predicted_at": "2026-12-12T15:32:01.315350+00:00",
+      "video_id": "pfRLdszW-1o",
+      "title": "Xếp hạng tất cả các loại cá",
+      "channel_title": "Longi",
+      "category_name": "Gaming",
+      "published_at_utc": "2025-12-21T12:01:43+00:00",
+      "prediction": "High",
+      "confidence": 0.4622814747010404,
+      "class_probabilities": {
+        "High": 0.4622814747010404,
+        "Low": 0.2150442365593436,
+        "Medium": 0.32267428873961496
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/2a36b687-6a2c-4a47-b94b-368c7e99706e.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 97,
+      "prediction_id": "1bbbf9cd-ca30-4516-8a9a-489b949e48bb",
+      "predicted_at": "2026-12-12T15:32:01.330041+00:00",
+      "video_id": "rXp_yZ-Xfp0",
+      "title": "TÌNH CHA | Guts and Glory",
+      "channel_title": "GNDTT",
+      "category_name": "Gaming",
+      "published_at_utc": "2020-05-17T11:12:43+00:00",
+      "prediction": "High",
+      "confidence": 0.4123817816321448,
+      "class_probabilities": {
+        "High": 0.4123817816321448,
+        "Low": 0.24269713431906992,
+        "Medium": 0.344921084048783
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/1bbbf9cd-ca30-4516-8a9a-489b949e48bb.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 98,
+      "prediction_id": "4077e01b-f7d0-486f-8d32-fc34dcb7bd0d",
+      "predicted_at": "2026-12-12T15:32:01.346282+00:00",
+      "video_id": "P-myApPgGko",
+      "title": "HIHA THỬ THÁCH TRỐN TÌM CÙNG BIỆT ĐỘI PHÉP THUẬT TRONG MINECRAFT*TRỐN TÌM CÓ HỆ💥😂😍",
+      "channel_title": "Oops Hiha",
+      "category_name": "Gaming",
+      "published_at_utc": "2020-02-22T10:00:05+00:00",
+      "prediction": "High",
+      "confidence": 0.6144186700090607,
+      "class_probabilities": {
+        "High": 0.6144186700090607,
+        "Low": 0.027334296175015094,
+        "Medium": 0.3582470338159236
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/4077e01b-f7d0-486f-8d32-fc34dcb7bd0d.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 99,
+      "prediction_id": "008f0549-8275-4171-94f8-aba48b4b6170",
+      "predicted_at": "2026-12-12T15:32:01.361152+00:00",
+      "video_id": "3Wq4PrBVrx8",
+      "title": "MIC CHECK #3: FPT VS SPN: ĐƯỢC, TIN ANH | ABBEN ENERGY ĐTDV MÙA XUÂN 2025",
+      "channel_title": "Liên Quân Mobile eSports-Garena",
+      "category_name": "Gaming",
+      "published_at_utc": "2025-03-05T13:00:04+00:00",
+      "prediction": "Medium",
+      "confidence": 0.5006379426326117,
+      "class_probabilities": {
+        "High": 0.269735722502513,
+        "Low": 0.2296263348648765,
+        "Medium": 0.5006379426326117
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/008f0549-8275-4171-94f8-aba48b4b6170.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 100,
+      "prediction_id": "d6e90c90-cd9e-4e93-afbb-c5464e18f022",
+      "predicted_at": "2026-12-12T15:32:01.376428+00:00",
+      "video_id": "iWT5nnha5uM",
+      "title": "bqThanh và Ốc Thử Thách Sinh Tồn Trên Biển Chỉ Bằng 1 CHIẾC BÈ GỖ Trong Minecraft",
+      "channel_title": "bqThanh",
+      "category_name": "Gaming",
+      "published_at_utc": "2020-12-30T22:00:06+00:00",
+      "prediction": "Medium",
+      "confidence": 0.8572344810297583,
+      "class_probabilities": {
+        "High": 0.07999388923805541,
+        "Low": 0.0627716297321863,
+        "Medium": 0.8572344810297583
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/d6e90c90-cd9e-4e93-afbb-c5464e18f022.json",
+        "message": "Prediction history saved successfully."
+      }
+    },
+    {
+      "success": true,
+      "row_number": 101,
+      "prediction_id": "91fce2d2-689f-47ec-8ad3-807ff6e5d711",
+      "predicted_at": "2026-12-12T15:32:01.384426+00:00",
+      "video_id": "ko1SSAC_i9g",
+      "title": "im underwater pleaz helb mi",
+      "channel_title": "Hadiez52",
+      "category_name": "Gaming",
+      "published_at_utc": "2026-09-15T09:30:56+00:00",
+      "prediction": "High",
+      "confidence": 0.5113917872098722,
+      "class_probabilities": {
+        "High": 0.5113917872098722,
+        "Low": 0.18759552028235832,
+        "Medium": 0.3010126925077674
+      },
+      "history": {
+        "saved": true,
+        "bucket": "youtube-lakehouse",
+        "object_key": "bronze/prediction_requests/year=2026/month=12/day=12/91fce2d2-689f-47ec-8ad3-807ff6e5d711.json",
+        "message": "Prediction history saved successfully."
+      }
+    }
+  ],
+  "model": {
+    "model_id": "m-c62f1199f11d49ef86543acc8d05c751",
+    "source_run_id": "36a42a441d7a472d802a621414522ae5",
+    "type": "RandomForestClassifier"
+  },
+  "note": "Low, Medium and High are relative engagement classes learned from the training dataset. Predicted probabilities are not guarantees of future video performance."
+}

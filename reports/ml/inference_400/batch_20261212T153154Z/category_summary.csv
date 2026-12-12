@@ -1,0 +1,5 @@
+﻿category,input,succeeded,failed,history_saved,low,medium,high,mean_confidence
+Comedy,100,100,0,100,41,25,34,0.5415132595848478
+Entertainment,100,100,0,100,35,35,30,0.4656079424945995
+Gaming,100,100,0,100,3,40,57,0.49306102672401636
+Music,100,100,0,100,59,31,10,0.4771545714291753

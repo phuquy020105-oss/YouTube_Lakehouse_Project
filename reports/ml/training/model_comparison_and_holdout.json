@@ -1,0 +1,249 @@
+{
+  "experiment_id": "3",
+  "experiment_name": "YouTube_Engagement_Tier_Group_Validation",
+  "protocol": "stratified_group_holdout_80_20; StratifiedGroupKFold (5 folds)",
+  "group_column": "channel_id",
+  "rows_total": 36342,
+  "rows_train": 29073,
+  "rows_test": 7269,
+  "channels_total": 6248,
+  "channels_train": 4973,
+  "channels_test": 1275,
+  "runs": {
+    "Random Forest": {
+      "run_id": "a5dd7380c669434b9bace2be747c7892",
+      "cv_f1_macro_mean": 0.5482554548136583,
+      "cv_f1_macro_std": 0.022376528786193742,
+      "holdout_accuracy": 0.5266198926950062,
+      "holdout_balanced_accuracy": 0.5264952868453077,
+      "holdout_precision_macro": 0.5163673427533791,
+      "holdout_recall_macro": 0.5264952868453077,
+      "holdout_f1_macro": 0.5183607181717839,
+      "holdout_f1_weighted": 0.5184865577024513,
+      "cv_accuracy_mean": 0.5558141555932492,
+      "cv_accuracy_std": 0.02110827203987936,
+      "cv_balanced_accuracy_mean": 0.555626543738436,
+      "cv_balanced_accuracy_std": 0.02107232843885779,
+      "cv_f1_weighted_mean": 0.5484113452568848,
+      "cv_f1_weighted_std": 0.02239535407777562,
+      "params": {
+        "model": "RandomForestClassifier",
+        "n_estimators": "120",
+        "max_depth": "16",
+        "min_samples_leaf": "3",
+        "max_features": "sqrt",
+        "class_weight": "balanced_subsample",
+        "random_state": "42",
+        "feature_policy": "metadata_only_no_views_likes_comments",
+        "low_tier_threshold": "0.53",
+        "high_tier_threshold": "1.33",
+        "target_definition": "train_set_terciles"
+      }
+    },
+    "Extra Trees": {
+      "run_id": "b5da3d51a4dc49648498d75f81d9514e",
+      "cv_f1_macro_mean": 0.5481869996344956,
+      "cv_f1_macro_std": 0.026896758691168293,
+      "holdout_accuracy": 0.5299215848122163,
+      "holdout_balanced_accuracy": 0.5297375088218621,
+      "holdout_precision_macro": 0.5153456757136584,
+      "holdout_recall_macro": 0.5297375088218621,
+      "holdout_f1_macro": 0.5168483223444381,
+      "holdout_f1_weighted": 0.517006000829264,
+      "cv_accuracy_mean": 0.5562282637090974,
+      "cv_accuracy_std": 0.028075531143358066,
+      "cv_balanced_accuracy_mean": 0.5560120362062897,
+      "cv_balanced_accuracy_std": 0.0280065615730011,
+      "cv_f1_weighted_mean": 0.5483495047774101,
+      "cv_f1_weighted_std": 0.026911836380342186,
+      "params": {
+        "model": "ExtraTreesClassifier",
+        "n_estimators": "120",
+        "max_depth": "16",
+        "min_samples_leaf": "3",
+        "max_features": "sqrt",
+        "class_weight": "balanced",
+        "random_state": "42",
+        "feature_policy": "metadata_only_no_views_likes_comments",
+        "low_tier_threshold": "0.53",
+        "high_tier_threshold": "1.33",
+        "target_definition": "train_set_terciles"
+      }
+    },
+    "Logistic Regression": {
+      "run_id": "1b40289cef0d4f40b2a79c50c828ed6f",
+      "cv_f1_macro_mean": 0.5039388870127157,
+      "cv_f1_macro_std": 0.018470174301958256,
+      "holdout_accuracy": 0.4898885678910442,
+      "holdout_balanced_accuracy": 0.48956858638155554,
+      "holdout_precision_macro": 0.462136636458995,
+      "holdout_recall_macro": 0.48956858638155554,
+      "holdout_f1_macro": 0.4646987567321424,
+      "holdout_f1_weighted": 0.46491770544825745,
+      "cv_accuracy_mean": 0.5218959215800028,
+      "cv_accuracy_std": 0.012457922821458155,
+      "cv_balanced_accuracy_mean": 0.5215749338926685,
+      "cv_balanced_accuracy_std": 0.01246853511281863,
+      "cv_f1_weighted_mean": 0.5041437228585453,
+      "cv_f1_weighted_std": 0.018454544554909774,
+      "params": {
+        "model": "LogisticRegression",
+        "C": "1.0",
+        "class_weight": "balanced",
+        "max_iter": "5000",
+        "solver": "saga",
+        "tol": "0.001",
+        "feature_policy": "metadata_only_no_views_likes_comments",
+        "low_tier_threshold": "0.53",
+        "high_tier_threshold": "1.33",
+        "target_definition": "train_set_terciles"
+      }
+    },
+    "Stacking": {
+      "run_id": "81775eb0addd4655adec7bc87ab12075",
+      "cv_f1_macro_mean": 0.5477420953363887,
+      "cv_f1_macro_std": 0.015257580618483915,
+      "holdout_accuracy": 0.5248314761315174,
+      "holdout_balanced_accuracy": 0.5246409321530799,
+      "holdout_precision_macro": 0.5124824787096137,
+      "holdout_recall_macro": 0.5246409321530799,
+      "holdout_f1_macro": 0.5160616294618454,
+      "holdout_f1_weighted": 0.5162272883038912,
+      "cv_accuracy_mean": 0.5519258755212558,
+      "cv_accuracy_std": 0.012980861397098814,
+      "cv_balanced_accuracy_mean": 0.5517348244417233,
+      "cv_balanced_accuracy_std": 0.012973923447310371,
+      "cv_f1_weighted_mean": 0.5479035916357822,
+      "cv_f1_weighted_std": 0.015265897673041914,
+      "params": {
+        "model": "StackingClassifier",
+        "base_estimators": "Random Forest, Logistic Regression, Extra Trees",
+        "final_estimator": "LogisticRegression",
+        "evaluation_cv": "StratifiedGroupKFold",
+        "stacking_internal_cv": "StratifiedGroupKFold (group-aware OOF)",
+        "passthrough": "False",
+        "stack_method": "predict_proba",
+        "feature_policy": "metadata_only_no_views_likes_comments",
+        "low_tier_threshold": "0.53",
+        "high_tier_threshold": "1.33",
+        "target_definition": "train_set_terciles"
+      }
+    }
+  },
+  "random_forest_classification_report": {
+    "Low": {
+      "precision": 0.591112922951488,
+      "recall": 0.5967078189300411,
+      "f1-score": 0.593897194347737,
+      "support": 2430
+    },
+    "Medium": {
+      "precision": 0.40424430641821946,
+      "recall": 0.322860686233981,
+      "f1-score": 0.3589979315099977,
+      "support": 2419
+    },
+    "High": {
+      "precision": 0.5537447988904299,
+      "recall": 0.6599173553719008,
+      "f1-score": 0.6021870286576169,
+      "support": 2420
+    },
+    "accuracy": 0.5266198926950062,
+    "macro avg": {
+      "precision": 0.5163673427533791,
+      "recall": 0.5264952868453077,
+      "f1-score": 0.5183607181717839,
+      "support": 7269
+    },
+    "weighted avg": {
+      "precision": 0.5164855954481536,
+      "recall": 0.5266198926950062,
+      "f1-score": 0.5184865577024513,
+      "support": 7269
+    }
+  },
+  "random_forest_cv": {
+    "accuracy": {
+      "mean": 0.5558141555932492,
+      "std": 0.02110827203987936,
+      "fold_scores": [
+        0.5514275885792914,
+        0.5679394564843481,
+        0.583347669017719,
+        0.527319587628866,
+        0.549036476256022
+      ]
+    },
+    "balanced_accuracy": {
+      "mean": 0.555626543738436,
+      "std": 0.02107232843885779,
+      "fold_scores": [
+        0.5512418400442035,
+        0.5678012088967558,
+        0.5831112600294388,
+        0.5272383227999314,
+        0.5487400869218507
+      ]
+    },
+    "f1_macro": {
+      "mean": 0.5482554548136583,
+      "std": 0.022376528786193742,
+      "fold_scores": [
+        0.5429989354521355,
+        0.5667791663659826,
+        0.5760173386425166,
+        0.5246054309271951,
+        0.5308764026804621
+      ]
+    },
+    "f1_weighted": {
+      "mean": 0.5484113452568848,
+      "std": 0.02239535407777562,
+      "fold_scores": [
+        0.5431338628678969,
+        0.5669355309858153,
+        0.5762105038513178,
+        0.5247233194835774,
+        0.5310535090958173
+      ]
+    }
+  },
+  "confusion_matrix": {
+    "labels": [
+      "Low",
+      "Medium",
+      "High"
+    ],
+    "matrix": [
+      [
+        1450,
+        629,
+        351
+      ],
+      [
+        702,
+        781,
+        936
+      ],
+      [
+        301,
+        522,
+        1597
+      ]
+    ],
+    "rows": "actual",
+    "columns": "predicted"
+  },
+  "evaluation_details": {
+    "labels": [
+      "Low",
+      "Medium",
+      "High"
+    ],
+    "target_thresholds": {
+      "low": 0.53,
+      "high": 1.33
+    }
+  }
+}

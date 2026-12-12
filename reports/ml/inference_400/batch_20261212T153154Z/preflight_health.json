@@ -1,0 +1,7 @@
+{
+  "status": "ok",
+  "model_loaded": true,
+  "history_storage_ready": true,
+  "model_uri": "models:/m-c62f1199f11d49ef86543acc8d05c751",
+  "history_bucket": "youtube-lakehouse"
+}

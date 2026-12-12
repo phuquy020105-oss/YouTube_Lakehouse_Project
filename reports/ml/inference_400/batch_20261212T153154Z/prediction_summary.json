@@ -1,0 +1,209 @@
+{
+  "batch_id": "20261212T153154Z",
+  "started_at_utc": "2026-12-12T15:31:54.773368+00:00",
+  "finished_at_utc": "2026-12-12T15:32:02.489046+00:00",
+  "duration_seconds": 7.716,
+  "input_videos": 400,
+  "unique_video_ids": 400,
+  "prediction_succeeded": 400,
+  "prediction_failed": 0,
+  "history_saved": 400,
+  "history_not_saved_after_success": 0,
+  "api_reported_saved_total": 400,
+  "prediction_counts": {
+    "Low": 138,
+    "Medium": 131,
+    "High": 131
+  },
+  "prediction_percentages_of_successful": {
+    "Low": 34.5,
+    "Medium": 32.75,
+    "High": 32.75
+  },
+  "confidence": {
+    "mean": 0.494334,
+    "median": 0.444112,
+    "min": 0.334931,
+    "max": 0.993312
+  },
+  "by_category": {
+    "Comedy": {
+      "input": 100,
+      "succeeded": 100,
+      "failed": 0,
+      "history_saved": 100,
+      "prediction_counts": {
+        "Low": 41,
+        "Medium": 25,
+        "High": 34
+      },
+      "mean_confidence": 0.5415132595848478
+    },
+    "Entertainment": {
+      "input": 100,
+      "succeeded": 100,
+      "failed": 0,
+      "history_saved": 100,
+      "prediction_counts": {
+        "Low": 35,
+        "Medium": 35,
+        "High": 30
+      },
+      "mean_confidence": 0.4656079424945995
+    },
+    "Gaming": {
+      "input": 100,
+      "succeeded": 100,
+      "failed": 0,
+      "history_saved": 100,
+      "prediction_counts": {
+        "Low": 3,
+        "Medium": 40,
+        "High": 57
+      },
+      "mean_confidence": 0.49306102672401636
+    },
+    "Music": {
+      "input": 100,
+      "succeeded": 100,
+      "failed": 0,
+      "history_saved": 100,
+      "prediction_counts": {
+        "Low": 59,
+        "Medium": 31,
+        "High": 10
+      },
+      "mean_confidence": 0.4771545714291753
+    }
+  },
+  "batches": [
+    {
+      "batch_number": 1,
+      "source_file": "youtube_prediction_Comedy.csv",
+      "input_count": 100,
+      "started_at_utc": "2026-12-12T15:31:54.773490+00:00",
+      "http_status": 200,
+      "duration_seconds": 2.719,
+      "api_total": 100,
+      "api_succeeded": 100,
+      "api_failed": 0,
+      "api_saved": 100,
+      "model": {
+        "model_id": "m-c62f1199f11d49ef86543acc8d05c751",
+        "source_run_id": "36a42a441d7a472d802a621414522ae5",
+        "type": "RandomForestClassifier"
+      },
+      "note": "Low, Medium and High are relative engagement classes learned from the training dataset. Predicted probabilities are not guarantees of future video performance.",
+      "request_error": null,
+      "finished_at_utc": "2026-12-12T15:31:57.506650+00:00"
+    },
+    {
+      "batch_number": 2,
+      "source_file": "youtube_prediction_Entertainment.csv",
+      "input_count": 100,
+      "started_at_utc": "2026-12-12T15:31:57.510248+00:00",
+      "http_status": 200,
+      "duration_seconds": 1.994,
+      "api_total": 100,
+      "api_succeeded": 100,
+      "api_failed": 0,
+      "api_saved": 100,
+      "model": {
+        "model_id": "m-c62f1199f11d49ef86543acc8d05c751",
+        "source_run_id": "36a42a441d7a472d802a621414522ae5",
+        "type": "RandomForestClassifier"
+      },
+      "note": "Low, Medium and High are relative engagement classes learned from the training dataset. Predicted probabilities are not guarantees of future video performance.",
+      "request_error": null,
+      "finished_at_utc": "2026-12-12T15:31:59.512319+00:00"
+    },
+    {
+      "batch_number": 3,
+      "source_file": "youtube_prediction_Gaming.csv",
+      "input_count": 100,
+      "started_at_utc": "2026-12-12T15:31:59.517770+00:00",
+      "http_status": 200,
+      "duration_seconds": 1.897,
+      "api_total": 100,
+      "api_succeeded": 100,
+      "api_failed": 0,
+      "api_saved": 100,
+      "model": {
+        "model_id": "m-c62f1199f11d49ef86543acc8d05c751",
+        "source_run_id": "36a42a441d7a472d802a621414522ae5",
+        "type": "RandomForestClassifier"
+      },
+      "note": "Low, Medium and High are relative engagement classes learned from the training dataset. Predicted probabilities are not guarantees of future video performance.",
+      "request_error": null,
+      "finished_at_utc": "2026-12-12T15:32:01.424663+00:00"
+    },
+    {
+      "batch_number": 4,
+      "source_file": "youtube_prediction_Music.csv",
+      "input_count": 100,
+      "started_at_utc": "2026-12-12T15:32:01.462897+00:00",
+      "http_status": 200,
+      "duration_seconds": 1.017,
+      "api_total": 100,
+      "api_succeeded": 100,
+      "api_failed": 0,
+      "api_saved": 100,
+      "model": {
+        "model_id": "m-c62f1199f11d49ef86543acc8d05c751",
+        "source_run_id": "36a42a441d7a472d802a621414522ae5",
+        "type": "RandomForestClassifier"
+      },
+      "note": "Low, Medium and High are relative engagement classes learned from the training dataset. Predicted probabilities are not guarantees of future video performance.",
+      "request_error": null,
+      "finished_at_utc": "2026-12-12T15:32:02.481416+00:00"
+    }
+  ],
+  "model": {
+    "model_uri": "models:/m-c62f1199f11d49ef86543acc8d05c751",
+    "model_id": "m-c62f1199f11d49ef86543acc8d05c751",
+    "source_run_id_expected": "36a42a441d7a472d802a621414522ae5",
+    "model_info_response": {
+      "model_name": "youtube_engagement_tier_model",
+      "model_uri": "models:/m-c62f1199f11d49ef86543acc8d05c751",
+      "model_id": "m-c62f1199f11d49ef86543acc8d05c751",
+      "source_run_id": "36a42a441d7a472d802a621414522ae5",
+      "model_type": "RandomForestClassifier",
+      "classes": [
+        "High",
+        "Low",
+        "Medium"
+      ],
+      "input_features": [
+        "title",
+        "channel_title",
+        "category_name",
+        "published_year",
+        "published_hour_sin",
+        "published_hour_cos",
+        "published_dayofweek_sin",
+        "published_dayofweek_cos",
+        "published_month_sin",
+        "published_month_cos",
+        "title_char_count",
+        "title_word_count",
+        "channel_title_char_count",
+        "title_unique_word_ratio",
+        "title_avg_word_length",
+        "title_uppercase_ratio",
+        "title_digit_ratio",
+        "title_exclamation_count",
+        "title_question_count",
+        "title_hashtag_count",
+        "title_punctuation_count",
+        "title_symbol_count"
+      ]
+    }
+  },
+  "history_storage": {
+    "ready_at_preflight": true,
+    "bucket": "youtube-lakehouse"
+  },
+  "evaluation_note": "This is an inference test on 400 input videos. The input files do not contain ground-truth engagement labels, so accuracy, precision, recall and F1 cannot be calculated from this test. Confidence is the model's predicted-class probability, not a guarantee of future video performance.",
+  "failed_video_ids": [],
+  "figure_files": []
+}

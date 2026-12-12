@@ -53,6 +53,7 @@ def get_host_path(directory):
 
 SRC_PATH = get_host_path("src")
 DATA_PATH = get_host_path("data")
+REQUIREMENTS_PATH = get_host_path("requirements.txt")
 
 
 # =====================================================
@@ -648,27 +649,34 @@ with DAG(
         image="python:3.11-slim",
 
         command=[
-            "bash",
-            "-c",
-            (
-                "pip install --no-cache-dir "
-                "mlflow scikit-learn pandas trino boto3 "
-                "&& python /opt/project/src/ml/train_model.py"
-            ),
-        ],
+    "bash",
+    "-c",
+    (
+        "pip install --no-cache-dir "
+        "-c /opt/project/requirements.txt "
+        "mlflow scikit-learn pandas trino boto3 "
+        "&& python /opt/project/src/ml/train_model.py"
+    ),
+],
 
         docker_url=DOCKER_URL,
 
         network_mode=DOCKER_NETWORK,
 
         mounts=[
-            Mount(
-                source=SRC_PATH,
-                target="/opt/project/src",
-                type="bind",
-                read_only=True,
-            )
-        ],
+    Mount(
+        source=SRC_PATH,
+        target="/opt/project/src",
+        type="bind",
+        read_only=True,
+    ),
+    Mount(
+        source=REQUIREMENTS_PATH,
+        target="/opt/project/requirements.txt",
+        type="bind",
+        read_only=True,
+    ),
+],
 
         environment=ML_ENV,
 

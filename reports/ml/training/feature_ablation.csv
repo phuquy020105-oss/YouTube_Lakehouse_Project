@@ -1,0 +1,4 @@
+﻿configuration,cv_balanced_accuracy_mean,cv_f1_macro_mean,cv_f1_macro_std,holdout_accuracy,holdout_balanced_accuracy,holdout_f1_macro,run_id,feature_description
+Full V2,0.5565080860373933,0.5485190700291904,0.02346839068891046,0.5240060531022149,0.5239087073495649,0.5168691422518815,cda0cbe7b9334c6ebc0e6c91b0701a26,All V2 features (reference profile)
+Without title character TF-IDF,0.5591727879699044,0.5461563157159959,0.015291820289290185,0.5182280918970973,0.5181718525139645,0.5053862829452012,9d92c31b9e8b41cea980e29da49affdd,Remove character-level title TF-IDF only
+Without channel title TF-IDF and channel title length,0.5542633377939519,0.5453601364795249,0.020997182933022735,0.5103865731187234,0.5102565578459978,0.4994965336236005,d46df372f7624b4cb3693c6da1b665e8,Remove channel title TF-IDF and channel title length

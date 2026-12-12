@@ -1,0 +1,13 @@
+{
+  "rows_total": 36342,
+  "rows_train": 29073,
+  "rows_test": 7269,
+  "channels_total": 6248,
+  "channels_train": 4973,
+  "channels_test": 1275,
+  "channel_overlap": 0,
+  "split_stratification_low_threshold": 0.53,
+  "split_stratification_high_threshold": 1.33,
+  "training_only_low_threshold": 0.53,
+  "training_only_high_threshold": 1.33
+}

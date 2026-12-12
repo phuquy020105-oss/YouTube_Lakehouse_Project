@@ -1,0 +1,36 @@
+{
+  "model_name": "youtube_engagement_tier_model",
+  "model_uri": "models:/m-c62f1199f11d49ef86543acc8d05c751",
+  "model_id": "m-c62f1199f11d49ef86543acc8d05c751",
+  "source_run_id": "36a42a441d7a472d802a621414522ae5",
+  "model_type": "RandomForestClassifier",
+  "classes": [
+    "High",
+    "Low",
+    "Medium"
+  ],
+  "input_features": [
+    "title",
+    "channel_title",
+    "category_name",
+    "published_year",
+    "published_hour_sin",
+    "published_hour_cos",
+    "published_dayofweek_sin",
+    "published_dayofweek_cos",
+    "published_month_sin",
+    "published_month_cos",
+    "title_char_count",
+    "title_word_count",
+    "channel_title_char_count",
+    "title_unique_word_ratio",
+    "title_avg_word_length",
+    "title_uppercase_ratio",
+    "title_digit_ratio",
+    "title_exclamation_count",
+    "title_question_count",
+    "title_hashtag_count",
+    "title_punctuation_count",
+    "title_symbol_count"
+  ]
+}

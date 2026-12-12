@@ -1,15 +1,16 @@
-
 FROM python:3.11-slim
 
 WORKDIR /app
 
-# Use the project's shared requirements.txt
-COPY requirements.txt /app/requirements.txt
+ENV PYTHONUNBUFFERED=1
 
-RUN pip install --no-cache-dir --upgrade pip \
-    && pip install --no-cache-dir -r /app/requirements.txt
+COPY requirements-api.txt /app/requirements-api.txt
+
+RUN pip install --no-cache-dir \
+    -r /app/requirements-api.txt
 
 COPY src/api/prediction_api.py /app/prediction_api.py
+COPY src/ml/data/preprocessing.py /app/preprocessing.py
 
 EXPOSE 8001
 

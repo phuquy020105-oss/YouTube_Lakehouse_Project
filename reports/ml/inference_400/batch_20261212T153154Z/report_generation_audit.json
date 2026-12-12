@@ -1,0 +1,51 @@
+{
+  "generated_at_utc": "2026-12-12T15:40:52.539896+00:00",
+  "batch_id": "20261212T153154Z",
+  "source_files_read_only": [
+    "reports/ml/inference_400/batch_20261212T153154Z/predictions_400.csv",
+    "reports/ml/inference_400/batch_20261212T153154Z/prediction_summary.json",
+    "reports/ml/inference_400/batch_20261212T153154Z/batch_execution.json"
+  ],
+  "api_called": false,
+  "prediction_history_written": false,
+  "batch_execution_records": 4,
+  "checks": {
+    "csv_rows": 400,
+    "unique_video_ids": 400,
+    "duplicate_video_ids": 0,
+    "successful_predictions": 400,
+    "failed_predictions": 0,
+    "history_saved": 400,
+    "successful_but_history_not_saved": 0,
+    "batch_ids": [
+      "20261212T153154Z"
+    ],
+    "model_ids": [
+      "m-c62f1199f11d49ef86543acc8d05c751"
+    ],
+    "source_run_ids": [
+      "36a42a441d7a472d802a621414522ae5"
+    ],
+    "category_input_counts": {
+      "Comedy": 100,
+      "Entertainment": 100,
+      "Gaming": 100,
+      "Music": 100
+    },
+    "probability_sum_invalid_rows": 0,
+    "expected_model_id_match": true,
+    "expected_run_id_match": true,
+    "summary_input_count_match": true,
+    "all_checks_passed": true
+  },
+  "figures_created": [
+    "reports/ml/inference_400/batch_20261212T153154Z/figures/prediction_distribution.png",
+    "reports/ml/inference_400/batch_20261212T153154Z/figures/prediction_by_category.png",
+    "reports/ml/inference_400/batch_20261212T153154Z/figures/confidence_distribution.png",
+    "reports/ml/inference_400/batch_20261212T153154Z/figures/confidence_by_category.png"
+  ],
+  "outputs": [
+    "reports/ml/inference_400/batch_20261212T153154Z/category_summary.csv",
+    "reports/ml/inference_400/batch_20261212T153154Z/prediction_report_vi.md"
+  ]
+}

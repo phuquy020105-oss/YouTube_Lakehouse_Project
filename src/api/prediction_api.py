@@ -12,6 +12,8 @@ import mlflow
 import mlflow.sklearn
 import pandas as pd
 
+from preprocessing import CLASS_NAMES, RAW_FEATURES, prepare_inference_features
+
 from botocore.config import Config
 from fastapi import FastAPI, HTTPException
 from fastapi.responses import HTMLResponse
@@ -29,7 +31,7 @@ MLFLOW_TRACKING_URI = os.getenv(
 
 MODEL_URI = os.getenv(
     "MODEL_URI",
-    "models:/m-27598cb8697e4539851c53bcfef52e46"
+    "models:/m-c62f1199f11d49ef86543acc8d05c751"
 )
 
 MINIO_ENDPOINT = os.getenv(
@@ -47,20 +49,8 @@ MODEL_LOAD_RETRY_SECONDS = int(
     os.getenv("MODEL_LOAD_RETRY_SECONDS", "10")
 )
 
-MODEL_INPUT_COLUMNS = [
-    "title",
-    "channel_title",
-    "category_name",
-    "published_year",
-    "published_month",
-    "published_dayofweek",
-    "published_hour",
-    "title_char_count",
-    "title_word_count",
-    "channel_title_char_count",
-]
-
-CLASS_NAMES = ["Low", "Medium", "High"]
+# Input schema is sourced from the same preprocessing module used in training.
+MODEL_INPUT_COLUMNS = list(RAW_FEATURES)
 
 logging.basicConfig(
     level=logging.INFO,
@@ -105,6 +95,13 @@ def load_model_from_mlflow():
             if not hasattr(model, "predict_proba"):
                 raise RuntimeError(
                     "Loaded model does not support predict_proba."
+                )
+
+            model_features = getattr(model, "feature_names_in_", None)
+            if model_features is not None and list(model_features) != MODEL_INPUT_COLUMNS:
+                raise RuntimeError(
+                    "Loaded model input schema does not match the API preprocessing schema. "
+                    f"Model expects {list(model_features)}, API provides {MODEL_INPUT_COLUMNS}."
                 )
 
             logger.info("Model loaded successfully.")
@@ -229,7 +226,7 @@ app = FastAPI(
         "using Random Forest and MLflow. "
         "Prediction history is stored in MinIO."
     ),
-    version="1.2.0",
+    version="1.4.0",
     lifespan=lifespan
 )
 
@@ -259,6 +256,36 @@ class PredictionRequest(BaseModel):
     )
 
     published_at: datetime
+
+    # Optional: allows prediction history to be joined to the source video.
+    video_id: str | None = Field(
+        default=None,
+        min_length=11,
+        max_length=11
+    )
+
+    @field_validator("video_id", mode="before")
+    @classmethod
+    def validate_video_id(cls, value):
+
+        if value is None:
+            return None
+
+        value = str(value).strip()
+
+        if not value:
+            return None
+
+        valid_characters = all(
+            character.isascii()
+            and (character.isalnum() or character in "_-")
+            for character in value
+        )
+
+        if len(value) != 11 or not valid_characters:
+            raise ValueError("video_id must be a valid 11-character YouTube video ID.")
+
+        return value
 
     @field_validator(
         "title",
@@ -304,39 +331,15 @@ class BatchPredictionRequest(BaseModel):
 # ============================================================
 
 def build_features(request: PredictionRequest):
-
-    title = request.title
-    channel_title = request.channel_title
-    published = request.published_at.astimezone(timezone.utc)
-
-    features = {
-
-        "title": title,
-
-        "channel_title": channel_title,
-
+    """Generate the exact V2 input schema used by model training."""
+    raw_video = pd.DataFrame([{
+        "title": request.title,
+        "channel_title": request.channel_title,
         "category_name": request.category_name,
+        "published_at": request.published_at,
+    }])
+    return prepare_inference_features(raw_video).loc[:, MODEL_INPUT_COLUMNS]
 
-        "published_year": published.year,
-
-        "published_month": published.month,
-
-        "published_dayofweek": published.weekday(),
-
-        "published_hour": published.hour,
-
-        "title_char_count": len(title),
-
-        "title_word_count": len(title.split()),
-
-        "channel_title_char_count": len(channel_title),
-
-    }
-
-    return pd.DataFrame(
-        [features],
-        columns=MODEL_INPUT_COLUMNS
-    )
 
 
 # ============================================================
@@ -958,6 +961,17 @@ footer a {
                 </div>
 
                 <div class="form-group">
+                    <label for="video-id">YouTube Video ID (không bắt buộc)</label>
+                    <input id="video-id"
+                           type="text"
+                           maxlength="11"
+                           placeholder="Ví dụ: JPva4NS--l4">
+                    <div class="hint">
+                        Nhập ID để liên kết lịch sử dự đoán với video gốc.
+                    </div>
+                </div>
+
+                <div class="form-group">
                     <label for="channel">Tên kênh YouTube</label>
                     <input id="channel"
                            type="text"
@@ -1016,7 +1030,7 @@ footer a {
                 <div class="step-number">02</div>
                 <div class="step-content">
                     <strong>Xử lý đặc trưng</strong>
-                    <p>Tự động tạo 10 đặc trưng phù hợp với model.</p>
+                    <p>Tự động tạo bộ đặc trưng văn bản, thời gian và metadata V2 dùng chung với lúc huấn luyện.</p>
                 </div>
             </div>
 
@@ -1075,7 +1089,7 @@ footer a {
         </div>
 
         <p class="batch-hint" id="batch-file-info">
-            CSV cần có 4 cột: title, channel_title, category_name, published_at.
+            CSV cần có 4 cột bắt buộc: title, channel_title, category_name, published_at. video_id là tùy chọn.
             published_at phải có múi giờ, ví dụ 2026-11-20T10:30:00+07:00.
             Tối đa 100 video mỗi lượt.
         </p>
@@ -1100,6 +1114,7 @@ footer a {
                     <thead>
                         <tr>
                             <th>Dòng</th>
+                            <th>Video ID</th>
                             <th>Video</th>
                             <th>Kênh</th>
                             <th>Thể loại</th>
@@ -1396,6 +1411,8 @@ form.addEventListener("submit", async function(event) {
 
     const payload = {
 
+        video_id: document.getElementById("video-id").value.trim() || null,
+
         title: title,
 
         channel_title: channel,
@@ -1591,6 +1608,11 @@ function csvRowsToVideos(csvText) {
         published_at: ["published_at", "publishedat", "published_date", "publish_time"]
     };
 
+    // video_id is optional so older CSV files continue to work.
+    const videoIdColumnIndex = headers.findIndex(
+        header => ["video_id", "youtube_video_id"].includes(header)
+    );
+
     const columnIndexes = {};
 
     for (const [fieldName, fieldAliases] of Object.entries(aliases)) {
@@ -1629,9 +1651,13 @@ function csvRowsToVideos(csvText) {
         const channelTitle = getValue("channel_title");
         const categoryName = getValue("category_name");
         const publishedAt = getValue("published_at");
+        const videoId = videoIdColumnIndex >= 0
+            ? String(values[videoIdColumnIndex] || "").trim()
+            : "";
 
         videos.push({
             _row_number: rowNumber,
+            video_id: videoId || null,
             title: title,
             channel_title: channelTitle,
             category_name: categoryName,
@@ -1731,6 +1757,8 @@ function renderBatchResults(results) {
 
         addCell(String(item.row_number ?? ""));
 
+        addCell(item.video_id || "-");
+
         addCell(item.title || "(Không có tiêu đề)", "video-title");
         addCell(item.channel_title || "");
         addCell(item.category_name || "");
@@ -1809,6 +1837,7 @@ function downloadBatchResults() {
     const rows = [
         [
             "row_number",
+            "video_id",
             "title",
             "channel_title",
             "category_name",
@@ -1830,6 +1859,7 @@ function downloadBatchResults() {
 
         rows.push([
             item.row_number ?? "",
+            item.video_id || "",
             item.title || "",
             item.channel_title || "",
             item.category_name || "",
@@ -1864,7 +1894,7 @@ batchFileInput.addEventListener("change", function() {
             " (" + (file.size / 1024).toFixed(1) + " KB). Tối đa 100 video mỗi lượt.";
     } else {
         batchFileInfo.textContent =
-            "CSV cần có 4 cột: title, channel_title, category_name, published_at. " +
+            "CSV cần có 4 cột bắt buộc: title, channel_title, category_name, published_at. video_id là tùy chọn. " +
             "published_at phải có múi giờ, ví dụ 2026-11-20T10:30:00+07:00. " +
             "Tối đa 100 video mỗi lượt.";
     }
@@ -1877,14 +1907,16 @@ document.getElementById("download-template-button").addEventListener(
     function() {
 
         downloadCsvFile("youtube_prediction_template.csv", [
-            ["title", "channel_title", "category_name", "published_at"],
+            ["video_id", "title", "channel_title", "category_name", "published_at"],
             [
+                "JPva4NS--l4",
                 "Thử thách 24h sinh tồn",
                 "Kênh A",
                 "Entertainment",
                 "2026-11-20T10:30:00+07:00"
             ],
             [
+                "aC0vDnsGq10",
                 "MV ca nhạc mới",
                 "Kênh B",
                 "Music",
@@ -2171,7 +2203,9 @@ def predict(request: PredictionRequest):
 
         "prediction_id": prediction_id,
 
-        "schema_version": 1,
+        "schema_version": 2,
+
+        "video_id": request.video_id,
 
         "predicted_at": predicted_at,
 
@@ -2265,6 +2299,8 @@ def predict(request: PredictionRequest):
 
         "video": {
 
+            "video_id": request.video_id,
+
             "title": request.title,
 
             "channel_title": request.channel_title,
@@ -2352,6 +2388,7 @@ def predict_batch(request: BatchPredictionRequest):
             results[index] = {
                 "success": False,
                 "row_number": row_number,
+                "video_id": raw_video.get("video_id"),
                 "title": str(raw_video.get("title", "")),
                 "channel_title": str(raw_video.get("channel_title", "")),
                 "category_name": str(raw_video.get("category_name", "")),
@@ -2389,6 +2426,7 @@ def predict_batch(request: BatchPredictionRequest):
                 results[index] = {
                     "success": False,
                     "row_number": row_number,
+                    "video_id": video_request.video_id,
                     "title": video_request.title,
                     "channel_title": video_request.channel_title,
                     "category_name": video_request.category_name,
@@ -2426,7 +2464,8 @@ def predict_batch(request: BatchPredictionRequest):
 
                 history_record = {
                     "prediction_id": prediction_id,
-                    "schema_version": 1,
+                    "schema_version": 2,
+                    "video_id": video_request.video_id,
                     "predicted_at": predicted_at,
                     "title": video_request.title,
                     "channel_title": video_request.channel_title,
@@ -2486,6 +2525,7 @@ def predict_batch(request: BatchPredictionRequest):
                     "row_number": row_number,
                     "prediction_id": prediction_id,
                     "predicted_at": predicted_at,
+                    "video_id": video_request.video_id,
                     "title": video_request.title,
                     "channel_title": video_request.channel_title,
                     "category_name": video_request.category_name,
@@ -2552,7 +2592,7 @@ def api_information():
 
         "application": "YouTube Engagement Prediction API",
 
-        "version": "1.2.0",
+        "version": "1.4.0",
 
         "web_interface": "/",
 

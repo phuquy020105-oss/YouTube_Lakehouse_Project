@@ -1,0 +1,88 @@
+{
+  "batch_id": "20261212T153154Z",
+  "expected_model_uri": "models:/m-c62f1199f11d49ef86543acc8d05c751",
+  "expected_source_run_id": "36a42a441d7a472d802a621414522ae5",
+  "batches_completed": 4,
+  "batch_records": [
+    {
+      "batch_number": 1,
+      "source_file": "youtube_prediction_Comedy.csv",
+      "input_count": 100,
+      "started_at_utc": "2026-12-12T15:31:54.773490+00:00",
+      "http_status": 200,
+      "duration_seconds": 2.719,
+      "api_total": 100,
+      "api_succeeded": 100,
+      "api_failed": 0,
+      "api_saved": 100,
+      "model": {
+        "model_id": "m-c62f1199f11d49ef86543acc8d05c751",
+        "source_run_id": "36a42a441d7a472d802a621414522ae5",
+        "type": "RandomForestClassifier"
+      },
+      "note": "Low, Medium and High are relative engagement classes learned from the training dataset. Predicted probabilities are not guarantees of future video performance.",
+      "request_error": null,
+      "finished_at_utc": "2026-12-12T15:31:57.506650+00:00"
+    },
+    {
+      "batch_number": 2,
+      "source_file": "youtube_prediction_Entertainment.csv",
+      "input_count": 100,
+      "started_at_utc": "2026-12-12T15:31:57.510248+00:00",
+      "http_status": 200,
+      "duration_seconds": 1.994,
+      "api_total": 100,
+      "api_succeeded": 100,
+      "api_failed": 0,
+      "api_saved": 100,
+      "model": {
+        "model_id": "m-c62f1199f11d49ef86543acc8d05c751",
+        "source_run_id": "36a42a441d7a472d802a621414522ae5",
+        "type": "RandomForestClassifier"
+      },
+      "note": "Low, Medium and High are relative engagement classes learned from the training dataset. Predicted probabilities are not guarantees of future video performance.",
+      "request_error": null,
+      "finished_at_utc": "2026-12-12T15:31:59.512319+00:00"
+    },
+    {
+      "batch_number": 3,
+      "source_file": "youtube_prediction_Gaming.csv",
+      "input_count": 100,
+      "started_at_utc": "2026-12-12T15:31:59.517770+00:00",
+      "http_status": 200,
+      "duration_seconds": 1.897,
+      "api_total": 100,
+      "api_succeeded": 100,
+      "api_failed": 0,
+      "api_saved": 100,
+      "model": {
+        "model_id": "m-c62f1199f11d49ef86543acc8d05c751",
+        "source_run_id": "36a42a441d7a472d802a621414522ae5",
+        "type": "RandomForestClassifier"
+      },
+      "note": "Low, Medium and High are relative engagement classes learned from the training dataset. Predicted probabilities are not guarantees of future video performance.",
+      "request_error": null,
+      "finished_at_utc": "2026-12-12T15:32:01.424663+00:00"
+    },
+    {
+      "batch_number": 4,
+      "source_file": "youtube_prediction_Music.csv",
+      "input_count": 100,
+      "started_at_utc": "2026-12-12T15:32:01.462897+00:00",
+      "http_status": 200,
+      "duration_seconds": 1.017,
+      "api_total": 100,
+      "api_succeeded": 100,
+      "api_failed": 0,
+      "api_saved": 100,
+      "model": {
+        "model_id": "m-c62f1199f11d49ef86543acc8d05c751",
+        "source_run_id": "36a42a441d7a472d802a621414522ae5",
+        "type": "RandomForestClassifier"
+      },
+      "note": "Low, Medium and High are relative engagement classes learned from the training dataset. Predicted probabilities are not guarantees of future video performance.",
+      "request_error": null,
+      "finished_at_utc": "2026-12-12T15:32:02.481416+00:00"
+    }
+  ]
+}

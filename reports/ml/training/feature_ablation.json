@@ -1,0 +1,98 @@
+{
+  "experiment_id": "4",
+  "experiment_name": "YouTube_Engagement_Tier_Feature_Ablation",
+  "runs": [
+    {
+      "configuration": "Full V2",
+      "run_id": "cda0cbe7b9334c6ebc0e6c91b0701a26",
+      "cv_balanced_accuracy_mean": 0.5565080860373933,
+      "cv_f1_macro_mean": 0.5485190700291904,
+      "cv_f1_macro_std": 0.02346839068891046,
+      "holdout_accuracy": 0.5240060531022149,
+      "holdout_balanced_accuracy": 0.5239087073495649,
+      "holdout_f1_macro": 0.5168691422518815,
+      "feature_description": "All V2 features (reference profile)"
+    },
+    {
+      "configuration": "Without title character TF-IDF",
+      "run_id": "9d92c31b9e8b41cea980e29da49affdd",
+      "cv_balanced_accuracy_mean": 0.5591727879699044,
+      "cv_f1_macro_mean": 0.5461563157159959,
+      "cv_f1_macro_std": 0.015291820289290185,
+      "holdout_accuracy": 0.5182280918970973,
+      "holdout_balanced_accuracy": 0.5181718525139645,
+      "holdout_f1_macro": 0.5053862829452012,
+      "feature_description": "Remove character-level title TF-IDF only"
+    },
+    {
+      "configuration": "Without channel title TF-IDF and channel title length",
+      "run_id": "d46df372f7624b4cb3693c6da1b665e8",
+      "cv_balanced_accuracy_mean": 0.5542633377939519,
+      "cv_f1_macro_mean": 0.5453601364795249,
+      "cv_f1_macro_std": 0.020997182933022735,
+      "holdout_accuracy": 0.5103865731187234,
+      "holdout_balanced_accuracy": 0.5102565578459978,
+      "holdout_f1_macro": 0.4994965336236005,
+      "feature_description": "Remove channel title TF-IDF and channel title length"
+    }
+  ],
+  "full_v2_artifacts": {
+    "classification_report": {
+      "Low": {
+        "precision": 0.589873417721519,
+        "recall": 0.5753086419753086,
+        "f1-score": 0.5825,
+        "support": 2430
+      },
+      "Medium": {
+        "precision": 0.39731476877175537,
+        "recall": 0.3303017775940471,
+        "f1-score": 0.3607223476297968,
+        "support": 2419
+      },
+      "High": {
+        "precision": 0.5581717451523546,
+        "recall": 0.6661157024793388,
+        "f1-score": 0.6073850791258478,
+        "support": 2420
+      },
+      "accuracy": 0.5240060531022149,
+      "macro avg": {
+        "precision": 0.5151199772152096,
+        "recall": 0.5239087073495649,
+        "f1-score": 0.5168691422518815,
+        "support": 7269
+      },
+      "weighted avg": {
+        "precision": 0.5152390224227357,
+        "recall": 0.5240060531022149,
+        "f1-score": 0.5169809121476173,
+        "support": 7269
+      }
+    },
+    "confusion_matrix": {
+      "class_names": [
+        "Low",
+        "Medium",
+        "High"
+      ],
+      "confusion_matrix": [
+        [
+          1398,
+          684,
+          348
+        ],
+        [
+          692,
+          799,
+          928
+        ],
+        [
+          280,
+          528,
+          1612
+        ]
+      ]
+    }
+  }
+}
